@@ -12,7 +12,7 @@
 <img alt="Free for now" src="https://img.shields.io/badge/access-free_for_now-E88B42?style=for-the-badge">
 </p>
 
-[English](README.en.md) · [فارسی](README.fa.md) · [العربية](README.ar.md) · [Русский](README.ru.md) · [中文](README.zh.md)
+[🇬🇧 English](README.en.md) · [🇮🇷 فارسی](README.fa.md) · [🇸🇦 العربية](README.ar.md) · [🇷🇺 Русский](README.ru.md) · [🇨🇳 中文](README.zh.md)
 
 [**⬇️ تنزيل الإصدار 9.0.0**](Penka-9.0.0-Public.zip)
 
