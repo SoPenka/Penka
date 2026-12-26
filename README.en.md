@@ -46,15 +46,15 @@ A demo storefront created in this conversation with Penka. It shows a responsive
 
 ### 📸 Home · light
 
-![Vitrin · light](vitrin-light.jpg)
+![Vitrin · light](vitrin-en-light.jpg)
 
 ### 📸 Home · dark
 
-![Vitrin · dark](vitrin-dark.jpg)
+![Vitrin · dark](vitrin-en-dark.jpg)
 
 ### 📸 Product details
 
-![Vitrin · product detail](vitrin-product.jpg)
+![Vitrin · product detail](vitrin-en-product.jpg)
 
 ## 📥 Download and availability
 
