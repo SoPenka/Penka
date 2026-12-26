@@ -46,15 +46,15 @@
 
 ### 📸 الرئيسية · فاتح
 
-![Vitrin · light](vitrin-light.jpg)
+![Vitrin · light](vitrin-ar-light.jpg)
 
 ### 📸 الرئيسية · داكن
 
-![Vitrin · dark](vitrin-dark.jpg)
+![Vitrin · dark](vitrin-ar-dark.jpg)
 
 ### 📸 تفاصيل المنتج
 
-![Vitrin · product detail](vitrin-product.jpg)
+![Vitrin · product detail](vitrin-ar-product.jpg)
 
 ## 📥 التنزيل والتوفر
 
