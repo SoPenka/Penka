@@ -46,15 +46,15 @@ Penka объединяет 203 специализированных навыка
 
 ### 📸 Главная · светлая
 
-![Vitrin · light](vitrin-light.jpg)
+![Vitrin · light](vitrin-ru-light.jpg)
 
 ### 📸 Главная · тёмная
 
-![Vitrin · dark](vitrin-dark.jpg)
+![Vitrin · dark](vitrin-ru-dark.jpg)
 
 ### 📸 Страница товара
 
-![Vitrin · product detail](vitrin-product.jpg)
+![Vitrin · product detail](vitrin-ru-product.jpg)
 
 ## 📥 Загрузка и доступность
 
