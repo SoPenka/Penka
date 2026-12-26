@@ -46,15 +46,15 @@ Vitrin 是借助 Penka 创建的演示商店，展示响应式商品目录、明
 
 ### 📸 首页 · 浅色
 
-![Vitrin · light](vitrin-light.jpg)
+![Vitrin · light](vitrin-zh-light.jpg)
 
 ### 📸 首页 · 深色
 
-![Vitrin · dark](vitrin-dark.jpg)
+![Vitrin · dark](vitrin-zh-dark.jpg)
 
 ### 📸 商品详情
 
-![Vitrin · product detail](vitrin-product.jpg)
+![Vitrin · product detail](vitrin-zh-product.jpg)
 
 ## 📥 下载与可用性
 
