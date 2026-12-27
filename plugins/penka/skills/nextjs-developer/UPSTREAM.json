@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/nextjs-developer/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/nextjs-developer/SKILL.md",
+      "sha": "060dfe2f0bd9a77edf2cfe769f91391af3c71561"
+    },
+    {
+      "path": "plugin/skills/nextjs-developer/references/app-router.md",
+      "sha": "d2b6f2c1a5a98979758b3edac343bde2c43e245e"
+    },
+    {
+      "path": "plugin/skills/nextjs-developer/references/data-fetching.md",
+      "sha": "97fd2b52e7eaa8b47902baeec8ded134382e012a"
+    },
+    {
+      "path": "plugin/skills/nextjs-developer/references/deployment.md",
+      "sha": "e587ecf2f7f2c85e28844600071a0d9edcaf328a"
+    },
+    {
+      "path": "plugin/skills/nextjs-developer/references/server-actions.md",
+      "sha": "115d7d610e622f9a944d332658ba602dd7f89123"
+    },
+    {
+      "path": "plugin/skills/nextjs-developer/references/server-components.md",
+      "sha": "9c2a8c0fcfc7bd0ab43f61d532a495ddafd11d1e"
+    }
+  ]
+}

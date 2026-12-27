@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/api-designer/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/api-designer/SKILL.md",
+      "sha": "63ca1216eca3cc4962caa6ca44d31bc5f1649694"
+    },
+    {
+      "path": "plugin/skills/api-designer/references/error-handling.md",
+      "sha": "c848050ab2fe91031168f1765e8972727e73eaec"
+    },
+    {
+      "path": "plugin/skills/api-designer/references/openapi.md",
+      "sha": "8448e6abe280f04b57cdfd8b10c195c84201506c"
+    },
+    {
+      "path": "plugin/skills/api-designer/references/pagination.md",
+      "sha": "6d8995c70bcf0090e66a54b962b6b091b69f33a4"
+    },
+    {
+      "path": "plugin/skills/api-designer/references/rest-patterns.md",
+      "sha": "6f493d367cbf150311d0c79eb90e8347e370e123"
+    },
+    {
+      "path": "plugin/skills/api-designer/references/versioning.md",
+      "sha": "c4840b1f3b82adead9fcdba34b219c386be49edd"
+    }
+  ]
+}

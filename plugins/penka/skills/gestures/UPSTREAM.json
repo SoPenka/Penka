@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/emilkowalski/skills",
+  "revision": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+  "upstream_dir": "skills/gestures/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "skills/gestures/SKILL.md",
+      "sha": "07181ab84e125aa111a8fb12b5771edd3f71ef06"
+    }
+  ]
+}

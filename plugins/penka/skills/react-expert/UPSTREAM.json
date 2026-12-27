@@ -1,0 +1,40 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/react-expert/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/react-expert/SKILL.md",
+      "sha": "6e0dbb6e7999ee1b6e180535056daaa43ad0bf83"
+    },
+    {
+      "path": "plugin/skills/react-expert/references/hooks-patterns.md",
+      "sha": "7877b85c0bed459b5d049594be379445ad1aed30"
+    },
+    {
+      "path": "plugin/skills/react-expert/references/migration-class-to-modern.md",
+      "sha": "023dacf20338d37d9a7da9c1c4ca22af51070528"
+    },
+    {
+      "path": "plugin/skills/react-expert/references/performance.md",
+      "sha": "139d4fbe4c1a41d255d56cf13c225b8c07f5e4f7"
+    },
+    {
+      "path": "plugin/skills/react-expert/references/react-19-features.md",
+      "sha": "fb20527455c56661424d9942cf1b16634543936a"
+    },
+    {
+      "path": "plugin/skills/react-expert/references/server-components.md",
+      "sha": "70c171bd891fd3c993d9ac825119e21d331835cf"
+    },
+    {
+      "path": "plugin/skills/react-expert/references/state-management.md",
+      "sha": "99dd14c91f54ef28793bd94d6683b45600e2aea4"
+    },
+    {
+      "path": "plugin/skills/react-expert/references/testing-react.md",
+      "sha": "344c20868e44ad7ea0d818b143d43526316f5fa0"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/nestjs-expert/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/nestjs-expert/SKILL.md",
+      "sha": "29957e49cd456ab6de180e04b6a25ebb94cb2a9d"
+    },
+    {
+      "path": "plugin/skills/nestjs-expert/references/authentication.md",
+      "sha": "e173c5ed4cfc9083af6c8ac0ea8eca6a64cddc61"
+    },
+    {
+      "path": "plugin/skills/nestjs-expert/references/controllers-routing.md",
+      "sha": "1644ffc841811cb1a710b8b576f96361c1feb881"
+    },
+    {
+      "path": "plugin/skills/nestjs-expert/references/dtos-validation.md",
+      "sha": "662f7093eda1d9645543535c167a0710e01d0a33"
+    },
+    {
+      "path": "plugin/skills/nestjs-expert/references/migration-from-express.md",
+      "sha": "de7938a44b7c3ac8da71f117d59138f2e7f74304"
+    },
+    {
+      "path": "plugin/skills/nestjs-expert/references/services-di.md",
+      "sha": "394d274476a882bf3f3cd29eca39807f10f473eb"
+    },
+    {
+      "path": "plugin/skills/nestjs-expert/references/testing-patterns.md",
+      "sha": "b7a3522d317b02efaac2fe16c6188726e635d29a"
+    }
+  ]
+}

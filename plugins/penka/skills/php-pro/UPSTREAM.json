@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/php-pro/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/php-pro/SKILL.md",
+      "sha": "5e47559148cd9f817637ca4e29ba7a677c04ef27"
+    },
+    {
+      "path": "plugin/skills/php-pro/references/async-patterns.md",
+      "sha": "dfd7917c2bd4245f09dea0da2408f8e92c74ec4e"
+    },
+    {
+      "path": "plugin/skills/php-pro/references/laravel-patterns.md",
+      "sha": "f316f4836595faac608d994d40e283e3f3dadb82"
+    },
+    {
+      "path": "plugin/skills/php-pro/references/modern-php-features.md",
+      "sha": "28ee4a12e88c02c802b9ce04d5903780b4057d2b"
+    },
+    {
+      "path": "plugin/skills/php-pro/references/symfony-patterns.md",
+      "sha": "08e8053b25b0cb1309e24e4b8cce4d2d7ad2176f"
+    },
+    {
+      "path": "plugin/skills/php-pro/references/testing-quality.md",
+      "sha": "d95b1c2d17fe3b38d66624ce4626ff4543fe6063"
+    }
+  ]
+}

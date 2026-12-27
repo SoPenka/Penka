@@ -1,0 +1,2 @@
+# Production hardening
+All 180 skill documents were retrieved and checked for exact duplicate bodies; none found. Semantic overlap remains. Six core workflows strengthened; no skills deleted. Routing script is a heuristic helper, not automatic host routing. Four unit tests passed. External upstream imports, full semantic review, production project benchmarks and live connector tests remain pending.

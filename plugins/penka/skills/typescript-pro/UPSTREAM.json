@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/typescript-pro/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/typescript-pro/SKILL.md",
+      "sha": "58db69ab4665ec220cd809b738bd3cb34df05e30"
+    },
+    {
+      "path": "plugin/skills/typescript-pro/references/advanced-types.md",
+      "sha": "c7f8cc47c66a3f688fc75fb2f9c895081a8c1564"
+    },
+    {
+      "path": "plugin/skills/typescript-pro/references/configuration.md",
+      "sha": "87574fbd44e67521164555eb01d00df48dc9fc94"
+    },
+    {
+      "path": "plugin/skills/typescript-pro/references/patterns.md",
+      "sha": "d88258d8b84a7f9fd3d2a56ce9d20fd18058947d"
+    },
+    {
+      "path": "plugin/skills/typescript-pro/references/type-guards.md",
+      "sha": "f45469f9cee01dd0297adf476ea1d3241c8cfa34"
+    },
+    {
+      "path": "plugin/skills/typescript-pro/references/utility-types.md",
+      "sha": "5c59c8c989eb5b79b48faaa2322864f73121e980"
+    }
+  ]
+}

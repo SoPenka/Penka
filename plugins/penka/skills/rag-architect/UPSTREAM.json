@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/rag-architect/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/rag-architect/SKILL.md",
+      "sha": "4c4a9b9c1dfd1c4746ead35e34f47b1101e24781"
+    },
+    {
+      "path": "plugin/skills/rag-architect/references/chunking-strategies.md",
+      "sha": "75321e58e87cb48d6fb8d841e763881efcb500da"
+    },
+    {
+      "path": "plugin/skills/rag-architect/references/embedding-models.md",
+      "sha": "480d79f733c3c6f65726a25e65db94f1f56c543c"
+    },
+    {
+      "path": "plugin/skills/rag-architect/references/rag-evaluation.md",
+      "sha": "a157204a3bdaa3743a55f3611676b1deb202148a"
+    },
+    {
+      "path": "plugin/skills/rag-architect/references/retrieval-optimization.md",
+      "sha": "1cfdc49049f8d985fa70d4f80f11c89c4c73caed"
+    },
+    {
+      "path": "plugin/skills/rag-architect/references/vector-databases.md",
+      "sha": "9fa65df86b843d8e15503e87cc65cea0e8a59403"
+    }
+  ]
+}

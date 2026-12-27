@@ -1,0 +1,1 @@
+Tools are optional external executables, not bundled binaries or MCP connections. Prefer existing lockfile-pinned versions. Do not auto-install or run untrusted scripts. Record tool version, command, exit status, evidence and limitations.

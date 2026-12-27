@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/python-pro/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/python-pro/SKILL.md",
+      "sha": "4477bcbbce4164c2f2fd056d4149fa35de355b38"
+    },
+    {
+      "path": "plugin/skills/python-pro/references/async-patterns.md",
+      "sha": "b9fbee680573c46cf1ab77ae0ce8eb7a0c0710b4"
+    },
+    {
+      "path": "plugin/skills/python-pro/references/packaging.md",
+      "sha": "b37fc0d2cb3c61b44f561d64c88353bd348d62e6"
+    },
+    {
+      "path": "plugin/skills/python-pro/references/standard-library.md",
+      "sha": "f70edddcb49940f03e2b27fc13ae921f950184f3"
+    },
+    {
+      "path": "plugin/skills/python-pro/references/testing.md",
+      "sha": "7a8798e8e63636b9c82a0a4d287954bcf223ac0d"
+    },
+    {
+      "path": "plugin/skills/python-pro/references/type-system.md",
+      "sha": "8ef495bf6b9b8abbb3da0c8e68f255a3d93f61f8"
+    }
+  ]
+}

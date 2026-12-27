@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/postgres-pro/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/postgres-pro/SKILL.md",
+      "sha": "a87a65e7b61c71c8dc441849f1aff5370e2da990"
+    },
+    {
+      "path": "plugin/skills/postgres-pro/references/extensions.md",
+      "sha": "abb6d7e4980e6def546510ba03d94caf8964047e"
+    },
+    {
+      "path": "plugin/skills/postgres-pro/references/jsonb.md",
+      "sha": "127b38cfe05013a81de6aeb0ca7a2d627ef84ae5"
+    },
+    {
+      "path": "plugin/skills/postgres-pro/references/maintenance.md",
+      "sha": "5534adbfe694300a3090ace383253df3d20536d1"
+    },
+    {
+      "path": "plugin/skills/postgres-pro/references/performance.md",
+      "sha": "0bb3ad7c57ac5823cc9de41bb8209c39978407fe"
+    },
+    {
+      "path": "plugin/skills/postgres-pro/references/replication.md",
+      "sha": "7209bd1a9c432ca8fdc4ba343e8019a64f458a5f"
+    }
+  ]
+}

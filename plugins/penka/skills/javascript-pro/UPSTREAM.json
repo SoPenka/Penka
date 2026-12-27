@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/javascript-pro/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/javascript-pro/SKILL.md",
+      "sha": "f90e23004883a4aed3dab2a186720a0c63b5eea9"
+    },
+    {
+      "path": "plugin/skills/javascript-pro/references/async-patterns.md",
+      "sha": "4f73bf998e467c51f2313c2be05d9c1a475820de"
+    },
+    {
+      "path": "plugin/skills/javascript-pro/references/browser-apis.md",
+      "sha": "85550d3914b55677057c7692b2ee2a5909b0124e"
+    },
+    {
+      "path": "plugin/skills/javascript-pro/references/modern-syntax.md",
+      "sha": "e5075d28fc027c7725088acc9411cd4798161b4b"
+    },
+    {
+      "path": "plugin/skills/javascript-pro/references/modules.md",
+      "sha": "482b247bf10120f28b9dca7f989fdb1353ae05d8"
+    },
+    {
+      "path": "plugin/skills/javascript-pro/references/node-essentials.md",
+      "sha": "690d4ce2c73431df9fdc05f1b557180bf1c19ff5"
+    }
+  ]
+}

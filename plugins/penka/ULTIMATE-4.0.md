@@ -1,0 +1,1 @@
+New original workflow skills; previous skills preserved by overlay. External tools require separate availability and authorization. No automatic installation or deployment. Standalone scanners and generators are not bundled in this release.

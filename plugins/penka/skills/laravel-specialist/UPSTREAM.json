@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/laravel-specialist/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/laravel-specialist/SKILL.md",
+      "sha": "e3ec36a490d1f949d6871e6c6e0fa91961194baf"
+    },
+    {
+      "path": "plugin/skills/laravel-specialist/references/eloquent.md",
+      "sha": "1ec174902a53cd360fcd02c81fc7aee6410d8419"
+    },
+    {
+      "path": "plugin/skills/laravel-specialist/references/livewire.md",
+      "sha": "5a0cd0a6a9956894a58449566c7f357f1e65715b"
+    },
+    {
+      "path": "plugin/skills/laravel-specialist/references/queues.md",
+      "sha": "5623afac6477f20c0cc774ebfb97410c4ada54b2"
+    },
+    {
+      "path": "plugin/skills/laravel-specialist/references/routing.md",
+      "sha": "6b3acbab64664a3a659aa774cd6b93f27f944c0c"
+    },
+    {
+      "path": "plugin/skills/laravel-specialist/references/testing.md",
+      "sha": "bc6e31f1a1c18a90ad7943037b5eafc89f6a6534"
+    }
+  ]
+}

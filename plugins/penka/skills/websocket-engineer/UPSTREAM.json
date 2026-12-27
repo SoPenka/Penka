@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/websocket-engineer/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/websocket-engineer/SKILL.md",
+      "sha": "8d69767a8edd08d4e4f014060a0570eae6631c75"
+    },
+    {
+      "path": "plugin/skills/websocket-engineer/references/alternatives.md",
+      "sha": "175e10b568cfb708b3c256953b81b475a151678a"
+    },
+    {
+      "path": "plugin/skills/websocket-engineer/references/patterns.md",
+      "sha": "943c6c3f1b364dfeaede4c9f1087883f398357d6"
+    },
+    {
+      "path": "plugin/skills/websocket-engineer/references/protocol.md",
+      "sha": "f91f60c222e1a8166e78c7936eeab0c94fddd857"
+    },
+    {
+      "path": "plugin/skills/websocket-engineer/references/scaling.md",
+      "sha": "f5f08c3cc2a20d088bea0adffc88855209008646"
+    },
+    {
+      "path": "plugin/skills/websocket-engineer/references/security.md",
+      "sha": "7af108a8382e798deed491d812632ba5a49e6eab"
+    }
+  ]
+}

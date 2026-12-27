@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/sql-pro/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/sql-pro/SKILL.md",
+      "sha": "ea64f51f11701f86afe3236652ec5b86b9f8827f"
+    },
+    {
+      "path": "plugin/skills/sql-pro/references/database-design.md",
+      "sha": "fa4af7216868509e4d4ad05fbd761ac1e5d48af8"
+    },
+    {
+      "path": "plugin/skills/sql-pro/references/dialect-differences.md",
+      "sha": "96114ff7cc6928fcf92f4e045167df8b2d961068"
+    },
+    {
+      "path": "plugin/skills/sql-pro/references/optimization.md",
+      "sha": "bc0dd3df99ad0bc6cbb0d62a182de6b398d72d74"
+    },
+    {
+      "path": "plugin/skills/sql-pro/references/query-patterns.md",
+      "sha": "9fb23cee47d0996e8d09b37ecf210daa10e5d0bb"
+    },
+    {
+      "path": "plugin/skills/sql-pro/references/window-functions.md",
+      "sha": "25c2aca70803150421620e0a16c360dc599ade2e"
+    }
+  ]
+}

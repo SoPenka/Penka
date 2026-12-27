@@ -1,0 +1,20 @@
+{
+  "name": "penka-public",
+  "interface": {
+    "displayName": "Penka"
+  },
+  "plugins": [
+    {
+      "name": "parsa-dev-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/penka"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

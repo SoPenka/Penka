@@ -1,0 +1,205 @@
+{
+  "frontend-design": {
+    "repo": "https://github.com/anthropics/skills",
+    "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "path": "skills/frontend-design"
+  },
+  "canvas-design": {
+    "repo": "https://github.com/anthropics/skills",
+    "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "path": "skills/canvas-design"
+  },
+  "web-artifacts-builder": {
+    "repo": "https://github.com/anthropics/skills",
+    "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "path": "skills/web-artifacts-builder"
+  },
+  "ui-ux-pro-max": {
+    "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "revision": "379cf5c88b5e7978040eb244b8e1ad684e4e63f6",
+    "path": ".claude/skills/ui-ux-pro-max"
+  },
+  "shadcn": {
+    "repo": "https://github.com/shadcn-ui/ui",
+    "revision": "b37b8de86abf8da35698ac8a0249118959330ed6",
+    "path": "skills/shadcn"
+  },
+  "ui-animation": {
+    "repo": "https://github.com/mblode/agent-skills",
+    "revision": "48a75f802c410eb41edb2c5ebe6896aa07156f7e",
+    "path": "skills/ui-animation"
+  },
+  "web-asset-generator": {
+    "repo": "https://github.com/jackspace/claudeskillz",
+    "revision": "aef4e299d1ae508f75ad9ba62df438bb5dcb3204",
+    "path": "skills/web-asset-generator"
+  },
+  "frontend-slides": {
+    "repo": "https://github.com/zarazhangrui/frontend-slides",
+    "revision": "9906a34d640d2111f724544cbc50f7f130569ae1",
+    "path": "plugins/frontend-slides/skills/frontend-slides"
+  },
+  "api-designer": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/api-designer/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "fastapi-expert": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/fastapi-expert/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "javascript-pro": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/javascript-pro/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "laravel-specialist": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/laravel-specialist/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "mcp-developer": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/mcp-developer/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "nestjs-expert": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/nestjs-expert/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "nextjs-developer": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/nextjs-developer/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "php-pro": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/php-pro/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "playwright-expert": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/playwright-expert/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "postgres-pro": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/postgres-pro/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "python-pro": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/python-pro/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "rag-architect": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/rag-architect/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "react-expert": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/react-expert/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "sql-pro": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/sql-pro/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "typescript-pro": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/typescript-pro/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "websocket-engineer": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/websocket-engineer/",
+    "license": "MIT",
+    "version": "1.1.1"
+  },
+  "wordpress-pro": {
+    "repo": "https://github.com/jeffallan/claude-skills",
+    "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "path": "plugin/skills/wordpress-pro/",
+    "license": "MIT",
+    "version": "1.1.0"
+  },
+  "ponytail": {
+    "repo": "https://github.com/DietrichGebert/ponytail",
+    "revision": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+    "path": "skills/ponytail/",
+    "license": "MIT"
+  },
+  "animation-performance": {
+    "repo": "https://github.com/emilkowalski/skills",
+    "revision": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "path": "skills/animation-performance/",
+    "license": "MIT"
+  },
+  "emil-design-eng": {
+    "repo": "https://github.com/emilkowalski/skills",
+    "revision": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "path": "skills/emil-design-eng/",
+    "license": "MIT"
+  },
+  "gestures": {
+    "repo": "https://github.com/emilkowalski/skills",
+    "revision": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+    "path": "skills/gestures/",
+    "license": "MIT"
+  },
+  "domain-modeling": {
+    "repo": "https://github.com/mattpocock/skills",
+    "revision": "9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280",
+    "path": "skills/engineering/domain-modeling/",
+    "license": "MIT"
+  },
+  "matt-handoff-reference": {
+    "repo": "https://github.com/mattpocock/skills",
+    "revision": "9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280",
+    "path": "skills/productivity/handoff/",
+    "local_path": "skills/penka-engineering/references/matt-handoff/",
+    "license": "MIT"
+  },
+  "supabase-postgres-best-practices": {
+    "repo": "https://github.com/supabase/agent-skills",
+    "revision": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+    "path": "skills/supabase-postgres-best-practices/",
+    "license": "MIT",
+    "version": "1.1.1"
+  }
+}

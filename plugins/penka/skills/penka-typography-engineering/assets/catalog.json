@@ -1,0 +1,571 @@
+{
+  "Vazirmatn": {
+    "faces": {
+      "100": {
+        "file": "Vazirmatn-100.woff2",
+        "bytes": 77712,
+        "sha256": "6e42a43dab2f99e462eec06b52c58827790ad9131eb843aff9c768fe1780956b",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "200": {
+        "file": "Vazirmatn-200.woff2",
+        "bytes": 80516,
+        "sha256": "7fa38783bfa49a9e9b6f2d54081e89c4b8602fc3bd9faaaf81578ef40aff8654",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "300": {
+        "file": "Vazirmatn-300.woff2",
+        "bytes": 81388,
+        "sha256": "73e5f6246dcf02e2dd8b61a9f5b54f040c37ca3ad258e086e69786381807ca83",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "400": {
+        "file": "Vazirmatn-400.woff2",
+        "bytes": 79984,
+        "sha256": "c6fdca068b605469d39068420ccfb60d48f364c38e6181ffb87937c43c4cf81e",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "500": {
+        "file": "Vazirmatn-500.woff2",
+        "bytes": 80508,
+        "sha256": "8a3c761684cd9f9815e569bfb710bf884f1651cb23505e70baafc267032b342f",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "600": {
+        "file": "Vazirmatn-600.woff2",
+        "bytes": 80412,
+        "sha256": "e3ae339d990e55c7771ef2f1d5748773c17e81b92a2cc15348c54ecae5793e3c",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "700": {
+        "file": "Vazirmatn-700.woff2",
+        "bytes": 80964,
+        "sha256": "2d768316b04e35c957ce45c9e89bcdede1c314a0114e017470fe05e27fe4e915",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "800": {
+        "file": "Vazirmatn-800.woff2",
+        "bytes": 80876,
+        "sha256": "c4fe472da25e2bc54c1b85cf88290f7ca86b35708f1a843656dac8d783bdd409",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "900": {
+        "file": "Vazirmatn-900.woff2",
+        "bytes": 80052,
+        "sha256": "bb3405be35ff260c1fc6c3e6ffa5e8b125def558cc378123763ecfa03da339f9",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      }
+    },
+    "check_permission": false,
+    "notices": [
+      "Copyright 2015 The Vazirmatn Project Authors (https://github.com/rastikerdar/vazirmatn)\nThis Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL\nhttps://scripts.sil.org/OFL"
+    ],
+    "licenses": [
+      "OFL.txt"
+    ]
+  },
+  "Vazir": {
+    "faces": {
+      "100": {
+        "file": "Vazir-100.woff2",
+        "bytes": 37904,
+        "sha256": "3d3175034f2068236fd87cb4cf98fddab3aa3643ae21d9e55e8ddb906008cb4c",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "300": {
+        "file": "Vazir-300.woff2",
+        "bytes": 42856,
+        "sha256": "6ebd8590038067efec8bc1a84896f8a6dd670481b0213d3c0c957d4cb5d06133",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "400": {
+        "file": "Vazir-400.woff2",
+        "bytes": 36284,
+        "sha256": "be784dbba89f3e4d8ba2d7167e809e93f866bb09faa3f2f579ba4a32fdf48937",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "500": {
+        "file": "Vazir-500.woff2",
+        "bytes": 38076,
+        "sha256": "3c3c32e1941da6264fee29a967dbfc4d8ca72abcaf9adbd61a9a5b7d524f4c1a",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "700": {
+        "file": "Vazir-700.woff2",
+        "bytes": 38356,
+        "sha256": "b128446208688b32b54bac4482649194f74226be5dd3dd33b33f05f7b62edb4d",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "900": {
+        "file": "Vazir-900.woff2",
+        "bytes": 39688,
+        "sha256": "17714414779a449dad32f28f640ef7443e927b16e600c111e4a424b4311d8a56",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      }
+    },
+    "check_permission": false,
+    "notices": [
+      "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nDejaVu changes are in public domain\nChanges by Saber Rastikerdar are in public domain.\nNon-Arabic(Latin) glyphs and data in extended version are imported from Roboto font under the Apache License, Version 2.0.\nChanges by Saber Rastikerdar are in public domain.\nGlyphs and data from Roboto font are licensed under the Apache License, Version 2.0.\n\nFonts are (c) Bitstream (see below). DejaVu changes are in public domain. \n\nBitstream Vera Fonts Copyright\n------------------------------\n\nCopyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is\na trademark of Bitstream, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof the fonts accompanying this license (\"Fonts\") and associated\ndocumentation files (the \"Font Software\"), to reproduce and distribute the\nFont Software, including without limitation the rights to use, copy, merge,\npublish, distribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright and trademark notices and this permission notice shall\nbe included in all copies of one or more of the Font Software typefaces.\n\nThe Font Software may be modified, altered, or added to, and in particular\nthe designs of glyphs or characters in the Fonts may be modified and\nadditional glyphs or characters may be added to the Fonts, only if the fonts\nare renamed to names not containing either the words \"Bitstream\" or the word\n\"Vera\".\n\nThis License becomes null and void to the extent applicable to Fonts or Font\nSoftware that has been modified and is distributed under the \"Bitstream\nVera\" names.\n\nThe Font Software may be sold as part of a larger software package but no\ncopy of one or more of the Font Software typefaces may be sold by itself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,\nTRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME\nFOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING\nANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF\nTHE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE\nFONT SOFTWARE.\n\nExcept as contained in this notice, the names of Gnome, the Gnome\nFoundation, and Bitstream Inc., shall not be used in advertising or\notherwise to promote the sale, use or other dealings in this Font Software\nwithout prior written authorization from the Gnome Foundation or Bitstream\nInc., respectively. For further information, contact: fonts at gnome dot\norg. \nhttps://dejavu-fonts.github.io/License.html\nhttp://www.apache.org/licenses/LICENSE-2.0"
+    ],
+    "licenses": [
+      "Apache.txt"
+    ]
+  },
+  "Vazir-FD": {
+    "faces": {
+      "100": {
+        "file": "Vazir-FD-100.woff2",
+        "bytes": 40140,
+        "sha256": "b64190456bcb3da3772f0cc19b52b29604d326f409f04ffd7c09728616cbe2bb",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "300": {
+        "file": "Vazir-FD-300.woff2",
+        "bytes": 47392,
+        "sha256": "16e8f7124b8a6d2cd90a8be6baf125d40e342693ff34a3048c5520a771695b50",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "400": {
+        "file": "Vazir-FD-400.woff2",
+        "bytes": 36768,
+        "sha256": "8e6e1f96afce3307a1b060b4c8db298d1d598d5d5deae8ea56f885dc008f48af",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "500": {
+        "file": "Vazir-FD-500.woff2",
+        "bytes": 48660,
+        "sha256": "ca80e596c72fc9744b1c157893412c4a010b7c44c08e00c36f7d390370a5be9e",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "700": {
+        "file": "Vazir-FD-700.woff2",
+        "bytes": 40436,
+        "sha256": "00bbb0ed947361c091c1451b74c0cc168cb3cebbfb601fb99ff460d9935f1235",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "900": {
+        "file": "Vazir-FD-900.woff2",
+        "bytes": 40544,
+        "sha256": "9f53f9b56f137dc6c7fe8246d11f588655935df7b8f2109de8b6b323b20c411c",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      }
+    },
+    "check_permission": false,
+    "notices": [
+      "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nDejaVu changes are in public domain\nChanges by Saber Rastikerdar are in public domain.\nNon-Arabic(Latin) glyphs and data in extended version are imported from Roboto font under the Apache License, Version 2.0.\nChanges by Saber Rastikerdar are in public domain.\nGlyphs and data from Roboto font are licensed under the Apache License, Version 2.0.\n\nFonts are (c) Bitstream (see below). DejaVu changes are in public domain. \n\nBitstream Vera Fonts Copyright\n------------------------------\n\nCopyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is\na trademark of Bitstream, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof the fonts accompanying this license (\"Fonts\") and associated\ndocumentation files (the \"Font Software\"), to reproduce and distribute the\nFont Software, including without limitation the rights to use, copy, merge,\npublish, distribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright and trademark notices and this permission notice shall\nbe included in all copies of one or more of the Font Software typefaces.\n\nThe Font Software may be modified, altered, or added to, and in particular\nthe designs of glyphs or characters in the Fonts may be modified and\nadditional glyphs or characters may be added to the Fonts, only if the fonts\nare renamed to names not containing either the words \"Bitstream\" or the word\n\"Vera\".\n\nThis License becomes null and void to the extent applicable to Fonts or Font\nSoftware that has been modified and is distributed under the \"Bitstream\nVera\" names.\n\nThe Font Software may be sold as part of a larger software package but no\ncopy of one or more of the Font Software typefaces may be sold by itself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,\nTRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME\nFOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING\nANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF\nTHE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE\nFONT SOFTWARE.\n\nExcept as contained in this notice, the names of Gnome, the Gnome\nFoundation, and Bitstream Inc., shall not be used in advertising or\notherwise to promote the sale, use or other dealings in this Font Software\nwithout prior written authorization from the Gnome Foundation or Bitstream\nInc., respectively. For further information, contact: fonts at gnome dot\norg. \nhttp://dejavu.sourceforge.net/wiki/index.php/License\nhttp://www.apache.org/licenses/LICENSE-2.0"
+    ],
+    "licenses": [
+      "Apache.txt"
+    ]
+  },
+  "Sahel": {
+    "faces": {
+      "400": {
+        "file": "Sahel-400.woff2",
+        "bytes": 35364,
+        "sha256": "83764ce5f16cf58428f6719b95ceaf57cd31cda4f2915fe944b5742adbe7f8f7",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "700": {
+        "file": "Sahel-700.woff2",
+        "bytes": 35520,
+        "sha256": "dc59cd49446674885892e2160fe6e2803d3bd264b07b41786ca8d21aa880deaf",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "900": {
+        "file": "Sahel-900.woff2",
+        "bytes": 36032,
+        "sha256": "4906212ff56ec9a888fe75f3de116e6d7e57629996e60e79ed7b7df85080f06f",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      }
+    },
+    "check_permission": false,
+    "notices": [
+      "Copyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nBased on DejaVu font.\nNon-Arabic(Latin) glyphs and data are imported from Open Sans font under the Apache License, Version 2.0.\nSIL Open Font License 1.1\nCopyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nhttp://scripts.sil.org/OFL_web",
+      "Copyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nBased on DejaVu font.\nNon-Arabic(latin) glyphs and data are imported from Open Sans font under the Apache License, Version 2.0.\nCopyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nhttp://scripts.sil.org/OFL_web",
+      "Copyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nBased on DejaVu font.\nNon-Arabic(Latin) glyphs and data are imported from Open Sans font under the Apache License, Version 2.0.\nCopyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nhttp://scripts.sil.org/OFL_web"
+    ],
+    "licenses": [
+      "OFL.txt",
+      "Apache.txt"
+    ]
+  },
+  "Sahel-FD": {
+    "faces": {
+      "400": {
+        "file": "Sahel-FD-400.woff2",
+        "bytes": 34436,
+        "sha256": "6e0da595a4f34c8ff68a92b04544fe9dd41a7ca979ae5577375b36fbc5397175",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "700": {
+        "file": "Sahel-FD-700.woff2",
+        "bytes": 34660,
+        "sha256": "2e5c667319507c90a9668e186a8e3eb7b962697bea8c9960b568be51a4a9757f",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "900": {
+        "file": "Sahel-FD-900.woff2",
+        "bytes": 35004,
+        "sha256": "33cc544d4fc62a6a4e7084b16ffb81aa9cbf6a6333f99dfa4e2afde844d5f6c8",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      }
+    },
+    "check_permission": false,
+    "notices": [
+      "Copyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nBased on DejaVu font.\nNon-Arabic(Latin) glyphs and data are imported from Open Sans font under the Apache License, Version 2.0.\nSIL Open Font License 1.1\nCopyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nhttp://scripts.sil.org/OFL_web",
+      "Copyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nBased on DejaVu font.\nNon-Arabic(latin) glyphs and data are imported from Open Sans font under the Apache License, Version 2.0.\nCopyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nhttp://scripts.sil.org/OFL_web",
+      "Copyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nBased on DejaVu font.\nNon-Arabic(Latin) glyphs and data are imported from Open Sans font under the Apache License, Version 2.0.\nCopyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nhttp://scripts.sil.org/OFL_web"
+    ],
+    "licenses": [
+      "OFL.txt",
+      "Apache.txt"
+    ]
+  },
+  "Shabnam": {
+    "faces": {
+      "300": {
+        "file": "Shabnam-300.woff2",
+        "bytes": 47628,
+        "sha256": "7c16a8efdbc656d1b09bfe11d0ea1e16d2cda7f9917c1bc8cc0dba0ad18ab57d",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "400": {
+        "file": "Shabnam-400.woff2",
+        "bytes": 37396,
+        "sha256": "7dbb399a959c83adb3b53c20876ff76c157c9489879398bcb5f04091b8cabd98",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "700": {
+        "file": "Shabnam-700.woff2",
+        "bytes": 40984,
+        "sha256": "202bb1583f727e4cd9185de33a54a5d9d213b5e28d9073fd151fae5d9d2436f9",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      }
+    },
+    "check_permission": false,
+    "notices": [
+      "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nDejaVu changes are in public domain\nCopyright (c) 2015 by Saber Rastikerdar. All Rights Reserved.\nNon-Arabic(Latin) glyphs and data are imported from Roboto font under the Apache License, Version 2.0.\nChanges to Arabic glyphs by me are under SIL Open Font License 1.1\nGlyphs and data from Roboto font are licensed under the Apache License, Version 2.0.\n\nFonts are (c) Bitstream (see below). DejaVu changes are in public domain. \n\nBitstream Vera Fonts Copyright\n------------------------------\n\nCopyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is\na trademark of Bitstream, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof the fonts accompanying this license (\"Fonts\") and associated\ndocumentation files (the \"Font Software\"), to reproduce and distribute the\nFont Software, including without limitation the rights to use, copy, merge,\npublish, distribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright and trademark notices and this permission notice shall\nbe included in all copies of one or more of the Font Software typefaces.\n\nThe Font Software may be modified, altered, or added to, and in particular\nthe designs of glyphs or characters in the Fonts may be modified and\nadditional glyphs or characters may be added to the Fonts, only if the fonts\nare renamed to names not containing either the words \"Bitstream\" or the word\n\"Vera\".\n\nThis License becomes null and void to the extent applicable to Fonts or Font\nSoftware that has been modified and is distributed under the \"Bitstream\nVera\" names.\n\nThe Font Software may be sold as part of a larger software package but no\ncopy of one or more of the Font Software typefaces may be sold by itself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,\nTRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME\nFOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING\nANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF\nTHE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE\nFONT SOFTWARE.\n\nExcept as contained in this notice, the names of Gnome, the Gnome\nFoundation, and Bitstream Inc., shall not be used in advertising or\notherwise to promote the sale, use or other dealings in this Font Software\nwithout prior written authorization from the Gnome Foundation or Bitstream\nInc., respectively. For further information, contact: fonts at gnome dot\norg. \nhttp://scripts.sil.org/OFL_web \nhttp://dejavu.sourceforge.net/wiki/index.php/License\nhttp://www.apache.org/licenses/LICENSE-2.0"
+    ],
+    "licenses": [
+      "OFL.txt",
+      "Apache.txt"
+    ]
+  },
+  "Shabnam-FD": {
+    "faces": {
+      "300": {
+        "file": "Shabnam-FD-300.woff2",
+        "bytes": 45796,
+        "sha256": "51f0cc4ea889a55755926e1943feee7118d63fd28c5ebb41d2534a02111403ce",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "400": {
+        "file": "Shabnam-FD-400.woff2",
+        "bytes": 36188,
+        "sha256": "d2c504d7a0a7a85cf1b606c278b8edb59b5aa050ad87165a3052c3fc01c6d2c0",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "700": {
+        "file": "Shabnam-FD-700.woff2",
+        "bytes": 39828,
+        "sha256": "e2c50d5a0a9389929670e93b1b105c1876fd78508aca83d97c861fd869b6a0e7",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      }
+    },
+    "check_permission": false,
+    "notices": [
+      "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nDejaVu changes are in public domain\nCopyright (c) 2015 by Saber Rastikerdar. All Rights Reserved.\nNon-Arabic(Latin) glyphs and data are imported from Roboto font under the Apache License, Version 2.0.\nChanges to Arabic glyphs by me are under SIL Open Font License 1.1\nGlyphs and data from Roboto font are licensed under the Apache License, Version 2.0.\n\nFonts are (c) Bitstream (see below). DejaVu changes are in public domain. \n\nBitstream Vera Fonts Copyright\n------------------------------\n\nCopyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is\na trademark of Bitstream, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof the fonts accompanying this license (\"Fonts\") and associated\ndocumentation files (the \"Font Software\"), to reproduce and distribute the\nFont Software, including without limitation the rights to use, copy, merge,\npublish, distribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright and trademark notices and this permission notice shall\nbe included in all copies of one or more of the Font Software typefaces.\n\nThe Font Software may be modified, altered, or added to, and in particular\nthe designs of glyphs or characters in the Fonts may be modified and\nadditional glyphs or characters may be added to the Fonts, only if the fonts\nare renamed to names not containing either the words \"Bitstream\" or the word\n\"Vera\".\n\nThis License becomes null and void to the extent applicable to Fonts or Font\nSoftware that has been modified and is distributed under the \"Bitstream\nVera\" names.\n\nThe Font Software may be sold as part of a larger software package but no\ncopy of one or more of the Font Software typefaces may be sold by itself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,\nTRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME\nFOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING\nANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF\nTHE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE\nFONT SOFTWARE.\n\nExcept as contained in this notice, the names of Gnome, the Gnome\nFoundation, and Bitstream Inc., shall not be used in advertising or\notherwise to promote the sale, use or other dealings in this Font Software\nwithout prior written authorization from the Gnome Foundation or Bitstream\nInc., respectively. For further information, contact: fonts at gnome dot\norg. \nhttp://scripts.sil.org/OFL_web \nhttp://dejavu.sourceforge.net/wiki/index.php/License\nhttp://www.apache.org/licenses/LICENSE-2.0"
+    ],
+    "licenses": [
+      "OFL.txt",
+      "Apache.txt"
+    ]
+  },
+  "Samim": {
+    "faces": {
+      "400": {
+        "file": "Samim-400.woff2",
+        "bytes": 35664,
+        "sha256": "e3be18f708f036d48461aad16b4e85fea7f4b4e867d7b0f995a0c2719dd47066",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "700": {
+        "file": "Samim-700.woff2",
+        "bytes": 39192,
+        "sha256": "85b66ace83d263c7a9df983414f233da37097f534ae08c54e1a4b04e78a9506a",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      }
+    },
+    "check_permission": false,
+    "notices": [
+      "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nDejaVu changes are in public domain\nCopyright (c) 2015 by Saber Rastikerdar. All Rights Reserved.\nNon-Arabic(Latin) glyphs and data are imported from Open Sans font under the Apache License, Version 2.0.\nChanges to Arabic glyphs by me are under SIL Open Font License 1.1\nGlyphs and data from Open Sans font are licensed under the Apache License, Version 2.0.\n\nFonts are (c) Bitstream (see below). DejaVu changes are in public domain. \n\nBitstream Vera Fonts Copyright\n------------------------------\n\nCopyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is\na trademark of Bitstream, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof the fonts accompanying this license (\"Fonts\") and associated\ndocumentation files (the \"Font Software\"), to reproduce and distribute the\nFont Software, including without limitation the rights to use, copy, merge,\npublish, distribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright and trademark notices and this permission notice shall\nbe included in all copies of one or more of the Font Software typefaces.\n\nThe Font Software may be modified, altered, or added to, and in particular\nthe designs of glyphs or characters in the Fonts may be modified and\nadditional glyphs or characters may be added to the Fonts, only if the fonts\nare renamed to names not containing either the words \"Bitstream\" or the word\n\"Vera\".\n\nThis License becomes null and void to the extent applicable to Fonts or Font\nSoftware that has been modified and is distributed under the \"Bitstream\nVera\" names.\n\nThe Font Software may be sold as part of a larger software package but no\ncopy of one or more of the Font Software typefaces may be sold by itself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,\nTRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME\nFOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING\nANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF\nTHE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE\nFONT SOFTWARE.\n\nExcept as contained in this notice, the names of Gnome, the Gnome\nFoundation, and Bitstream Inc., shall not be used in advertising or\notherwise to promote the sale, use or other dealings in this Font Software\nwithout prior written authorization from the Gnome Foundation or Bitstream\nInc., respectively. For further information, contact: fonts at gnome dot\norg. \n\nhttp://scripts.sil.org/OFL_web \nhttp://dejavu.sourceforge.net/wiki/index.php/License\nhttp://www.apache.org/licenses/LICENSE-2.0"
+    ],
+    "licenses": [
+      "OFL.txt",
+      "Apache.txt"
+    ]
+  },
+  "Samim-FD": {
+    "faces": {
+      "400": {
+        "file": "Samim-FD-400.woff2",
+        "bytes": 34728,
+        "sha256": "30d1f94ea511e2fec16f7d9ae8e21696bd74b9b9f32d7389edd180e587ee7c33",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "700": {
+        "file": "Samim-FD-700.woff2",
+        "bytes": 38248,
+        "sha256": "abc07d80038b8ecf9a1b672256419c2c023b4d3ccaece2ff18ac08938fe1c752",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      }
+    },
+    "check_permission": false,
+    "notices": [
+      "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nDejaVu changes are in public domain\nCopyright (c) 2015 by Saber Rastikerdar. All Rights Reserved.\nNon-Arabic(Latin) glyphs and data are imported from Open Sans font under the Apache License, Version 2.0.\nChanges to Arabic glyphs by me are under SIL Open Font License 1.1\nGlyphs and data from Open Sans font are licensed under the Apache License, Version 2.0.\n\nFonts are (c) Bitstream (see below). DejaVu changes are in public domain. \n\nBitstream Vera Fonts Copyright\n------------------------------\n\nCopyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is\na trademark of Bitstream, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof the fonts accompanying this license (\"Fonts\") and associated\ndocumentation files (the \"Font Software\"), to reproduce and distribute the\nFont Software, including without limitation the rights to use, copy, merge,\npublish, distribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright and trademark notices and this permission notice shall\nbe included in all copies of one or more of the Font Software typefaces.\n\nThe Font Software may be modified, altered, or added to, and in particular\nthe designs of glyphs or characters in the Fonts may be modified and\nadditional glyphs or characters may be added to the Fonts, only if the fonts\nare renamed to names not containing either the words \"Bitstream\" or the word\n\"Vera\".\n\nThis License becomes null and void to the extent applicable to Fonts or Font\nSoftware that has been modified and is distributed under the \"Bitstream\nVera\" names.\n\nThe Font Software may be sold as part of a larger software package but no\ncopy of one or more of the Font Software typefaces may be sold by itself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,\nTRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME\nFOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING\nANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF\nTHE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE\nFONT SOFTWARE.\n\nExcept as contained in this notice, the names of Gnome, the Gnome\nFoundation, and Bitstream Inc., shall not be used in advertising or\notherwise to promote the sale, use or other dealings in this Font Software\nwithout prior written authorization from the Gnome Foundation or Bitstream\nInc., respectively. For further information, contact: fonts at gnome dot\norg. \n\nhttp://scripts.sil.org/OFL_web \nhttp://dejavu.sourceforge.net/wiki/index.php/License\nhttp://www.apache.org/licenses/LICENSE-2.0"
+    ],
+    "licenses": [
+      "OFL.txt",
+      "Apache.txt"
+    ]
+  },
+  "Parastoo": {
+    "faces": {
+      "400": {
+        "file": "Parastoo-400.woff2",
+        "bytes": 44984,
+        "sha256": "f4c031766f0899b9774b543cc2f7c365d66a51b9c063dfa902380f940a442e7f",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      },
+      "700": {
+        "file": "Parastoo-700.woff2",
+        "bytes": 46856,
+        "sha256": "96d0394efe54fd14805c19735d9c607394c2890da96aa4bdf823edff814901ee",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      }
+    },
+    "check_permission": false,
+    "notices": [
+      "Copyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nBased on DejaVu font.\nNon-Arabic(Latin) glyphs and data are imported from Lora font under the Open Font License.\nSIL Open Font License 1.1\nCopyright (c) 2016 by Saber Rastikerdar. All Rights Reserved.\nhttp://scripts.sil.org/OFL_web"
+    ],
+    "licenses": [
+      "OFL.txt"
+    ]
+  },
+  "Tanha-FD": {
+    "faces": {
+      "400": {
+        "file": "Tanha-FD-400.woff2",
+        "bytes": 34996,
+        "sha256": "df8997900a90a1c977bbac934242891c78a9a87a3c1dfc83f9ff68f1a97e8987",
+        "coverage": {
+          "fa": true,
+          "num": true,
+          "latin": true,
+          "ascii": true
+        }
+      }
+    },
+    "check_permission": false,
+    "notices": [
+      "Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.\nDejaVu changes are in public domain\nChanges by Saber Rastikerdar are in public domain.\nChanges by Saber Rastikerdar are in public domain.\n\nFonts are (c) Bitstream (see below). DejaVu changes are in public domain. \n\nBitstream Vera Fonts Copyright\n------------------------------\n\nCopyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is\na trademark of Bitstream, Inc.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof the fonts accompanying this license (\"Fonts\") and associated\ndocumentation files (the \"Font Software\"), to reproduce and distribute the\nFont Software, including without limitation the rights to use, copy, merge,\npublish, distribute, and/or sell copies of the Font Software, and to permit\npersons to whom the Font Software is furnished to do so, subject to the\nfollowing conditions:\n\nThe above copyright and trademark notices and this permission notice shall\nbe included in all copies of one or more of the Font Software typefaces.\n\nThe Font Software may be modified, altered, or added to, and in particular\nthe designs of glyphs or characters in the Fonts may be modified and\nadditional glyphs or characters may be added to the Fonts, only if the fonts\nare renamed to names not containing either the words \"Bitstream\" or the word\n\"Vera\".\n\nThis License becomes null and void to the extent applicable to Fonts or Font\nSoftware that has been modified and is distributed under the \"Bitstream\nVera\" names.\n\nThe Font Software may be sold as part of a larger software package but no\ncopy of one or more of the Font Software typefaces may be sold by itself.\n\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS\nOR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT,\nTRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME\nFOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING\nANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES,\nWHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF\nTHE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE\nFONT SOFTWARE.\n\nExcept as contained in this notice, the names of Gnome, the Gnome\nFoundation, and Bitstream Inc., shall not be used in advertising or\notherwise to promote the sale, use or other dealings in this Font Software\nwithout prior written authorization from the Gnome Foundation or Bitstream\nInc., respectively. For further information, contact: fonts at gnome dot\norg. \nhttp://dejavu.sourceforge.net/wiki/index.php/License"
+    ],
+    "licenses": []
+  }
+}

@@ -1,0 +1,1 @@
+30 workflow skills. MCP guides do not install or connect servers. Release gate validates supplied evidence metadata, not the underlying test results. Use explicit authorization for external writes.

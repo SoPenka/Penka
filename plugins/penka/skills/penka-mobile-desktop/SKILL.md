@@ -1,0 +1,9 @@
+---
+name: penka-mobile-desktop
+description: "Develop mobile and desktop apps using existing Flutter, React Native, Electron or Tauri stack."
+---
+# Develop mobile and desktop apps using existing Flutter, React Native, Electron or Tauri stack.
+
+Inspect platform targets and permissions. Handle lifecycle, offline state, keyboard, touch and accessibility. For desktop isolate privileged IPC and validate messages. Test target devices or emulators when available; distinguish untested platforms.
+
+Use only available tools and project-authorized actions. Preserve existing user data and changes. Report evidence, limitations and unrun tests.

@@ -1,0 +1,197 @@
+{
+  "task_cases": [
+    {
+      "task": "طراحی فرم فارسی React",
+      "before": [
+        "penka-engineering",
+        "rtl-vibe-ui",
+        "react-expert",
+        "frontend-design"
+      ],
+      "after": [
+        "penka-engineering",
+        "rtl-vibe-ui",
+        "react-expert",
+        "frontend-design"
+      ],
+      "before_bytes": 35054,
+      "after_bytes": 35269
+    },
+    {
+      "task": "WordPress PHP security",
+      "before": [
+        "penka-engineering",
+        "penka-security",
+        "wordpress-pro",
+        "php-pro"
+      ],
+      "after": [
+        "penka-engineering",
+        "penka-security",
+        "wordpress-pro"
+      ],
+      "before_bytes": 18928,
+      "after_bytes": 6496
+    },
+    {
+      "task": "Next.js React frontend RTL security",
+      "before": [
+        "penka-engineering",
+        "penka-security",
+        "rtl-vibe-ui",
+        "nextjs-developer"
+      ],
+      "after": [
+        "penka-engineering",
+        "penka-security",
+        "rtl-vibe-ui",
+        "nextjs-developer"
+      ],
+      "before_bytes": 25992,
+      "after_bytes": 21291
+    },
+    {
+      "task": "NestJS websocket chat",
+      "before": [
+        "penka-engineering",
+        "nestjs-expert",
+        "websocket-engineer",
+        "penka-chat-engineering"
+      ],
+      "after": [
+        "penka-engineering",
+        "nestjs-expert",
+        "websocket-engineer",
+        "penka-chat-engineering"
+      ],
+      "before_bytes": 20071,
+      "after_bytes": 7665
+    },
+    {
+      "task": "React UI design audit",
+      "before": [
+        "penka-engineering",
+        "react-expert",
+        "penka-design-critique",
+        "frontend-design"
+      ],
+      "after": [
+        "penka-engineering",
+        "react-expert",
+        "penka-design-critique"
+      ],
+      "before_bytes": 20447,
+      "after_bytes": 10525
+    },
+    {
+      "task": "رفع باگ وردپرس",
+      "before": [
+        "penka-engineering",
+        "penka-debugging",
+        "wordpress-pro",
+        "penka-wordpress-engineering"
+      ],
+      "after": [
+        "penka-engineering",
+        "penka-debugging",
+        "wordpress-pro"
+      ],
+      "before_bytes": 11926,
+      "after_bytes": 6318
+    },
+    {
+      "task": "Postgres RLS migration",
+      "before": [
+        "penka-engineering",
+        "penka-migration-validation",
+        "supabase-postgres-best-practices",
+        "postgres-pro"
+      ],
+      "after": [
+        "penka-engineering",
+        "penka-migration-validation",
+        "supabase-postgres-best-practices"
+      ],
+      "before_bytes": 14884,
+      "after_bytes": 8062
+    },
+    {
+      "task": "Playwright E2E testing",
+      "before": [
+        "penka-engineering",
+        "playwright-expert",
+        "penka-qa"
+      ],
+      "after": [
+        "penka-engineering",
+        "playwright-expert"
+      ],
+      "before_bytes": 10925,
+      "after_bytes": 5557
+    },
+    {
+      "task": "RAG knowledge base",
+      "before": [
+        "penka-engineering",
+        "rag-architect",
+        "penka-ai-engineering"
+      ],
+      "after": [
+        "penka-engineering",
+        "rag-architect"
+      ],
+      "before_bytes": 12932,
+      "after_bytes": 5591
+    },
+    {
+      "task": "FastAPI Python API",
+      "before": [
+        "penka-engineering",
+        "fastapi-expert",
+        "python-pro",
+        "penka-backend"
+      ],
+      "after": [
+        "penka-engineering",
+        "fastapi-expert"
+      ],
+      "before_bytes": 19501,
+      "after_bytes": 5667
+    },
+    {
+      "task": "لگ انیمیشن و UI",
+      "before": [
+        "penka-engineering",
+        "animation-performance",
+        "frontend-design"
+      ],
+      "after": [
+        "penka-engineering",
+        "animation-performance",
+        "frontend-design"
+      ],
+      "before_bytes": 28202,
+      "after_bytes": 15108
+    },
+    {
+      "task": "لاراول PHP",
+      "before": [
+        "penka-engineering",
+        "laravel-specialist",
+        "php-pro",
+        "penka-backend"
+      ],
+      "after": [
+        "penka-engineering",
+        "laravel-specialist"
+      ],
+      "before_bytes": 21326,
+      "after_bytes": 5544
+    }
+  ],
+  "selected_entrypoint_bytes_before": 240188,
+  "selected_entrypoint_bytes_after": 133093,
+  "all_entrypoint_bytes_before": 395984,
+  "all_entrypoint_bytes_after": 265182,
+  "note": "Synthetic selected Markdown bytes only; not token billing, runtime latency or model quality."
+}

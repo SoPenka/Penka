@@ -1,0 +1,6 @@
+# Penka 8.3.0
+Preserves every one of 204 existing skills, including RTL Vibe UI. 17 large specialist entrypoints now use concise scoped guidance; their prior full SKILL.md content is preserved verbatim as WORKFLOW.md alongside it.
+Family-aware routing suppresses redundant generic matches and reports covered suggestions, followup guidance and deferred critical risks. Bilingual regression tests expanded.
+Scanner streams hashes, fails on walk errors, uses POSIX directory descriptors when supported, rechecks snapshot during patch creation and validates ZIP entries without extracting. Windows fallback not tested or adversarial-race-proof.
+Release gate records exact ordered plan, verifies all results, limits each log to 1 MiB, stops POSIX process groups and supports independent expected plan verification. v2 evidence must be rerun. Not a signed attestation; Windows process-tree cleanup not guaranteed.
+17 Python test methods passed. 12 synthetic routing tasks: total selected entrypoint bytes 240188 -> 133093; all entrypoint bytes 395984 -> 265182. These are static Markdown byte measurements, not token, billing, latency or real-project outcomes. Full guides retained. Browser/real-project and Windows checks not run.

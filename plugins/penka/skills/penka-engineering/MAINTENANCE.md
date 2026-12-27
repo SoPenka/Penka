@@ -1,0 +1,6 @@
+1.0.0 • Eight adapted upstream workflows and Persian engineering support.
+On request retrieve the current owned Penka archive and release ID. Compare sources.json pins against requested upstream releases. Review licenses and diffs, including script effects. Preserve local changes to skill headers, Persian guidance, guarded build scripts, disabled slide publishing and replacement icon exporter. Never overwrite local changes by wholesale sync.
+Update affected pins and changelog, bump SemVer, parse manifest and all installed skill headers, check references and licenses, run RTL search, icon export and related regression tests. Retain prior archive for rollback. Update the same private plugin against its current release, verify inventory. Stop on concurrent changes and reconcile before writing.
+8.0: Run routing, scanner, and release-gate tests; review family aliases, inspect deferred matches, compare manifests and all preserved files. Update sources only after verifying exact revisions and licenses. No auto-updates.
+
+8.2: Imported stack specialists are MIT-pinned in sources.json; keep license, UPSTREAM.json, reviewed local adaptations, and source hashes. Do not automatically install upstream plugins, hooks, binaries, integrations, or dependencies.

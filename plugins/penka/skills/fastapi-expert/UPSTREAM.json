@@ -1,0 +1,36 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/fastapi-expert/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/fastapi-expert/SKILL.md",
+      "sha": "a201aa58bd27f72ce1ec7cc18a3d82446630338c"
+    },
+    {
+      "path": "plugin/skills/fastapi-expert/references/async-sqlalchemy.md",
+      "sha": "d6afac154730d3219981a957be8571132a3c6ed8"
+    },
+    {
+      "path": "plugin/skills/fastapi-expert/references/authentication.md",
+      "sha": "14539fea55e357588cd86c0a950967f8be077d78"
+    },
+    {
+      "path": "plugin/skills/fastapi-expert/references/endpoints-routing.md",
+      "sha": "31741107c7909eb89a609efb7551ca4e45fe98f0"
+    },
+    {
+      "path": "plugin/skills/fastapi-expert/references/migration-from-django.md",
+      "sha": "e983f3ba862fd7ced8c7c3d08360c489a45730a2"
+    },
+    {
+      "path": "plugin/skills/fastapi-expert/references/pydantic-v2.md",
+      "sha": "19b61915f0c835701b0cd9217c42e149359cf77d"
+    },
+    {
+      "path": "plugin/skills/fastapi-expert/references/testing-async.md",
+      "sha": "9fd4afeb252188b7928d72d4b01c2d86704d0cc4"
+    }
+  ]
+}

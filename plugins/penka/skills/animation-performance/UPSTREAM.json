@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/emilkowalski/skills",
+  "revision": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+  "upstream_dir": "skills/animation-performance/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "skills/animation-performance/SKILL.md",
+      "sha": "98fa68a0e2b0066247109bb2de42773ffbe686fc"
+    }
+  ]
+}

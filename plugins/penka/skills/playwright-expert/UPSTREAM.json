@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/playwright-expert/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/playwright-expert/SKILL.md",
+      "sha": "fef7329877f34f6ae05c6151ee3d63b1b0a91fab"
+    },
+    {
+      "path": "plugin/skills/playwright-expert/references/api-mocking.md",
+      "sha": "0e89c62cee3a1c3276024700aff04723dba40108"
+    },
+    {
+      "path": "plugin/skills/playwright-expert/references/configuration.md",
+      "sha": "88ab05bd3944be7f5ddf5de208faaf57fec0b7f9"
+    },
+    {
+      "path": "plugin/skills/playwright-expert/references/debugging-flaky.md",
+      "sha": "383c588c5333e3d4710d72734b1b177d65909a68"
+    },
+    {
+      "path": "plugin/skills/playwright-expert/references/page-object-model.md",
+      "sha": "da79d2b10a6b685f1f53d031519e302895b01add"
+    },
+    {
+      "path": "plugin/skills/playwright-expert/references/selectors-locators.md",
+      "sha": "4537b9f37f28dcda72bafd54c8821c93f972bf4d"
+    }
+  ]
+}

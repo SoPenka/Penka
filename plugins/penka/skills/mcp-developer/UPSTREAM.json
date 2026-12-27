@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/mcp-developer/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/mcp-developer/SKILL.md",
+      "sha": "8a72ee5e06ef4b1f6e1880f21b940719e7e73b9d"
+    },
+    {
+      "path": "plugin/skills/mcp-developer/references/protocol.md",
+      "sha": "410ab3b45bda4a96aad8ba7075728cc40e7b68a4"
+    },
+    {
+      "path": "plugin/skills/mcp-developer/references/python-sdk.md",
+      "sha": "4a37383269faf447b226f4782912815fb9743c22"
+    },
+    {
+      "path": "plugin/skills/mcp-developer/references/resources.md",
+      "sha": "2df3ced4018993b9e33d58acc72690730cb6b409"
+    },
+    {
+      "path": "plugin/skills/mcp-developer/references/tools.md",
+      "sha": "25129bbf8246d552800cf70059c6764addf474b8"
+    },
+    {
+      "path": "plugin/skills/mcp-developer/references/typescript-sdk.md",
+      "sha": "bfdd067017796c90880578bdb209d6877ea0acf0"
+    }
+  ]
+}

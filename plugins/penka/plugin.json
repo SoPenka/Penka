@@ -1,0 +1,29 @@
+{
+  "name": "parsa-dev-studio",
+  "version": "9.0.0",
+  "description": "Production hardening, scoped skill routing and evidence-based engineering.",
+  "author": {
+    "name": "Parsa Nanakar",
+    "email": "parsa.nanakar@gmail.com"
+  },
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Developer Tools",
+        "composerIcon": "./assets/Penka.png",
+        "logo": "./assets/Penka.png",
+        "developerName": "Parsa Nanakar",
+        "displayName": "Penka",
+        "shortDescription": "مهندسی نرم‌افزار و طراحی وب فارسی",
+        "longDescription": "طراحی، توسعه، امنیت، تست، معماری، پایگاه داده و بهینه‌سازی نرم‌افزار با اسکیل‌های تخصصی.",
+        "defaultPrompt": [
+          "پروژه را بررسی و باگ‌ها را رفع کن.",
+          "رابط فارسی را طراحی و تست کن.",
+          "امنیت و عملکرد پروژه را بررسی کن."
+        ]
+      }
+    }
+  }
+}

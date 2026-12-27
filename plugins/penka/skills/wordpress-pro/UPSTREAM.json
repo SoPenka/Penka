@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/jeffallan/claude-skills",
+  "revision": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "upstream_dir": "plugin/skills/wordpress-pro/",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "plugin/skills/wordpress-pro/SKILL.md",
+      "sha": "d5725090ab4a30546c673da47947629699610877"
+    },
+    {
+      "path": "plugin/skills/wordpress-pro/references/gutenberg-blocks.md",
+      "sha": "319033db617c1df70bf36a02c40a8c74434446b5"
+    },
+    {
+      "path": "plugin/skills/wordpress-pro/references/hooks-filters.md",
+      "sha": "a5197edd0bf8ab10b5b8629b1e81fa1134b1d885"
+    },
+    {
+      "path": "plugin/skills/wordpress-pro/references/performance-security.md",
+      "sha": "d7281b047b63a4d88569fbbc4068758affe9ce52"
+    },
+    {
+      "path": "plugin/skills/wordpress-pro/references/plugin-architecture.md",
+      "sha": "92fb36b06b1d3675355604e9b6a48d3a0a91fa91"
+    },
+    {
+      "path": "plugin/skills/wordpress-pro/references/theme-development.md",
+      "sha": "36e63b91b6ac29edb77c453340621531dad1563e"
+    }
+  ]
+}

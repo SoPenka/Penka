@@ -1,0 +1,1 @@
+22 workflow skills; local Python inventory, diff, patch, verify and checkpoint CLI. No automatic deployment, MCP connections or external scanners bundled. Patch excludes common secret paths but requires manual secret review. Checkpoint is a hash inventory, not a backup. CLI requires Python 3.9+.

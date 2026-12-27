@@ -1,0 +1,13 @@
+# Stack specialist map
+- WordPress plugins/themes: wordpress-pro + existing penka-wordpress-engineering for user-specific permissions and data preservation.
+- PHP: php-pro; Laravel: laravel-specialist. Respect legacy PHP 8.2 environments; don't require upgrades.
+- JavaScript: javascript-pro; TypeScript: typescript-pro; React: react-expert; Next.js: nextjs-developer; NestJS: nestjs-expert.
+- WebSocket: websocket-engineer with penka-chat-engineering for queue/SLA/draft/assignment workflows.
+- Python: python-pro; FastAPI: fastapi-expert.
+- Postgres: supabase-postgres-best-practices for schema/query/RLS, postgres-pro for deeper operations; sql-pro for cross-dialect query tuning.
+- REST/GraphQL contract: api-designer. MCP development: mcp-developer (does not configure a live connection).
+- Browser QA: playwright-expert; do not claim browser tests without evidence.
+- RAG and grounded knowledge: rag-architect with existing AI engineering guidance.
+- Design engineering: emil-design-eng, animation-performance, gestures for concrete motion or interaction issues, penka-persian-rtl-advanced for text direction.
+- Domain terms and ADRs: domain-modeling. Minimal correct diff: ponytail only when simplification is relevant.
+- Handoff: existing continuity/handoff workflow plus optional [Matt Pocock reference](matt-handoff/handoff.md). Use a user-approved location, redact sensitive details, verify current state.
