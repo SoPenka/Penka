@@ -9,11 +9,11 @@
 <h1>Penka</h1>
 <p dir="ltr"><strong>От первого экрана до проверки последнего исправления</strong></p>
 
-<img alt="Version 9.0.0" src="https://img.shields.io/badge/version-9.0.0-7558F5?style=for-the-badge">
-<img alt="203 skills" src="https://img.shields.io/badge/skills-203-00A9A5?style=for-the-badge">
+<img alt="Version 9.1.0" src="https://img.shields.io/badge/version-9.1.0-7558F5?style=for-the-badge">
+<img alt="204 skills" src="https://img.shields.io/badge/skills-204-00A9A5?style=for-the-badge">
 <img alt="40 файлов персидских шрифтов" src="https://img.shields.io/badge/%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%20%D0%BF%D0%B5%D1%80%D1%81%D0%B8%D0%B4%D1%81%D0%BA%D0%B8%D1%85%20%D1%88%D1%80%D0%B8%D1%84%D1%82%D0%BE%D0%B2-40-C85584?style=for-the-badge">
 
-[**⬇️ Скачать версию 9.0.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.0.0-Public.zip)　·　**Пока бесплатно**
+[**⬇️ Скачать версию 9.1.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.1.0-Public.zip)　·　**Пока бесплатно**
 
 [🧩 Возможности](#skills)　 [🛍️ Галерея](#vitrin)　 [💬 Примеры запросов](#examples)　 [🚀 Быстрый старт](#start)
 
@@ -23,7 +23,7 @@
 
 <div dir="ltr">
 
-Penka объединяет 203 специализированных руководства для ИИ-ассистентов. Каждый навык отвечает за конкретную задачу. Например, при обновлении страницы оплаты можно сначала разобрать путь покупателя, затем адаптировать форму для телефона и написать тесты для неудачных платежей.
+Penka объединяет 204 специализированных руководства для ИИ-ассистентов. Каждый навык отвечает за конкретную задачу. Например, при обновлении страницы оплаты можно сначала разобрать путь покупателя, затем адаптировать форму для телефона и написать тесты для неудачных платежей.
 
 <a name="vitrin"></a>
 
@@ -96,7 +96,7 @@ codex plugin list --json
 
 </div>
 
-В разделе `installed` найдите `parsa-dev-studio@penka-public` с версией `9.0.0` и флагом `enabled: true`. В интерфейсе плагин называется Penka.
+В разделе `installed` найдите `parsa-dev-studio@penka-public` с версией `9.1.0` и флагом `enabled: true`. В интерфейсе плагин называется Penka.
 
 **Обновление каталога и повторная установка из него**
 
@@ -112,7 +112,7 @@ codex plugin list --json
 
 ### ZIP для ручной установки в других совместимых средах
 
-[**⬇️ Скачать версию 9.0.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.0.0-Public.zip)
+[**⬇️ Скачать версию 9.1.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.1.0-Public.zip)
 
 1. Скачайте и распакуйте архив.
 2. Используйте совместимую среду с поддержкой навыков и следуйте её инструкциям.
@@ -125,6 +125,12 @@ codex plugin list --json
 
 <details>
 <summary><b>📋 Версия и условия использования</b></summary>
+
+### 🆕 Penka 9.1.0
+
+Коллекция стилей · Попросите применить Clear Hybrid к панели вкладок или запросите совет. Стиль применяется только по вашему выбору.
+
+[Liquid Glass · HTML](plugins/penka/skills/penka-design-collection/assets/clear-hybrid/Liquid-Glass-Day-Night.html) · [📖](plugins/penka/skills/penka-design-collection/assets/clear-hybrid/Liquid-Glass-Day-Night.md)
 
 ### 🆕 Изменения версии 9.0.0
 

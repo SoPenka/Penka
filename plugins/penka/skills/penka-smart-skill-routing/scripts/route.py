@@ -56,6 +56,7 @@ RULES = [
  ("penka-ecommerce", 72, r"ecommerce|فروشگاه|سبد خرید"),
  ("penka-lms-engineering", 72, r"\blms\b|دوره آموزشی|آزمون آموزشی"),
  ("penka-hr-ats", 72, r"\bats\b|جذب|متقاضی|استخدام"),
+ ("penka-design-collection", 99, r"ترکیبی شفاف|شفاف ترکیبی|(?:clear hybrid|hybrid clear)|(?:چه|کدوم|پیشنهاد|مشاوره).{0,30}(?:سبک|استایل|طراحی رابط|طراحی سایت)|(?:سبک|استایل|طراحی رابط|طراحی سایت).{0,40}(?:پیشنهاد|مشاوره|توصیه)|(?:suggest|recommend|compare|choose|which|what).{0,40}(?:ui style|design style|visual style|design direction)|(?:ui|design|visual) style (?:advice|ideas|recommendations)|الزجاج السائل|اقترح.{0,25}تصمیم|жидкое стекло|стиль дизайна|液态玻璃|设计风格"),
  ("penka-liquid-glass-advanced", 88, r"liquid glass|لیکوید گلس"),
  ("penka-accessibility", 89, r"accessibility|wcag|دسترس پذیری"),
  ("penka-mobile-desktop", 71, r"mobile|desktop|موبایل|دسکتاپ"),
