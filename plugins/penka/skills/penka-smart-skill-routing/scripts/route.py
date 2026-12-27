@@ -2,6 +2,14 @@
 import argparse, json, re, unicodedata
 from pathlib import Path
 RULES = [
+ ("penka-wordpress-security-review", 99, r"(?=.*(?:security|امنیت|آسیب پذیری))(?=.*(?:wordpress|woocommerce|وردپرس|ووکامرس))"),
+ ("penka-ecommerce-security-review", 99, r"(?=.*(?:security|امنیت|آسیب پذیری))(?=.*(?:ecommerce|checkout|payment|فروشگاه|پرداخت|سفارش))"),
+ ("penka-ai-mcp-security", 99, r"prompt injection|تزریق دستور|(?=.*(?:security|امنیت))(?=.*(?:\bmcp\b|agent|هوش مصنوعی))"),
+ ("penka-secrets-exposure-review", 98, r"secret scan|secrets scan|credential leak|api key leak|افشای کلید|اسکن کلید|اسکن رمز|نشت کلید"),
+ ("penka-tool-gitleaks", 97, r"gitleaks|گیت لیکس"),
+ ("penka-tool-semgrep", 97, r"semgrep|سمگرپ"),
+ ("penka-tool-playwright", 97, r"playwright|پلی رایت"),
+
  ("penka-workflow-automation", 99, r"n8n|node.?red|\bzapier\b|\bmake\.com\b|workflow automation|automation workflow|اتوماسیون|گردش کار"),
 
  ("penka-dashboard-design",86,r"dashboard|داشبورد|پیشخوان|پنل مدیریتی|پنل ادمین"),

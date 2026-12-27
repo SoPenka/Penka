@@ -11,3 +11,6 @@ Use only available tools and project-authorized actions. Preserve existing user 
 For specialized checks select relevant penka skills for secure code review, web APIs, access control, secrets, supply chain, cloud, AI/MCP, WordPress, ecommerce, threat modeling, incident response and security testing.
 
 For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.
+
+## Evidence and boundaries
+For each finding identify the entry point, trust boundary, affected resource, preconditions and concrete evidence. Classify severity with context and distinguish confirmed issues from hypotheses. Use synthetic data for verification. After remediation run targeted negative and positive regression tests. Report tools used and checks that could not run.
