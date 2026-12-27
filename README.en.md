@@ -1,20 +1,21 @@
+<a name="top"></a>
 <div align="center">
 
-<img src="penka-logo.png" width="104" alt="Penka logo">
+**🇬🇧 English** · [🇮🇷 فارسی](README.fa.md) · [🇸🇦 العربية](README.ar.md) · [🇷🇺 Русский](README.ru.md) · [🇨🇳 中文](README.zh.md)
 
-# PENKA
+<br>
+<img src="penka-logo.png" width="116" alt="Penka">
 
-**A practical toolkit for building better software and web experiences**
+<h1>Penka</h1>
+<p dir="ltr"><strong>From the first screen to the final regression test</strong></p>
 
-<p align="center">
 <img alt="Version 9.0.0" src="https://img.shields.io/badge/version-9.0.0-7558F5?style=for-the-badge">
 <img alt="203 skills" src="https://img.shields.io/badge/skills-203-00A9A5?style=for-the-badge">
-<img alt="Free for now" src="https://img.shields.io/badge/access-free_for_now-E88B42?style=for-the-badge">
-</p>
+<img alt="40 Persian font files" src="https://img.shields.io/badge/Persian%20font%20files-40-C85584?style=for-the-badge">
 
-[🇬🇧 English](README.en.md) · [🇮🇷 فارسی](README.fa.md) · [🇸🇦 العربية](README.ar.md) · [🇷🇺 Русский](README.ru.md) · [🇨🇳 中文](README.zh.md)
+[**⬇️ Download version 9.0.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.0.0-Public.zip)　·　**Free for now**
 
-[**⬇️ Download version 9.0.0**](Penka-9.0.0-Public.zip)
+[🧩 Capabilities](#skills)　 [🛍️ Showcase](#vitrin)　 [💬 Try a prompt](#examples)　 [🚀 Quick start](#start)
 
 </div>
 
@@ -22,71 +23,93 @@
 
 <div dir="ltr">
 
-Penka brings together 203 specialist skills that guide AI-assisted work across development, design, review and delivery. Select a relevant skill for the task and adapt its guidance to the project.
+Penka is a collection of 203 specialist guides for AI assistants. Each skill focuses on a specific task. For a checkout redesign, you can start by mapping the purchase flow, refine the form on mobile, then write tests for failed payments.
 
-## ✨ At a glance
+<a name="vitrin"></a>
 
-| Version | Skills | Price |
-| :--- | :--- | :--- |
-| 🎨 **9.0.0** · Public package | **203** | **Free for now** |
+## 🛍️ Showcase · Vitrin storefront
 
-## 🧩 What Penka helps with
+<a href="vitrin-en-light.jpg"><img src="vitrin-en-light.jpg" width="100%" alt="Home in light mode"></a>
 
-| | |
+<table dir="ltr">
+<tr><td width="50%" align="center"><a href="vitrin-en-dark.jpg"><img src="vitrin-en-dark.jpg" width="100%" alt="Home in dark mode"></a><br><b>Home in dark mode</b></td><td width="50%" align="center"><a href="vitrin-en-product.jpg"><img src="vitrin-en-product.jpg" width="100%" alt="Product details"></a><br><b>Product details</b></td></tr>
+</table>
+
+Compare the product cards across themes, then open the detail view to see how descriptions and specifications sit alongside purchase options. Choose a flag above to see the same screens in another language. Products, orders and payments are simulated.
+
+<a name="skills"></a>
+
+## 🧩 Capabilities
+
+| Project area | What to ask Penka to do |
 | :--- | :--- |
-| 🌍 **Frontend and UI** | Interface design, responsive layouts, component systems, CSS, React and animation guidance. |
-| 💻 **Persian and RTL** | Persian typography, bidirectional text, readable forms and multilingual layouts. |
-| 🔍 **Engineering** | Architecture, JavaScript, TypeScript, Python, PHP, APIs, databases and backend workflows. |
-| 📦 **Quality** | Accessibility reviews, debugging, test planning, code review and performance checks. |
-| 🎨 **Delivery** | Documentation, release checks, dependency review and packaging guidance. |
+| 🎨 **UI design** | Decide where price, swatches and the buy button belong on a product page. Include loading and sold-out states. |
+| 🧩 **Frontend** | Turn a layout into reusable React components, centralize spacing and color in CSS, and respect reduced-motion preferences. |
+| 🌐 **Localization** | Check mixed Persian text, numbers and product codes. Review arrow direction and field alignment when switching between RTL and LTR. |
+| ⚙️ **Backend & data** | Define request and response examples for an order API, document validation errors and model the relationship between orders and line items. |
+| 🔌 **WordPress** | Review role permissions and check whether a plugin change affects other users’ accounts. |
+| 🧪 **Testing & debugging** | Reproduce an issue, trace it to the code and write a regression test that fails before the fix and passes afterwards. |
+| 📦 **Release planning** | Summarize changes, review dependencies and document deployment and rollback steps. |
 
-## 🛍️ Project showcase · Vitrin
+<a name="examples"></a>
 
-A demo storefront created in this conversation with Penka. It shows a responsive product catalog, light and dark themes, product details and five language options. Products, orders and checkout are demonstrations.
+## 💬 Try a prompt
 
-### 📸 Home · light
+Include the relevant files, project constraints and a clear way to verify the result.
 
-![Vitrin · light](vitrin-en-light.jpg)
+<details open>
+<summary><b>🎨 Mobile redesign</b></summary>
 
-### 📸 Home · dark
+> Review this product page at 360 px. Keep the brand colors, make the price and buy button easier to read, and prevent long titles from causing horizontal scrolling. Show both themes.
 
-![Vitrin · dark](vitrin-en-dark.jpg)
+</details>
 
-### 📸 Product details
+<details>
+<summary><b>🛒 Cart bug</b></summary>
 
-![Vitrin · product detail](vitrin-en-product.jpg)
+> A rapid double tap adds the item twice. Reproduce the issue, trace the request to the API and add tests for repeated taps and a dropped connection.
 
-## 📥 Download and availability
+</details>
 
-Download the ZIP below. Installation depends on whether your AI host supports this plugin package or its skills. The ChatGPT plugin directory listing has not been submitted or approved, so public store installation is unavailable.
+<details>
+<summary><b>🔎 Release review</b></summary>
 
-[**⬇️ Download version 9.0.0**](Penka-9.0.0-Public.zip)
+> Test sign-up in Persian and English using only the keyboard. For each issue, report severity, reproduction steps and a proposed fix. List any checks you could not run separately.
 
-## 🚀 How to use
+</details>
+
+<a name="start"></a>
+
+## 🚀 Quick start
+
+[**⬇️ Download version 9.0.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.0.0-Public.zip)
 
 1. Download and extract the package.
 2. Use a compatible host that supports loading plugin skills and follow its instructions.
 3. Describe your project, constraints and desired outcome. Select relevant skills when the host supports selection.
 4. Review changes and run project-specific tests before deployment.
 
-## 💬 Example requests
+> ℹ️ Installation depends on whether your AI host supports this plugin package or its skills. The ChatGPT plugin directory listing has not been submitted or approved, so public store installation is unavailable.
 
-> Review this Persian form for accessibility, mobile layout and RTL text.
+---
 
-> Trace this bug from the interface to the API and add a focused regression test.
+<details>
+<summary><b>📋 Release details & licensing</b></summary>
 
-> Improve this product page while preserving its existing visual identity.
-
-## 🆕 Release notes · 9.0.0
+### 🆕 Release notes · 9.0.0
 
 Penka identity and icon, renamed Penka skills, 203 skills and a public typography collection with 40 Persian font files.
 
-## 📌 Important details
+### 📌 Important details
 
 Skills provide instructions, not guaranteed results or independent access to every tool. Capabilities and tools depend on your host and configuration. The Vitrin demo uses sample data and simulated payment. The public package excludes 17 font files with unresolved redistribution permissions.
 
-## 🤝 Rights and support
+### 🤝 Rights and support
 
-Original Penka material is provided for use without permission to modify or redistribute. Third-party components retain their own licenses. For support email parsa.nanakar@gmail.com.
+Original Penka material is provided for use without permission to modify or redistribute. Third-party components retain their own licenses. For support, email [parsa.nanakar@gmail.com](mailto:parsa.nanakar@gmail.com).
+
+</details>
 
 </div>
+
+<p align="center"><a href="#top">↑ Back to top</a></p>

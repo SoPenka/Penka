@@ -1,20 +1,21 @@
+<a name="top"></a>
 <div align="center">
 
-<img src="penka-logo.png" width="104" alt="Penka logo">
+[🇬🇧 English](README.en.md) · [🇮🇷 فارسی](README.fa.md) · [🇸🇦 العربية](README.ar.md) · [🇷🇺 Русский](README.ru.md) · **🇨🇳 中文**
 
-# PENKA
+<br>
+<img src="penka-logo.png" width="116" alt="Penka">
 
-**面向软件开发与网页体验的实用工具集**
+<h1>Penka</h1>
+<p dir="ltr"><strong>从第一个界面到最后一次回归测试</strong></p>
 
-<p align="center">
 <img alt="Version 9.0.0" src="https://img.shields.io/badge/version-9.0.0-7558F5?style=for-the-badge">
 <img alt="203 skills" src="https://img.shields.io/badge/skills-203-00A9A5?style=for-the-badge">
-<img alt="Free for now" src="https://img.shields.io/badge/access-free_for_now-E88B42?style=for-the-badge">
-</p>
+<img alt="40 个波斯文字体文件" src="https://img.shields.io/badge/%E4%B8%AA%E6%B3%A2%E6%96%AF%E6%96%87%E5%AD%97%E4%BD%93%E6%96%87%E4%BB%B6-40-C85584?style=for-the-badge">
 
-[🇬🇧 English](README.en.md) · [🇮🇷 فارسی](README.fa.md) · [🇸🇦 العربية](README.ar.md) · [🇷🇺 Русский](README.ru.md) · [🇨🇳 中文](README.zh.md)
+[**⬇️ 下载 9.0.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.0.0-Public.zip)　·　**目前免费**
 
-[**⬇️ 下载 9.0.0 版本**](Penka-9.0.0-Public.zip)
+[🧩 功能一览](#skills)　 [🛍️ 项目展示](#vitrin)　 [💬 提示词示例](#examples)　 [🚀 快速上手](#start)
 
 </div>
 
@@ -22,71 +23,93 @@
 
 <div dir="ltr">
 
-Penka 汇集了 203 项专业技能，为借助 AI 进行开发、设计、审查和交付提供指导。请根据项目任务选择适用的技能。
+Penka 为 AI 助手提供 203 项专业技能，每项技能都围绕一项具体任务展开。例如，改进结账页面时，可以先梳理购买流程，再优化手机上的表单，最后为支付失败的场景编写测试。
 
-## ✨ 概览
+<a name="vitrin"></a>
 
-| 版本 | 项技能 | 价格 |
-| :--- | :--- | :--- |
-| 🎨 **9.0.0** · 公开包 | **203** | **目前免费** |
+## 🛍️ 项目展示 · Vitrin 网上商店
 
-## 🧩 Penka 可以协助
+<a href="vitrin-zh-light.jpg"><img src="vitrin-zh-light.jpg" width="100%" alt="浅色模式首页"></a>
 
-| | |
+<table dir="ltr">
+<tr><td width="50%" align="center"><a href="vitrin-zh-dark.jpg"><img src="vitrin-zh-dark.jpg" width="100%" alt="深色模式首页"></a><br><b>深色模式首页</b></td><td width="50%" align="center"><a href="vitrin-zh-product.jpg"><img src="vitrin-zh-product.jpg" width="100%" alt="商品详情"></a><br><b>商品详情</b></td></tr>
+</table>
+
+对比两种主题下的商品卡片，再查看详情页如何安排商品说明、技术规格和购买选项。点击顶部的国旗即可查看相同页面的其他语言版本。商品、订单和支付均为模拟演示。
+
+<a name="skills"></a>
+
+## 🧩 功能一览
+
+| 工作领域 | 可以请 Penka 做什么 |
 | :--- | :--- |
-| 🌍 **前端与界面** | 界面设计、响应式布局、组件、CSS、React 和动画指导。 |
-| 💻 **语言与 RTL** | 波斯语字体、双向文本、表单及多语言布局。 |
-| 🔍 **软件工程** | 架构、JavaScript、TypeScript、Python、PHP、API、数据库及后端工作流。 |
-| 📦 **质量** | 无障碍检查、调试、测试规划、代码审查和性能检查。 |
-| 🎨 **交付** | 文档、发布检查、依赖项和打包指导。 |
+| 🎨 **界面设计** | 安排商品价格、颜色选项和购买按钮的位置，并设计加载中和缺货时的页面状态。 |
+| 🧩 **前端开发** | 将设计稿拆分为可复用的 React 组件，用 CSS 变量统一间距和颜色，并适配用户减少动态效果的偏好。 |
+| 🌐 **多语言适配** | 检查中英文、数字和商品编号混排时的换行，切换到从右向左的语言时检查箭头方向和表单对齐方式。 |
+| ⚙️ **后端与数据** | 为下单 API 提供请求和响应示例，列出校验错误，并设计订单与订单明细之间的关联。 |
+| 🔌 **WordPress** | 审查不同角色的权限，检查插件改动是否会意外影响其他用户的账户。 |
+| 🧪 **测试与调试** | 复现问题并定位代码中的原因，编写修复前失败、修复后通过的回归测试。 |
+| 📦 **版本发布** | 汇总改动，检查依赖项，整理部署流程和回滚步骤。 |
 
-## 🛍️ 项目展示 · Vitrin
+<a name="examples"></a>
 
-Vitrin 是借助 Penka 创建的演示商店，展示响应式商品目录、明暗主题、商品详情和五种语言。商品、订单及支付均为演示。
+## 💬 提示词示例
 
-### 📸 首页 · 浅色
+请附上相关文件，说明项目限制和验收标准。
 
-![Vitrin · light](vitrin-zh-light.jpg)
+<details open>
+<summary><b>🎨 优化移动端</b></summary>
 
-### 📸 首页 · 深色
+> 请在 360 像素宽度下检查商品页。保留品牌配色，让价格和购买按钮更醒目，避免超长商品名导致横向滚动。展示两种主题的效果。
 
-![Vitrin · dark](vitrin-zh-dark.jpg)
+</details>
 
-### 📸 商品详情
+<details>
+<summary><b>🛒 修复购物车问题</b></summary>
 
-![Vitrin · product detail](vitrin-zh-product.jpg)
+> 快速连点两次会重复添加商品。请复现问题，追踪请求直至 API，并为重复点击和网络中断编写测试。
 
-## 📥 下载与可用性
+</details>
 
-下载 ZIP。安装方式取决于 AI 环境是否支持该插件包或技能。公开版本尚未提交至 ChatGPT 插件目录，也未获得审核批准。
+<details>
+<summary><b>🔎 发布前检查</b></summary>
 
-[**⬇️ 下载 9.0.0 版本**](Penka-9.0.0-Public.zip)
+> 请仅使用键盘完成中文和英文注册流程。逐项说明问题的严重程度、复现步骤和修复建议，另列出无法执行的检查。
 
-## 🚀 使用方法
+</details>
+
+<a name="start"></a>
+
+## 🚀 快速上手
+
+[**⬇️ 下载 9.0.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.0.0-Public.zip)
 
 1. 下载并解压压缩包。
 2. 使用支持加载技能的兼容环境并遵循其说明。
 3. 描述项目、限制和目标，在支持时选择相关技能。
 4. 部署前审查修改并运行项目测试。
 
-## 💬 示例请求
+> ℹ️ 下载 ZIP。安装方式取决于 AI 环境是否支持该插件包或技能。公开版本尚未提交至 ChatGPT 插件目录，也未获得审核批准。
 
-> 检查这个表单的无障碍、移动端布局和双向文本。
+---
 
-> 从界面到 API 跟踪此错误并补充回归测试。
+<details>
+<summary><b>📋 版本与许可</b></summary>
 
-> 在保留视觉风格的同时改进商品页面。
-
-## 🆕 9.0.0 更新
+### 🆕 9.0.0 更新
 
 全新 Penka 名称和图标、重命名的技能、203 项技能，以及 40 个公开波斯语字体文件。
 
-## 📌 重要说明
+### 📌 重要说明
 
 技能是指导说明，不保证结果或独立访问所有工具。可用功能取决于环境。Vitrin 使用演示数据和模拟支付。公开包不包含 17 个再分发权限未明确的字体文件。
 
-## 🤝 使用权与支持
+### 🤝 使用权与支持
 
-Penka 原创内容可供使用，未授予修改或重新分发的许可。第三方组件遵循各自的许可证。支持邮箱：parsa.nanakar@gmail.com。
+Penka 原创内容可供使用，未授予修改或重新分发的许可。第三方组件遵循各自的许可证。支持邮箱：[parsa.nanakar@gmail.com](mailto:parsa.nanakar@gmail.com)。
+
+</details>
 
 </div>
+
+<p align="center"><a href="#top">↑ 返回顶部</a></p>
