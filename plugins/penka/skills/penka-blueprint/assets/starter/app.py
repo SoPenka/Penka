@@ -1,0 +1,102 @@
+"""Small local-only SQLite CRUD demonstrations. Not for production."""
+import argparse
+import hashlib
+import hmac
+import json
+import os
+import secrets
+import sqlite3
+import time
+from http.cookies import SimpleCookie
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+SCHEMAS = {
+    "store": ("name", "price", "stock"),
+    "crm": ("name", "email", "stage"),
+    "lms": ("title", "instructor", "status"),
+    "ats": ("name", "role", "stage"),
+    "chat": ("conversation", "sender", "message"),
+    "admin": ("title", "owner", "status"),
+}
+
+def init_db(path, password):
+    if len(password) < 12:
+        raise ValueError("PENKA_STARTER_PASSWORD must contain at least 12 characters")
+    with sqlite3.connect(path) as con:
+        con.executescript("""
+        CREATE TABLE IF NOT EXISTS users(id INTEGER PRIMARY KEY, username TEXT UNIQUE, salt BLOB NOT NULL, digest BLOB NOT NULL);
+        CREATE TABLE IF NOT EXISTS records(id INTEGER PRIMARY KEY, kind TEXT NOT NULL, owner INTEGER NOT NULL, body TEXT NOT NULL);
+        CREATE TABLE IF NOT EXISTS sessions(token BLOB PRIMARY KEY, owner INTEGER NOT NULL, csrf TEXT NOT NULL, expires INTEGER NOT NULL);
+        """)
+        if not con.execute("SELECT id FROM users WHERE username=?", ("admin",)).fetchone():
+            salt = secrets.token_bytes(16)
+            digest = hashlib.pbkdf2_hmac("sha256", password.encode(), salt, 310000)
+            con.execute("INSERT INTO users(username,salt,digest) VALUES(?,?,?)", ("admin", salt, digest))
+
+def handler(path, kind):
+    class Handler(BaseHTTPRequestHandler):
+        def log_message(self, fmt, *args):
+            pass
+        def reply(self, status, value, cookie=None):
+            data = json.dumps(value, ensure_ascii=False).encode()
+            self.send_response(status)
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(data)))
+            if cookie: self.send_header("Set-Cookie", cookie)
+            self.end_headers()
+            self.wfile.write(data)
+        def body(self):
+            size = int(self.headers.get("Content-Length", "0"))
+            if not 0 < size <= 16384: raise ValueError("invalid length")
+            value = json.loads(self.rfile.read(size))
+            if not isinstance(value, dict): raise ValueError("object required")
+            return value
+        def session(self, db):
+            jar = SimpleCookie()
+            try:
+                jar.load(self.headers.get("Cookie", ""))
+                token = jar["sid"].value
+            except (KeyError, ValueError):
+                return None
+            return db.execute("SELECT owner, csrf FROM sessions WHERE token=? AND expires>?", (hashlib.sha256(token.encode()).digest(), int(time.time()))).fetchone()
+        def do_GET(self):
+            with sqlite3.connect(path) as db:
+                current = self.session(db)
+                if not current: return self.reply(401, {"error":"authentication required"})
+                if self.path == "/api/session": return self.reply(200, {"kind":kind,"fields":SCHEMAS[kind],"csrf":current[1]})
+                if self.path == "/api/records":
+                    rows = db.execute("SELECT id, body FROM records WHERE kind=? AND owner=? ORDER BY id DESC LIMIT 100",(kind,current[0])).fetchall()
+                    return self.reply(200,[{"id":i,**json.loads(body)} for i,body in rows])
+                return self.reply(404,{"error":"not found"})
+        def do_POST(self):
+            try: body=self.body()
+            except (ValueError, json.JSONDecodeError): return self.reply(400,{"error":"invalid input"})
+            with sqlite3.connect(path) as db:
+                if self.path == "/api/login":
+                    row=db.execute("SELECT id,salt,digest FROM users WHERE username=?", (str(body.get("username","")),)).fetchone()
+                    candidate=hashlib.pbkdf2_hmac("sha256",str(body.get("password","")).encode(),row[1] if row else b"0"*16,310000)
+                    if not row or not hmac.compare_digest(candidate,row[2]): return self.reply(401,{"error":"invalid credentials"})
+                    token,csrf=secrets.token_urlsafe(32),secrets.token_urlsafe(24)
+                    db.execute("INSERT INTO sessions VALUES(?,?,?,?)",(hashlib.sha256(token.encode()).digest(),row[0],csrf,int(time.time())+3600))
+                    return self.reply(200,{"ok":True},"sid="+token+"; HttpOnly; SameSite=Strict; Path=/; Max-Age=3600")
+                current=self.session(db)
+                if not current:return self.reply(401,{"error":"authentication required"})
+                if not hmac.compare_digest(self.headers.get("X-CSRF-Token",""),current[1]):return self.reply(403,{"error":"invalid CSRF"})
+                if self.path == "/api/records":
+                    fields=SCHEMAS[kind]
+                    if set(body)!=set(fields) or any(not isinstance(body[f],str) or not body[f].strip() or len(body[f])>500 for f in fields):return self.reply(400,{"error":"invalid fields"})
+                    cur=db.execute("INSERT INTO records(kind,owner,body) VALUES(?,?,?)",(kind,current[0],json.dumps(body)))
+                    return self.reply(201,{"id":cur.lastrowid})
+                return self.reply(404,{"error":"not found"})
+    return Handler
+
+if __name__ == "__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--kind",choices=SCHEMAS,required=True)
+    p.add_argument("--db",default="penka-starter.sqlite3")
+    p.add_argument("--port",type=int,default=8765)
+    a=p.parse_args()
+    init_db(a.db,os.environ.get("PENKA_STARTER_PASSWORD",""))
+    print(f"API at http://127.0.0.1:{a.port}",flush=True)
+    ThreadingHTTPServer(("127.0.0.1",a.port),handler(a.db,a.kind)).serve_forever()

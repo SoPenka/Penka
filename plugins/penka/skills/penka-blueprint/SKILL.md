@@ -7,3 +7,5 @@ description: "Select and adapt runnable application starter templates for store,
 First inspect the project, desired stack, licensing and deployment environment. Use an existing verified runnable template when available and adapt its data model, authentication, permissions, migrations, tests and README. Review third-party license and initialization steps. If no verified template exists, build the requested app with working code and tests in the chosen stack. Never claim a template is included or production-ready without inspecting and executing it.
 
 Follow host and user instructions. Discover relevant tools and use authorized project scope. Record evidence and remaining limitations.
+
+The bundled local examples are in [assets/starter](assets/starter/README.md). Six variants demonstrate SQLite, password-based sign-in, session and CSRF controls and basic record creation. They are API-only examples, not full product templates. Run the provided tests and never deploy them as production services. Build the actual requested features and security controls on the chosen project stack.

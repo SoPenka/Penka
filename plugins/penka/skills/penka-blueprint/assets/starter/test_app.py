@@ -1,0 +1,43 @@
+import http.client
+import json
+import tempfile
+import threading
+import unittest
+from pathlib import Path
+from http.server import ThreadingHTTPServer
+import app
+
+class StarterTests(unittest.TestCase):
+    def test_six_variants_authorization_and_persistence(self):
+        for kind, fields in app.SCHEMAS.items():
+            with self.subTest(kind=kind), tempfile.TemporaryDirectory() as folder:
+                db=str(Path(folder)/"test.sqlite")
+                app.init_db(db, "test-password-123")
+                server=ThreadingHTTPServer(("127.0.0.1",0), app.handler(db,kind))
+                thread=threading.Thread(target=server.serve_forever,daemon=True)
+                thread.start()
+                try:
+                    con=http.client.HTTPConnection("127.0.0.1",server.server_port,timeout=10)
+                    def request(method,url,body=None,headers=None):
+                        raw=None if body is None else json.dumps(body)
+                        con.request(method,url,raw,{"Content-Type":"application/json",**(headers or {})})
+                        res=con.getresponse()
+                        return res.status,dict(res.getheaders()),json.loads(res.read())
+                    self.assertEqual(request("GET","/api/records")[0],401)
+                    self.assertEqual(request("POST","/api/login",{"username":"admin","password":"wrong"})[0],401)
+                    status,headers,_=request("POST","/api/login",{"username":"admin","password":"test-password-123"})
+                    self.assertEqual(status,200)
+                    cookie=headers["Set-Cookie"].split(";",1)[0]
+                    _,_,session=request("GET","/api/session",headers={"Cookie":cookie})
+                    data={field:"example" for field in fields}
+                    self.assertEqual(request("POST","/api/records",data,{"Cookie":cookie})[0],403)
+                    headers={"Cookie":cookie,"X-CSRF-Token":session["csrf"]}
+                    self.assertEqual(request("POST","/api/records",{"invalid":"x"},headers)[0],400)
+                    self.assertEqual(request("POST","/api/records",data,headers)[0],201)
+                    self.assertEqual(len(request("GET","/api/records",headers={"Cookie":cookie})[2]),1)
+                    con.close()
+                finally:
+                    server.shutdown()
+                    server.server_close()
+                    thread.join()
+if __name__=="__main__":unittest.main()
