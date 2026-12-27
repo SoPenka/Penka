@@ -9,11 +9,11 @@
 <h1>Penka</h1>
 <p dir="rtl"><strong>از طراحی اولین صفحه تا تست آخرین تغییر</strong></p>
 
-<img alt="Version 9.12.0" src="https://img.shields.io/badge/version-9.12.0-7558F5?style=for-the-badge">
+<img alt="Version 9.13.0" src="https://img.shields.io/badge/version-9.13.0-7558F5?style=for-the-badge">
 <img alt="244 skills" src="https://img.shields.io/badge/skills-244-00A9A5?style=for-the-badge">
 <img alt="40 فایل فونت فارسی" src="https://img.shields.io/badge/%D9%81%D8%A7%DB%8C%D9%84%20%D9%81%D9%88%D9%86%D8%AA%20%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-40-C85584?style=for-the-badge">
 
-[**⬇️ دانلود نسخه ۹.۱۲.۰**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.12.0-Public.zip)　·　**فعلاً رایگان**
+[**⬇️ دانلود نسخه ۹.۱۳.۰**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.13.0-Public.zip)　·　**فعلاً رایگان**
 
 [🧩 امکانات](#skills)　 [🛍️ نمونه‌کار](#vitrin)　 [💬 پرامپت‌های آماده](#examples)　 [🚀 شروع سریع](#start)
 
@@ -96,7 +96,7 @@ codex plugin list --json
 
 </div>
 
-در فهرست `installed` دنبال `parsa-dev-studio@penka-public` با نسخهٔ `9.12.0` و وضعیت `enabled: true` بگرد. نام نمایشی پلاگین Penka است.
+در فهرست `installed` دنبال `parsa-dev-studio@penka-public` با نسخهٔ `9.13.0` و وضعیت `enabled: true` بگرد. نام نمایشی پلاگین Penka است.
 
 **تازه‌سازی کاتالوگ و نصب مجدد از کاتالوگ به‌روز**
 
@@ -112,7 +112,7 @@ codex plugin list --json
 
 ### دانلود دستی ZIP برای سایر محیط‌های سازگار
 
-[**⬇️ دانلود نسخه ۹.۱۲.۰**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.12.0-Public.zip)
+[**⬇️ دانلود نسخه ۹.۱۳.۰**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.13.0-Public.zip)
 
 1. بسته را دانلود و استخراج کن.
 2. از محیط سازگار با بارگذاری اسکیل‌ها استفاده کن و دستور همان محیط را دنبال کن.
@@ -126,7 +126,9 @@ codex plugin list --json
 <details>
 <summary><b>📋 اطلاعات نسخه و مجوزها</b></summary>
 
-### 🆕 Penka 9.12.0
+### 🆕 Penka 9.13.0
+
+اصلاح‌های پیشنهادی را روی کپی گیت آزمایش کن، دو اجرا را مقایسه کن و پیش از انتشار تست بگیر. شش قالب محلی تک‌کاربره، سه سبک رابط، مقایسهٔ تصویری، تطبیق داده‌های اکسل، گردش کار n8n و نمونه‌های برنامه‌نویسی در بسته هستند. برای مقایسهٔ مدل باید فرمان اجرای مدل را تنظیم کنی.
 
 مجموعهٔ سبک‌ها · «شفاف ترکیبی» را برای نوار تب امتحان کن یا برای انتخاب سبک مشورت بگیر. فقط با انتخاب خودت اجرا می‌شود.
 

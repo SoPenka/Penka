@@ -1,5 +1,6 @@
 """Small local-only SQLite CRUD demonstrations. Not for production."""
 import argparse
+import flows
 import hashlib
 import hmac
 import json
@@ -25,6 +26,8 @@ def init_db(path, password):
         raise ValueError("PENKA_STARTER_PASSWORD must contain at least 12 characters")
     with sqlite3.connect(path) as con:
         con.executescript("""
+        CREATE TABLE IF NOT EXISTS history(id INTEGER PRIMARY KEY,owner INTEGER,kind TEXT,record INTEGER,event TEXT,created TEXT DEFAULT CURRENT_TIMESTAMP);
+        CREATE INDEX IF NOT EXISTS timeline ON history(owner,kind,record,id);
         CREATE TABLE IF NOT EXISTS users(id INTEGER PRIMARY KEY, username TEXT UNIQUE, salt BLOB NOT NULL, digest BLOB NOT NULL);
         CREATE TABLE IF NOT EXISTS records(id INTEGER PRIMARY KEY, kind TEXT NOT NULL, owner INTEGER NOT NULL, body TEXT NOT NULL);
         CREATE TABLE IF NOT EXISTS sessions(token BLOB PRIMARY KEY, owner INTEGER NOT NULL, csrf TEXT NOT NULL, expires INTEGER NOT NULL);
@@ -75,10 +78,14 @@ def handler(path, kind):
             with sqlite3.connect(path) as db:
                 current = self.session(db)
                 if not current: return self.reply(401, {"error":"authentication required"})
-                if self.path == "/api/session": return self.reply(200, {"kind":kind,"fields":SCHEMAS[kind],"csrf":current[1]})
+                if self.path == "/api/session": return self.reply(200, {"kind":kind,"action":flows.LABELS[kind],"sequence":flows.STAGES.get(kind),"fields":SCHEMAS[kind],"csrf":current[1]})
                 if self.path == "/api/records":
                     rows = db.execute("SELECT id, body FROM records WHERE kind=? AND owner=? ORDER BY id DESC LIMIT 100",(kind,current[0])).fetchall()
-                    return self.reply(200,[{"id":i,**json.loads(body)} for i,body in rows])
+                    items=[]
+                    for i,body in rows:
+                        events=db.execute("SELECT created,event FROM history WHERE owner=? AND kind=? AND record=? ORDER BY id DESC LIMIT 20",(current[0],kind,i))
+                        items.append({"id":i,**json.loads(body),"history":[dict(at=t,**json.loads(e)) for t,e in events]})
+                    return self.reply(200,items)
                 return self.reply(404,{"error":"not found"})
         def do_POST(self):
             try: body=self.body()
@@ -94,6 +101,14 @@ def handler(path, kind):
                 current=self.session(db)
                 if not current:return self.reply(401,{"error":"authentication required"})
                 if not hmac.compare_digest(self.headers.get("X-CSRF-Token",""),current[1]):return self.reply(403,{"error":"invalid CSRF"})
+                if self.path == "/api/action":
+                    try:
+                        event=flows.execute(db,kind,current[0],body)
+                        db.commit()
+                        return self.reply(200,event)
+                    except ValueError as exc:
+                        db.rollback()
+                        return self.reply(409,{"error":str(exc)})
                 if self.path == "/api/logout":
                     jar=SimpleCookie()
                     jar.load(self.headers.get("Cookie", ""))
@@ -103,6 +118,7 @@ def handler(path, kind):
                 if self.path == "/api/records":
                     fields=SCHEMAS[kind]
                     if set(body)!=set(fields) or any(not isinstance(body[f],str) or not body[f].strip() or len(body[f])>500 for f in fields):return self.reply(400,{"error":"invalid fields"})
+                    if not flows.validate(kind,body):return self.reply(400,{"error":"invalid price, stock, email or stage"})
                     cur=db.execute("INSERT INTO records(kind,owner,body) VALUES(?,?,?)",(kind,current[0],json.dumps(body)))
                     return self.reply(201,{"id":cur.lastrowid})
                 return self.reply(404,{"error":"not found"})
@@ -127,8 +143,10 @@ def handler(path, kind):
                     fields = SCHEMAS[kind]
                     if set(data) != set(fields) or any(not isinstance(data[f], str) or not data[f].strip() or len(data[f]) > 500 for f in fields):
                         return self.reply(400, {"error":"invalid fields"})
+                    if not flows.validate(kind,data):return self.reply(400,{"error":"invalid price, stock, email or stage"})
                     cur = db.execute("UPDATE records SET body=? WHERE id=? AND kind=? AND owner=?", (json.dumps(data), record_id, kind, current[0]))
                 else:
+                    db.execute("DELETE FROM history WHERE record=? AND kind=? AND owner=?",(record_id,kind,current[0]))
                     cur = db.execute("DELETE FROM records WHERE id=? AND kind=? AND owner=?", (record_id, kind, current[0]))
                 if cur.rowcount != 1:
                     return self.reply(404, {"error":"not found"})

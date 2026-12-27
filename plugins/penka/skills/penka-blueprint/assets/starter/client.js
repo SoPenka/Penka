@@ -34,7 +34,32 @@ async function refresh() {
         await refresh();
       } catch (problem) { showError(problem); }
     });
-    item.append(text, edit, remove);
+    const action = document.createElement('button');
+    action.textContent = session.action;
+    const field = session.sequence?.[0];
+    if (field && row[field] === session.sequence[1].at(-1)) action.disabled = true;
+    action.onclick = async () => {
+      let value = field ? row[field] : prompt(session.action);
+      if (value === null) return;
+      if (session.kind === 'store') value = Number(value);
+      action.disabled = true;
+      try {
+        await request('/api/action', {method:'POST', headers:{'Content-Type':'application/json','X-CSRF-Token':session.csrf},
+          body:JSON.stringify({id:row.id,value})});
+        error.textContent = '';
+        await refresh();
+      } catch (problem) { showError(problem); action.disabled = false; }
+    };
+    const history = document.createElement('details');
+    const label = document.createElement('summary');
+    label.textContent = 'Recent activity ('+row.history.length+')';
+    history.append(label);
+    for (const event of row.history) {
+      const line = document.createElement('p');
+      line.textContent = Object.entries(event).map(([k,v])=>k+' '+v).join(' · ');
+      history.append(line);
+    }
+    item.append(text, action, edit, remove, history);
     return item;
   }));
 }
@@ -45,10 +70,16 @@ async function start() {
     document.getElementById('main').hidden = false;
     document.getElementById('label').textContent = session.kind.toUpperCase();
     const form = document.getElementById('recordForm');
+    delete form.dataset.editId;
     form.replaceChildren(...session.fields.map(field => {
       const label = document.createElement('label');
       label.textContent = field;
-      const input = document.createElement('input');
+      const staged = session.sequence?.[0] === field;
+      const input = document.createElement(staged ? 'select':'input');
+      if (staged) for (const step of session.sequence[1]) input.add(new Option(step,step));
+      if (field === 'email') input.type = 'email';
+      if (['stock','price'].includes(field)) { input.pattern = '[0-9]{1,9}'; input.inputMode = 'numeric'; }
+      if (field === 'price') label.textContent = 'Unit price (minor units)';
       input.name = field;
       input.required = true;
       input.maxLength = 500;
@@ -65,7 +96,7 @@ document.getElementById('loginForm').addEventListener('submit', async event => {
   event.preventDefault();
   try {
     await request('/api/login', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(Object.fromEntries(new FormData(event.currentTarget)))});
-    event.currentTarget.reset(); error.textContent = ''; await start();
+    document.getElementById("loginForm").reset(); error.textContent = ''; await start();
   } catch (problem) { showError(problem); }
 });
 document.getElementById('recordForm').addEventListener('submit', async event => {

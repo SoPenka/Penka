@@ -8,9 +8,12 @@ async function run() {
   if (!configPath || !outputPath) {
     throw new Error('Usage: node capture.cjs config.json output-directory [baseline-directory]');
   }
+  if (baselinePath && path.resolve(outputPath) === path.resolve(baselinePath)) throw Error('Separate baseline required');
   const { chromium } = require('playwright');
   const { PNG } = require('pngjs');
   const config = JSON.parse(await fs.readFile(configPath, 'utf8'));
+  if (config.maxChangedRatio !== undefined && (!Number.isFinite(config.maxChangedRatio) || config.maxChangedRatio < 0 || config.maxChangedRatio > 1)) throw Error('Invalid ratio');
+  if (config.maxChangedRatio !== undefined && !baselinePath) throw Error('Threshold requires baseline');
   if (!Array.isArray(config.pages) || !config.pages.length || !Array.isArray(config.viewports) || !config.viewports.length) {
     throw new Error('config requires nonempty pages and viewports arrays');
   }
@@ -33,6 +36,7 @@ async function run() {
       try {
         const response = await page.goto(item.url, { waitUntil: 'load', timeout: 30000 });
         if (!response || !response.ok()) throw new Error('HTTP response was not successful');
+        await page.evaluate(() => document.fonts.ready);
         const metrics = await page.evaluate(() => ({
           documentWidth: document.documentElement.scrollWidth,
           viewportWidth: document.documentElement.clientWidth,
@@ -48,8 +52,8 @@ async function run() {
             .filter(el => {
               const rect = el.getBoundingClientRect();
               const style = getComputedStyle(el);
-              return rect.width > 0 && rect.height > 0 && rect.bottom > 0 &&
-                rect.top < innerHeight && rect.right > 0 && rect.left < innerWidth &&
+              return rect.width > 0 && rect.height > 0 && rect.bottom + scrollY > 0 &&
+                rect.top + scrollY < document.documentElement.scrollHeight && rect.right > 0 && rect.left < innerWidth &&
                 style.visibility !== 'hidden' && style.display !== 'none' && Number(style.opacity) > 0;
             }).slice(0, 300);
           const issues = [];
@@ -78,10 +82,17 @@ async function run() {
             if (before.width !== after.width || before.height !== after.height) {
               entry.comparison = { status: 'dimension-mismatch', before: [before.width,before.height], after: [after.width,after.height] };
             } else {
+              const diff = new PNG({width:after.width,height:after.height});
               let changed = 0;
               for (let i=0; i<after.data.length; i+=4) if (Math.max(
                 Math.abs(after.data[i]-before.data[i]), Math.abs(after.data[i+1]-before.data[i+1]),
-                Math.abs(after.data[i+2]-before.data[i+2]), Math.abs(after.data[i+3]-before.data[i+3])) > 8) changed++;
+                Math.abs(after.data[i+2]-before.data[i+2]), Math.abs(after.data[i+3]-before.data[i+3])) > 8) {
+                changed++;
+                diff.data.set([250,35,102,255],i);
+              }
+              entry.diff = 'diff-'+file;
+              await fs.writeFile(path.join(outputPath,entry.diff),PNG.sync.write(diff));
+              entry.changedRatio=changed/(after.width*after.height);
               entry.comparison = { status: 'compared', changedPixels: changed, totalPixels: after.width*after.height };
             }
           } catch (error) {
@@ -91,10 +102,14 @@ async function run() {
         }
       } catch (error) { entry.status = 'failed'; entry.error = error.message; }
       finally { await context.close(); }
+      entry.alerts = [];
+      if (entry.metrics?.documentWidth > entry.metrics?.viewportWidth + 1) entry.alerts.push('overflow');
+      if (entry.overlapCandidates?.length) entry.alerts.push('overlap');
+      if (entry.changedRatio > config.maxChangedRatio) entry.alerts.push('pixels');
       results.push(entry);
     }
   } finally { await browser.close(); }
   await fs.writeFile(path.join(outputPath, 'report.json'), JSON.stringify({ results }, null, 2));
-  if (results.some(x => x.status !== 'captured' || x.comparison && x.comparison.status !== 'compared')) process.exitCode = 1;
+  if (results.some(x => x.alerts.includes('pixels') || (config.strictLayout && x.alerts.length) || x.status !== 'captured' || x.comparison && x.comparison.status !== 'compared')) process.exitCode = 1;
 }
 run().catch(error => { console.error(error.message); process.exitCode = 2; });

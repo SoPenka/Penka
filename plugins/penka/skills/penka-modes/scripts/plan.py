@@ -12,15 +12,17 @@ PROFILES = {
     "design": {"limit": 3, "followup": ["responsive layout", "accessibility", "visual comparison"]},
     "security": {"limit": 3, "followup": ["trust boundaries", "negative authorization tests", "evidence"]},
 }
-def plan(task, mode, router_path):
+def plan(task, mode, router_path, project=None):
     spec = importlib.util.spec_from_file_location("penka_router", router_path)
     router = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(router)
-    routing = router.explain(task, limit=PROFILES[mode]["limit"])
+    routing = router.explain(task, project=project, limit=PROFILES[mode]["limit"])
     relevant = {"design": "penka-design-critique", "security": "penka-security"}
     skill = relevant.get(mode)
     if skill and skill not in routing["selected"]:
         routing["selected"].append(skill)
+    root = router_path.parents[2]
+    routing["guide_bytes"] = sum((root/s/"SKILL.md").stat().st_size for s in routing["selected"] if (root/s/"SKILL.md").exists())
     return {"mode": mode, "routing": routing, "recommended_checks": PROFILES[mode]["followup"],
             "note": "Suggestions do not activate skills or establish test results."}
 
@@ -28,6 +30,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("task")
     p.add_argument("--mode", choices=PROFILES, default="balanced")
+    p.add_argument("--project")
     a = p.parse_args()
     path = Path(__file__).resolve().parents[2] / "penka-smart-skill-routing/scripts/route.py"
-    print(json.dumps(plan(a.task, a.mode, path), ensure_ascii=False, indent=2))
+    print(json.dumps(plan(a.task, a.mode, path, a.project), ensure_ascii=False, indent=2))

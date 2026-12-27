@@ -42,6 +42,7 @@ def inspect(root):
         if pkg.stat().st_size <= 524288:
             try:
                 data = json.loads(pkg.read_text(encoding="utf-8-sig"))
+                if not isinstance(data, dict): raise ValueError("object required")
                 scripts = data.get("scripts", {})
                 if isinstance(scripts, dict):
                     report["scripts"] = sorted(k for k in scripts if isinstance(k, str))
@@ -69,7 +70,22 @@ def inspect(root):
                 report["git"] = {"available": True, "changed_entries": len(run.stdout.splitlines())}
         except (OSError, subprocess.TimeoutExpired):
             report["warnings"].append("git status unavailable")
-    report["warnings"].append("Tool presence is not a version check or a test result")
+    nested=[]
+    scanned=0
+    for folder,dirs,files in os.walk(root,followlinks=False):
+        scanned+=1
+        if scanned>500:
+            report["warnings"].append("workspace scan truncated")
+            break
+        dirs[:]=sorted(d for d in dirs if not d.startswith('.') and d not in ('node_modules','vendor','dist','build','target','venv') and not (Path(folder)/d).is_symlink()) if len(Path(folder).relative_to(root).parts)<4 else []
+        if Path(folder)!=root:
+            for name in sorted(set(files)&MANIFESTS.keys()):
+                if not (Path(folder)/name).is_symlink():
+                    nested.append(dict(file=str((Path(folder)/name).relative_to(root)),technology=MANIFESTS[name]))
+    report["workspaces"]=nested
+    if pkg.is_file() and not node_locks:report["warnings"].append("no known JS lockfile at root")
+    report["health"]="review" if report["warnings"] else "no detected inventory issues"
+    report["note"]="Executable lookup only. Verify tool identity and versions before use."
     return report
 
 def main():

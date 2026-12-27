@@ -1,0 +1,1 @@
+{"steps":[{"op":"require","field":"order"},{"op":"set","field":"ready","value":true}],"events":[{"id":"a","order":1},{"id":"a","order":1},{"id":"b"}]}

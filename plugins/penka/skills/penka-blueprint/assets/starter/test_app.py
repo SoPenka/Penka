@@ -30,7 +30,12 @@ class StarterTests(unittest.TestCase):
                     cookie=headers["Set-Cookie"].split(";",1)[0]
                     _,_,session=request("GET","/api/session",headers={"Cookie":cookie})
                     data={field:"example" for field in fields}
-                    self.assertEqual(request("POST","/api/records",data,{"Cookie":cookie})[0],403)
+                    if kind=='store': data.update(price='125',stock='3')
+                    if kind=='crm': data.update(email='a@example.invalid')
+                    if session['sequence']:
+                        field,steps=session['sequence']
+                        data[field]=steps[0]
+                    self.assertEqual(request("POST","/api/records",data,{"Cookie" :cookie})[0],403)
                     headers={"Cookie":cookie,"X-CSRF-Token":session["csrf"]}
                     self.assertEqual(request("POST","/api/records",{"invalid":"x"},headers)[0],400)
                     self.assertEqual(request("POST","/api/records",data,headers)[0],201)
@@ -38,7 +43,16 @@ class StarterTests(unittest.TestCase):
                     self.assertEqual(len(rows),1)
                     record_id=rows[0]["id"]
                     self.assertEqual(request("PUT",f"/api/records/{record_id}",data,{"Cookie":cookie})[0],403)
-                    updated={field:"updated" for field in fields}
+                    action=dict(id=record_id,value=2 if kind=='store' else 'hello' if kind=='chat' else data[field])
+                    self.assertEqual(request('POST','/api/action',action,{'Cookie':cookie})[0],403)
+                    status,_,event=request('POST','/api/action',action,headers)
+                    self.assertEqual(status,200)
+                    if kind=='store': self.assertEqual(event['total'],250)
+                    elif kind=='chat': self.assertEqual(event['message'],'hello')
+                    else: self.assertEqual(event['current'],steps[1])
+                    if kind!='chat': self.assertEqual(request('POST','/api/action',action,headers)[0],409)
+                    self.assertEqual(len(request('GET','/api/records',headers=headers)[2][0]['history']),1)
+                    updated={**data,fields[0]:"updated"}
                     self.assertEqual(request("PUT",f"/api/records/{record_id}",updated,headers)[0],200)
                     self.assertEqual(request("GET","/api/records",headers={"Cookie":cookie})[2][0][fields[0]],"updated")
                     self.assertEqual(request("DELETE",f"/api/records/{record_id}",headers=headers)[0],200)

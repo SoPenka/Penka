@@ -9,3 +9,5 @@ Inspect actual configuration, routes, source and test results. Generate a concis
 Follow host and user instructions. Discover relevant tools and use authorized project scope. Record evidence and remaining limitations.
 
 scripts/inventory.py enumerates bounded source filenames without reading file contents, following symlinks or scanning dependency directories. Use it as a starting point for the source inspection needed to generate accurate documentation. It does not infer endpoints or architecture.
+
+Regenerate with `python3 scripts/generate.py PROJECT > PROJECT-FA.md` after source changes. Review inferred routes, package commands, import edges and tracked changes. Dynamic registrations and untracked files need manual review. Keep snapshots private until checked.

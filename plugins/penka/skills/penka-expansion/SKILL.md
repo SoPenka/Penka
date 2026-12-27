@@ -19,3 +19,12 @@ Follow host and user instructions. Discover relevant tools and use authorized pr
 - **Swift** — Identify SwiftPM, iOS or macOS target and supported toolchain. Check actor isolation, cancellation, view lifecycle, accessibility and platform availability.
 
 The bundled Go validation example in assets/go-validation includes a standard-library test. It is an isolated example, not a complete application or substitute for language-specific project tests.
+
+## Executable price boundaries
+From a disposable copy of assets/orders use integer minor units, positive quantities up to 1000 and explicit overflow handling. Currency conversion, discounting and tax are separate concerns.
+- dotnet run --project dotnet (SDK 8, includes cancellation).
+- Add spring/Quote.java to an existing Spring Web project under the scanned package with a matching package declaration. Run its main method for controller checks. Add MockMvc checks for missing query parameters and status mapping when integrated.
+- kotlinc kotlin/Quote.kt -include-runtime -d quote.jar then java -jar quote.jar.
+- rustc --test rust/quote.rs -o quote-tests then ./quote-tests.
+- swift swift/Quote.swift with preconditions enabled.
+- cd flutter and run dart check.dart then flutter pub get and flutter test. The Dart helper caps totals at the exact web integer boundary. Use the widget inside a Flutter app with configured platform targets.

@@ -1,0 +1,5 @@
+Order Count = DISTINCTCOUNTNOBLANK(Orders[OrderId])
+
+Paid Amount = CALCULATE(SUM(Orders[Amount]), KEEPFILTERS(Orders[Status] = "Paid"))
+
+Paid Share = DIVIDE([Paid Amount], SUM(Orders[Amount]))

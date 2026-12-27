@@ -10,4 +10,10 @@ Follow host and user instructions. Discover relevant tools and use authorized pr
 
 The optional `scripts/capture.cjs` captures the explicitly configured pages and viewports using installed Playwright and pngjs, reports horizontal overflow candidates, and compares screenshots against an existing baseline. Use the same environment and deterministic data. Pixel differences and overflow candidates require human review. It does not discover all routes or prove layout correctness. Use only authorized URLs and test data.
 
-The optional PENKA_BROWSER_EXECUTABLE environment variable selects a compatible installed Chromium binary. Overlap candidates are geometric signals limited to visible controls in the viewport, capped at 300 elements. They can include intentional overlays and require manual review.
+The optional PENKA_BROWSER_EXECUTABLE environment variable selects a compatible installed Chromium binary. Overlap candidates are geometric signals limited to rendered controls across the document, capped at 300 elements. They can include intentional overlays and require manual review.
+
+Use distinct fresh directories. Run node scripts/capture.cjs config.json BEFORE and repeat with config.json AFTER BEFORE after edits. Include all approved pages explicitly. Example baseline config
+```json
+{"pages":[{"name":"home","url":"http://127.0.0.1:8080/"}],"viewports":[{"width":390,"height":844},{"width":1440,"height":900}],"strictLayout":true}
+```
+For comparisons add maxChangedRatio between 0 and 1. Review diff PNG highlights and report.json. Strict mode blocks overflow or candidate overlaps. Confirm intentional changes manually.
