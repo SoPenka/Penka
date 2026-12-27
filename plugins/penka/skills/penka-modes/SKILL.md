@@ -1,0 +1,9 @@
+---
+name: penka-modes
+description: "Select quick, balanced, deep engineering, design or security workflows."
+---
+# penka-modes
+
+Choose a mode from the explicit user instruction or task scope. Quick handles focused low-risk work with targeted verification. Balanced is the default and checks affected behavior. Deep engineering traces architecture, contracts, failure cases and integration tests. Design covers hierarchy, responsive states, accessibility and visual comparison. Security maps trust boundaries, permission checks and evidence. Select only relevant specialist skills, expanding for real risks. Modes do not promise a token count or suppress required checks.
+
+Follow host and user instructions. Discover relevant tools and use authorized project scope. Record evidence and remaining limitations.

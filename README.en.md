@@ -9,11 +9,11 @@
 <h1>Penka</h1>
 <p dir="ltr"><strong>From the first screen to the final regression test</strong></p>
 
-<img alt="Version 9.6.0" src="https://img.shields.io/badge/version-9.6.0-7558F5?style=for-the-badge">
-<img alt="232 skills" src="https://img.shields.io/badge/skills-232-00A9A5?style=for-the-badge">
+<img alt="Version 9.7.0" src="https://img.shields.io/badge/version-9.7.0-7558F5?style=for-the-badge">
+<img alt="244 skills" src="https://img.shields.io/badge/skills-244-00A9A5?style=for-the-badge">
 <img alt="40 Persian font files" src="https://img.shields.io/badge/Persian%20font%20files-40-C85584?style=for-the-badge">
 
-[**⬇️ Download version 9.6.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.6.0-Public.zip)　·　**Free for now**
+[**⬇️ Download version 9.7.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.7.0-Public.zip)　·　**Free for now**
 
 [🧩 Capabilities](#skills)　 [🛍️ Showcase](#vitrin)　 [💬 Try a prompt](#examples)　 [🚀 Quick start](#start)
 
@@ -23,7 +23,7 @@
 
 <div dir="ltr">
 
-Penka is a collection of 232 specialist guides for AI assistants. Each skill focuses on a specific task. For a checkout redesign, you can start by mapping the purchase flow, refine the form on mobile, then write tests for failed payments.
+Penka is a collection of 244 specialist guides for AI assistants. Each skill focuses on a specific task. For a checkout redesign, you can start by mapping the purchase flow, refine the form on mobile, then write tests for failed payments.
 
 <a name="vitrin"></a>
 
@@ -96,7 +96,7 @@ codex plugin list --json
 
 </div>
 
-Check `installed` for `parsa-dev-studio@penka-public`, version `9.6.0` and `enabled: true`. Penka is the display name.
+Check `installed` for `parsa-dev-studio@penka-public`, version `9.7.0` and `enabled: true`. Penka is the display name.
 
 **Refresh the marketplace and reinstall from the updated catalog**
 
@@ -112,7 +112,7 @@ codex plugin list --json
 
 ### Manual ZIP download · other compatible hosts
 
-[**⬇️ Download version 9.6.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.6.0-Public.zip)
+[**⬇️ Download version 9.7.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.7.0-Public.zip)
 
 1. Download and extract the package.
 2. Use a compatible host that supports loading plugin skills and follow its instructions.
@@ -126,7 +126,7 @@ codex plugin list --json
 <details>
 <summary><b>📋 Release details & licensing</b></summary>
 
-### 🆕 Penka 9.6.0
+### 🆕 Penka 9.7.0
 
 Style collection · Ask for Clear Hybrid Liquid Glass on a tab bar or ask for design advice. The preset is applied only when you choose it.
 

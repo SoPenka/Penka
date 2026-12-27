@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penka UI Lab</title>
+<style>
+:root{color-scheme:light dark;font-family:system-ui,sans-serif;--bg:#f4f4fb;--fg:#191629;--panel:#fff;--line:#dcd8ef;--accent:#6745db}
+*{box-sizing:border-box}body{margin:0;color:var(--fg);background:var(--bg)}.layout{max-width:1060px;margin:auto;padding:clamp(20px,5vw,56px)}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(28px,5vw,48px);letter-spacing:-.04em;margin:28px 0 8px}p{line-height:1.55}.muted{color:#5d586d}button{font:inherit;cursor:pointer}button:focus-visible{outline:3px solid #aa81ff;outline-offset:3px}
+.controls{display:flex;gap:10px;flex-wrap:wrap}.control{padding:10px 15px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--fg)}.control[aria-pressed=true]{background:var(--accent);color:white;border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:30px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:24px;min-height:180px}.card h2{font-size:18px;margin:12px 0}.card p{font-size:14px}.icon{width:42px;height:42px;color:var(--accent)}.action{background:var(--accent);color:white;border:0;border-radius:12px;padding:12px 18px;font-weight:650;transition:transform .2s ease}.action:hover{transform:translateY(-2px)}
+html[data-theme=dark]{--bg:#151326;--fg:#f6f2ff;--panel:#25223a;--line:#46415d;--accent:#a994ff}html[data-theme=dark] .muted{color:#c3bcd2}html[data-theme=dark] .action{color:#20193b}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style></head><body><main class="layout"><header><strong>✦ PENKA / UI LAB</strong><div class="controls"><button class="control" id="theme" type="button" aria-pressed="false">Dark mode</button><button class="control" id="direction" type="button" aria-pressed="false">RTL</button></div></header>
+<h1>Components, in context.</h1><p class="muted">An interactive starting point for previews and design checks.</p>
+<div class="grid"><article class="card"><svg class="icon" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="4" y="5" width="32" height="30" rx="9" stroke="currentColor" stroke-width="2"/><path d="M12 17h16M12 23h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><h2>Surface</h2><p class="muted">A clear container with readable content and flexible spacing.</p></article>
+<article class="card"><svg class="icon" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 5c-5 7-11 12-11 18a11 11 0 0 0 22 0c0-6-6-11-11-18Z" stroke="currentColor" stroke-width="2"/><path d="M14 23c0 3 2 5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><h2>Action</h2><p class="muted">A keyboard-accessible control with a restrained hover state.</p><button class="action" id="action" type="button">Try interaction</button><p class="muted" role="status" id="status"></p></article></div></main>
+<script>
+const root=document.documentElement;
+document.getElementById('theme').addEventListener('click',event=>{const on=root.dataset.theme!=='dark';root.dataset.theme=on?'dark':'light';event.currentTarget.setAttribute('aria-pressed',String(on));event.currentTarget.textContent=on?'Light mode':'Dark mode'});
+document.getElementById('direction').addEventListener('click',event=>{const on=root.dir!=='rtl';root.dir=on?'rtl':'ltr';event.currentTarget.setAttribute('aria-pressed',String(on))});
+document.getElementById('action').addEventListener('click',()=>{document.getElementById('status').textContent='Interaction complete.'});
+</script></body></html>

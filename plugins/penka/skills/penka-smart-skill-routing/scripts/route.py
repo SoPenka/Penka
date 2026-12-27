@@ -2,6 +2,19 @@
 import argparse, json, re, unicodedata
 from pathlib import Path
 RULES = [
+ ("penka-doctor", 100, r"penka doctor|پِنکا دکتر|پنکا دکتر|تشخیص ساختار پروژه|project health"),
+ ("penka-autofix", 100, r"penka autofix|اتو ?فیکس|رفع خودکار باگ"),
+ ("penka-benchmark", 100, r"penka benchmark|بنچمارک پنکا|مقایسه پنکا"),
+ ("penka-modes", 100, r"penka modes|حالت عمیق|حالت سریع|deep engineering mode"),
+ ("penka-ui-lab", 100, r"penka ui lab|آزمایشگاه رابط|ui lab"),
+ ("penka-visual-qa", 100, r"penka visual qa|بررسی تصویری|visual qa"),
+ ("penka-blueprint", 100, r"penka blueprint|بلوپرینت پنکا"),
+ ("penka-data-studio", 100, r"penka data studio|دیتا استودیو|data migration"),
+ ("penka-automation-lab", 100, r"penka automation lab|آزمایشگاه اتوماسیون"),
+ ("penka-expansion", 100, r"penka expansion|توسعه چندزبانه"),
+ ("penka-inspector", 100, r"penka inspector|بازرس پنکا|independent review"),
+ ("penka-docs", 100, r"penka docs|مستندات پنکا|project documentation"),
+
  ("penka-wordpress-security-review", 99, r"(?=.*(?:security|امنیت|آسیب پذیری))(?=.*(?:wordpress|woocommerce|وردپرس|ووکامرس))"),
  ("penka-ecommerce-security-review", 99, r"(?=.*(?:security|امنیت|آسیب پذیری))(?=.*(?:ecommerce|checkout|payment|فروشگاه|پرداخت|سفارش))"),
  ("penka-ai-mcp-security", 99, r"prompt injection|تزریق دستور|(?=.*(?:security|امنیت))(?=.*(?:\bmcp\b|agent|هوش مصنوعی))"),

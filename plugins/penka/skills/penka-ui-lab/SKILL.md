@@ -1,0 +1,6 @@
+---
+name: penka-ui-lab
+description: "Preview and develop reusable UI components, icons and motion with an interactive lab. آزمایشگاه رابط کاربری"
+---
+# UI Lab
+Open [the standalone preview](assets/index.html) to inspect the included surface, original SVG icons, button interaction, direction switch and light/dark modes. It is a small starter, not a complete design system. Use project's existing stack, tokens and licensing. Build requested variants with focus states, reduced motion, responsive layout and relevant RTL tests. Preview and test each actual component before presenting it. Consult penka-design-collection for the explicitly selected visual style.

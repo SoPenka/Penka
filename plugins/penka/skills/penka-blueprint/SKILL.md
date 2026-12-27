@@ -1,0 +1,9 @@
+---
+name: penka-blueprint
+description: "Select and adapt runnable application starter templates for store, CRM, LMS, ATS, chat and admin."
+---
+# penka-blueprint
+
+First inspect the project, desired stack, licensing and deployment environment. Use an existing verified runnable template when available and adapt its data model, authentication, permissions, migrations, tests and README. Review third-party license and initialization steps. If no verified template exists, build the requested app with working code and tests in the chosen stack. Never claim a template is included or production-ready without inspecting and executing it.
+
+Follow host and user instructions. Discover relevant tools and use authorized project scope. Record evidence and remaining limitations.
