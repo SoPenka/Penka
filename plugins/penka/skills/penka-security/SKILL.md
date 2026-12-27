@@ -7,3 +7,5 @@ description: "Perform defensive application security review, authentication and 
 Map trust boundaries and assets. Check object-level access, CSRF, XSS, injection, SSRF, session expiry, secret storage and dependency risks. Use least privilege, redact evidence, test denied access in authorized environments. Report severity, evidence, remediation and retest. Never run unapproved intrusive scans.
 
 Use only available tools and project-authorized actions. Preserve existing user data and changes. Report evidence, limitations and unrun tests.
+
+For specialized checks select relevant penka skills for secure code review, web APIs, access control, secrets, supply chain, cloud, AI/MCP, WordPress, ecommerce, threat modeling, incident response and security testing.
