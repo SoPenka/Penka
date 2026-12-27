@@ -2,6 +2,8 @@
 import argparse, json, re, unicodedata
 from pathlib import Path
 RULES = [
+ ("penka-workflow-automation", 99, r"n8n|node.?red|\bzapier\b|\bmake\.com\b|workflow automation|automation workflow|اتوماسیون|گردش کار"),
+
  ("penka-dashboard-design",86,r"dashboard|داشبورد|پیشخوان|پنل مدیریتی|پنل ادمین"),
  ("penka-custom-icon-design",87,r"آیکون اختصاصی|ایکون اختصاصی|custom icons?"),
  ("web-asset-generator",87,r"favicon|فاوآیکون|فاوایکون|og image|آیکون اپلیکیشن"),

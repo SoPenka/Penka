@@ -20,3 +20,5 @@ For UI style advice, comparisons or an explicit Clear Hybrid request, consult [P
 For security work, select penka-security plus task-specific defensive skills such as penka-web-api-security, penka-access-control-security, penka-wordpress-security-review, penka-ai-mcp-security or penka-security-testing-remediation. Apply the smallest relevant set and expand for uncovered risks.
 
 For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.
+
+For workflow automation, n8n, Make, Zapier or Node-RED choose [workflow automation](../penka-workflow-automation/SKILL.md) and relevant platform-specific skills. Verify actual tools and capabilities before use.

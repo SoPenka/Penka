@@ -20,3 +20,5 @@ Use concise specialist entrypoints first; open their full WORKFLOW.md or individ
 When the request is brief and an existing project is available, use the penka-smart-skill-routing helper from its own directory with python3 scripts/route.py "task" --project /path/to/app. Select the affected app directory in a monorepo. The optional profile reads only root manifests up to 512 KiB each and checks lockfile names. Review evidence and warnings, confirm the actual runtime and inspect script bodies and lifecycle hooks before running relevant checks. Candidates are suggestions. Never infer test success from script names. Without a shell, inspect the same manifests manually.
 
 For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.
+
+For workflow automation, n8n, Make, Zapier or Node-RED choose [workflow automation](../penka-workflow-automation/SKILL.md) and relevant platform-specific skills. Verify actual tools and capabilities before use.

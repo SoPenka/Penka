@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/n8n-io/skills",
+  "commit": "626f50fdf2934116eea2c5469339e03d2d524e83",
+  "license": "Apache-2.0",
+  "changes": "Copied upstream skill directory; bundled per-skill license and this provenance file."
+}
