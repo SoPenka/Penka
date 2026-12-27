@@ -49,6 +49,18 @@ def inspect(root):
                 report["warnings"].append("package.json could not be parsed")
         else:
             report["warnings"].append("package.json exceeds 512 KiB")
+    lockfiles = [name for name in ("package-lock.json", "pnpm-lock.yaml", "yarn.lock",
+                 "poetry.lock", "uv.lock", "Cargo.lock", "composer.lock", "go.sum")
+                 if (root / name).is_file() and not (root / name).is_symlink()]
+    report["lockfiles"] = lockfiles
+    node_locks = [name for name in lockfiles if name in ("package-lock.json", "pnpm-lock.yaml", "yarn.lock")]
+    if len(node_locks) > 1:
+        report["warnings"].append("multiple JavaScript package-manager lockfiles detected")
+    needed = {"package.json": "node", "composer.json": "php", "go.mod": "go",
+              "Cargo.toml": "cargo", "pubspec.yaml": "flutter"}
+    for manifest, executable in needed.items():
+        if (root / manifest).is_file() and not report["tools"].get(executable, False):
+            report["warnings"].append(f"{manifest} detected but {executable} was not found on PATH")
     if shutil.which("git"):
         try:
             run = subprocess.run(["git", "-C", str(root), "status", "--porcelain"],

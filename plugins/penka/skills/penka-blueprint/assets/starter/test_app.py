@@ -34,7 +34,15 @@ class StarterTests(unittest.TestCase):
                     headers={"Cookie":cookie,"X-CSRF-Token":session["csrf"]}
                     self.assertEqual(request("POST","/api/records",{"invalid":"x"},headers)[0],400)
                     self.assertEqual(request("POST","/api/records",data,headers)[0],201)
-                    self.assertEqual(len(request("GET","/api/records",headers={"Cookie":cookie})[2]),1)
+                    rows=request("GET","/api/records",headers={"Cookie":cookie})[2]
+                    self.assertEqual(len(rows),1)
+                    record_id=rows[0]["id"]
+                    self.assertEqual(request("PUT",f"/api/records/{record_id}",data,{"Cookie":cookie})[0],403)
+                    updated={field:"updated" for field in fields}
+                    self.assertEqual(request("PUT",f"/api/records/{record_id}",updated,headers)[0],200)
+                    self.assertEqual(request("GET","/api/records",headers={"Cookie":cookie})[2][0][fields[0]],"updated")
+                    self.assertEqual(request("DELETE",f"/api/records/{record_id}",headers=headers)[0],200)
+                    self.assertEqual(request("DELETE",f"/api/records/{record_id}",headers=headers)[0],404)
                     self.assertEqual(request("POST","/api/logout",{},headers)[0],200)
                     self.assertEqual(request("GET","/api/records",headers={"Cookie":cookie})[0],401)
                     con.close()

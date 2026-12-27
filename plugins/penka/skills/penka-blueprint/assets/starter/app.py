@@ -106,6 +106,37 @@ def handler(path, kind):
                     cur=db.execute("INSERT INTO records(kind,owner,body) VALUES(?,?,?)",(kind,current[0],json.dumps(body)))
                     return self.reply(201,{"id":cur.lastrowid})
                 return self.reply(404,{"error":"not found"})
+        def modify(self, method):
+            parts = self.path.split("/")
+            if len(parts) != 4 or parts[:3] != ["", "api", "records"] or not parts[3].isdigit():
+                return self.reply(404, {"error":"not found"})
+            record_id = int(parts[3])
+            if record_id > 9223372036854775807:
+                return self.reply(404, {"error":"not found"})
+            with sqlite3.connect(path) as db:
+                current = self.session(db)
+                if not current:
+                    return self.reply(401, {"error":"authentication required"})
+                if not hmac.compare_digest(self.headers.get("X-CSRF-Token", ""), current[1]):
+                    return self.reply(403, {"error":"invalid CSRF"})
+                if method == "PUT":
+                    try:
+                        data = self.body()
+                    except (ValueError, json.JSONDecodeError):
+                        return self.reply(400, {"error":"invalid input"})
+                    fields = SCHEMAS[kind]
+                    if set(data) != set(fields) or any(not isinstance(data[f], str) or not data[f].strip() or len(data[f]) > 500 for f in fields):
+                        return self.reply(400, {"error":"invalid fields"})
+                    cur = db.execute("UPDATE records SET body=? WHERE id=? AND kind=? AND owner=?", (json.dumps(data), record_id, kind, current[0]))
+                else:
+                    cur = db.execute("DELETE FROM records WHERE id=? AND kind=? AND owner=?", (record_id, kind, current[0]))
+                if cur.rowcount != 1:
+                    return self.reply(404, {"error":"not found"})
+                return self.reply(200, {"ok":True})
+        def do_PUT(self):
+            return self.modify("PUT")
+        def do_DELETE(self):
+            return self.modify("DELETE")
     return Handler
 
 if __name__ == "__main__":
