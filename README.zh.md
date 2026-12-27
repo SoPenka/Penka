@@ -82,6 +82,36 @@ Penka 为 AI 助手提供 203 项专业技能，每项技能都围绕一项具�
 
 ## 🚀 快速上手
 
+### 使用 Codex CLI 从 GitHub 安装
+
+请先安装 Git 和支持 `codex plugin marketplace` 的 Codex CLI。在终端运行以下命令，无需解压 ZIP 文件。
+
+<div dir="ltr">
+
+```sh
+codex plugin marketplace add SoPenka/Penka --ref main --json
+codex plugin add parsa-dev-studio@penka-public --json
+codex plugin list --json
+```
+
+</div>
+
+在 `installed` 列表中确认 `parsa-dev-studio@penka-public` 的版本为 `9.0.0`，且状态为 `enabled: true`。插件显示名称为 Penka。
+
+**刷新插件市场并从更新后的目录重新安装**
+
+<div dir="ltr">
+
+```sh
+codex plugin marketplace upgrade penka-public --json
+codex plugin add parsa-dev-studio@penka-public --json
+codex plugin list --json
+```
+
+</div>
+
+### 其他兼容环境可手动下载 ZIP
+
 [**⬇️ 下载 9.0.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.0.0-Public.zip)
 
 1. 下载并解压压缩包。

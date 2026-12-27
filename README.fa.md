@@ -82,6 +82,36 @@
 
 ## 🚀 شروع سریع
 
+### نصب مستقیم از گیت‌هاب با Codex CLI
+
+به Git و نسخه‌ای از Codex CLI نیاز داری که از `codex plugin marketplace` پشتیبانی کند. این دستورها را در ترمینال اجرا کن. نیازی به استخراج ZIP نیست.
+
+<div dir="ltr">
+
+```sh
+codex plugin marketplace add SoPenka/Penka --ref main --json
+codex plugin add parsa-dev-studio@penka-public --json
+codex plugin list --json
+```
+
+</div>
+
+در فهرست `installed` دنبال `parsa-dev-studio@penka-public` با نسخهٔ `9.0.0` و وضعیت `enabled: true` بگرد. نام نمایشی پلاگین Penka است.
+
+**تازه‌سازی کاتالوگ و نصب مجدد از کاتالوگ به‌روز**
+
+<div dir="ltr">
+
+```sh
+codex plugin marketplace upgrade penka-public --json
+codex plugin add parsa-dev-studio@penka-public --json
+codex plugin list --json
+```
+
+</div>
+
+### دانلود دستی ZIP برای سایر محیط‌های سازگار
+
 [**⬇️ دانلود نسخه ۹.۰.۰**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.0.0-Public.zip)
 
 1. بسته را دانلود و استخراج کن.

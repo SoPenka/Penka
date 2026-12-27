@@ -82,6 +82,36 @@ Include the relevant files, project constraints and a clear way to verify the re
 
 ## 🚀 Quick start
 
+### Install from GitHub with Codex CLI
+
+Use a recent Codex CLI with `codex plugin marketplace` and Git. Run these commands in a terminal. No ZIP extraction is needed.
+
+<div dir="ltr">
+
+```sh
+codex plugin marketplace add SoPenka/Penka --ref main --json
+codex plugin add parsa-dev-studio@penka-public --json
+codex plugin list --json
+```
+
+</div>
+
+Check `installed` for `parsa-dev-studio@penka-public`, version `9.0.0` and `enabled: true`. Penka is the display name.
+
+**Refresh the marketplace and reinstall from the updated catalog**
+
+<div dir="ltr">
+
+```sh
+codex plugin marketplace upgrade penka-public --json
+codex plugin add parsa-dev-studio@penka-public --json
+codex plugin list --json
+```
+
+</div>
+
+### Manual ZIP download · other compatible hosts
+
 [**⬇️ Download version 9.0.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.0.0-Public.zip)
 
 1. Download and extract the package.

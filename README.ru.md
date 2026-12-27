@@ -82,6 +82,36 @@ Penka объединяет 203 специализированных руково
 
 ## 🚀 Быстрый старт
 
+### Установка с GitHub через Codex CLI
+
+Понадобятся Git и версия Codex CLI с поддержкой `codex plugin marketplace`. Выполните команды в терминале. Распаковывать ZIP не нужно.
+
+<div dir="ltr">
+
+```sh
+codex plugin marketplace add SoPenka/Penka --ref main --json
+codex plugin add parsa-dev-studio@penka-public --json
+codex plugin list --json
+```
+
+</div>
+
+В разделе `installed` найдите `parsa-dev-studio@penka-public` с версией `9.0.0` и флагом `enabled: true`. В интерфейсе плагин называется Penka.
+
+**Обновление каталога и повторная установка из него**
+
+<div dir="ltr">
+
+```sh
+codex plugin marketplace upgrade penka-public --json
+codex plugin add parsa-dev-studio@penka-public --json
+codex plugin list --json
+```
+
+</div>
+
+### ZIP для ручной установки в других совместимых средах
+
 [**⬇️ Скачать версию 9.0.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.0.0-Public.zip)
 
 1. Скачайте и распакуйте архив.
