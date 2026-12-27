@@ -16,7 +16,8 @@ def export(name,weights,out,inline=False,permitted=False):
     for w,face in zip(dict.fromkeys(weights),faces):
         filename=face['file']
         data=(root/filename).read_bytes()
-        assert hashlib.sha256(data).hexdigest()==face['sha256']
+        if hashlib.sha256(data).hexdigest() != face['sha256']:
+            raise ValueError('Font integrity check failed: '+filename)
         ext=filename.split('.')[-1]
         url='./'+filename
         if inline:
