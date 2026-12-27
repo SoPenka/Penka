@@ -7,6 +7,7 @@ import os
 import secrets
 import sqlite3
 import time
+from pathlib import Path
 from http.cookies import SimpleCookie
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
@@ -61,6 +62,16 @@ def handler(path, kind):
                 return None
             return db.execute("SELECT owner, csrf FROM sessions WHERE token=? AND expires>?", (hashlib.sha256(token.encode()).digest(), int(time.time()))).fetchone()
         def do_GET(self):
+            if self.path in ("/", "/client.js"):
+                filename = "index.html" if self.path == "/" else "client.js"
+                content = Path(__file__).with_name(filename).read_bytes()
+                self.send_response(200)
+                self.send_header("Content-Type", "text/html; charset=utf-8" if filename == "index.html" else "text/javascript; charset=utf-8")
+                self.send_header("Content-Security-Policy", "default-src 'self'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'")
+                self.send_header("Content-Length", str(len(content)))
+                self.end_headers()
+                self.wfile.write(content)
+                return
             with sqlite3.connect(path) as db:
                 current = self.session(db)
                 if not current: return self.reply(401, {"error":"authentication required"})
@@ -83,6 +94,12 @@ def handler(path, kind):
                 current=self.session(db)
                 if not current:return self.reply(401,{"error":"authentication required"})
                 if not hmac.compare_digest(self.headers.get("X-CSRF-Token",""),current[1]):return self.reply(403,{"error":"invalid CSRF"})
+                if self.path == "/api/logout":
+                    jar=SimpleCookie()
+                    jar.load(self.headers.get("Cookie", ""))
+                    token=jar["sid"].value
+                    db.execute("DELETE FROM sessions WHERE token=?",(hashlib.sha256(token.encode()).digest(),))
+                    return self.reply(200,{"ok":True},"sid=; HttpOnly; SameSite=Strict; Path=/; Max-Age=0")
                 if self.path == "/api/records":
                     fields=SCHEMAS[kind]
                     if set(body)!=set(fields) or any(not isinstance(body[f],str) or not body[f].strip() or len(body[f])>500 for f in fields):return self.reply(400,{"error":"invalid fields"})

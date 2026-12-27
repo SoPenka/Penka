@@ -35,6 +35,8 @@ class StarterTests(unittest.TestCase):
                     self.assertEqual(request("POST","/api/records",{"invalid":"x"},headers)[0],400)
                     self.assertEqual(request("POST","/api/records",data,headers)[0],201)
                     self.assertEqual(len(request("GET","/api/records",headers={"Cookie":cookie})[2]),1)
+                    self.assertEqual(request("POST","/api/logout",{},headers)[0],200)
+                    self.assertEqual(request("GET","/api/records",headers={"Cookie":cookie})[0],401)
                     con.close()
                 finally:
                     server.shutdown()

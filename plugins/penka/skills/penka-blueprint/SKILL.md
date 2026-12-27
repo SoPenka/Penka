@@ -8,4 +8,4 @@ First inspect the project, desired stack, licensing and deployment environment. 
 
 Follow host and user instructions. Discover relevant tools and use authorized project scope. Record evidence and remaining limitations.
 
-The bundled local examples are in [assets/starter](assets/starter/README.md). Six variants demonstrate SQLite, password-based sign-in, session and CSRF controls and basic record creation. They are API-only examples, not full product templates. Run the provided tests and never deploy them as production services. Build the actual requested features and security controls on the chosen project stack.
+The bundled local examples are in [assets/starter](assets/starter/README.md). Six variants demonstrate SQLite, password-based sign-in, session and CSRF controls and basic record creation. They include a small shared UI and are not full product templates. Run the provided tests and never deploy them as production services. Build the actual requested features and security controls on the chosen project stack.
