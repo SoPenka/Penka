@@ -4,3 +4,5 @@ description: "Preview and develop reusable UI components, icons and motion with 
 ---
 # UI Lab
 Open [the standalone preview](assets/index.html) to inspect the included surface, original SVG icons, button interaction, direction switch and light/dark modes. It is a small starter, not a complete design system. Use project's existing stack, tokens and licensing. Build requested variants with focus states, reduced motion, responsive layout and relevant RTL tests. Preview and test each actual component before presenting it. Consult penka-design-collection for the explicitly selected visual style.
+
+The preview also includes an email form with native validation and a native dialog. These are sample components without persistence or a backend.

@@ -22,7 +22,8 @@ async function run() {
     if (!Number.isInteger(viewport.width) || !Number.isInteger(viewport.height) || viewport.width < 200 || viewport.width > 3840 || viewport.height < 200 || viewport.height > 2160) throw new Error('invalid viewport');
   }
   await fs.mkdir(outputPath, { recursive: true });
-  const browser = await chromium.launch({ headless: true });
+  const executablePath = process.env.PENKA_BROWSER_EXECUTABLE || undefined;
+  const browser = await chromium.launch({ headless: true, executablePath });
   const results = [];
   try {
     for (const item of config.pages) for (const viewport of config.viewports) {
@@ -42,6 +43,30 @@ async function run() {
               style.visibility !== 'hidden' && (rect.left < -1 || rect.right > document.documentElement.clientWidth + 1);
           }).slice(0, 20).map(el => ({ tag: el.tagName, id: el.id, className: String(el.className).slice(0,100) }))
         }));
+        entry.overlapCandidates = await page.evaluate(() => {
+          const elements = [...document.querySelectorAll('button,a,input,select,textarea')]
+            .filter(el => {
+              const rect = el.getBoundingClientRect();
+              const style = getComputedStyle(el);
+              return rect.width > 0 && rect.height > 0 && rect.bottom > 0 &&
+                rect.top < innerHeight && rect.right > 0 && rect.left < innerWidth &&
+                style.visibility !== 'hidden' && style.display !== 'none' && Number(style.opacity) > 0;
+            }).slice(0, 300);
+          const issues = [];
+          for (let i = 0; i < elements.length; i++) for (let j = i + 1; j < elements.length; j++) {
+            const a = elements[i], b = elements[j];
+            if (a.contains(b) || b.contains(a)) continue;
+            const x = a.getBoundingClientRect(), y = b.getBoundingClientRect();
+            const w = Math.min(x.right,y.right) - Math.max(x.left,y.left);
+            const h = Math.min(x.bottom,y.bottom) - Math.max(x.top,y.top);
+            if (w > 4 && h > 4 && issues.length < 50) issues.push({
+              a: { tag:a.tagName, id:a.id, label:(a.getAttribute('aria-label')||a.textContent||'').trim().slice(0,80) },
+              b: { tag:b.tagName, id:b.id, label:(b.getAttribute('aria-label')||b.textContent||'').trim().slice(0,80) },
+              width:Math.round(w), height:Math.round(h)
+            });
+          }
+          return issues;
+        });
         const file = item.name + '-' + viewport.width + 'x' + viewport.height + '.png';
         const bytes = await page.screenshot({ fullPage: true, animations: 'disabled' });
         await fs.writeFile(path.join(outputPath, file), bytes);

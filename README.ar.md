@@ -9,11 +9,11 @@
 <h1>Penka</h1>
 <p dir="rtl"><strong>من تصميم الشاشة الأولى إلى اختبار آخر تعديل</strong></p>
 
-<img alt="Version 9.9.0" src="https://img.shields.io/badge/version-9.9.0-7558F5?style=for-the-badge">
+<img alt="Version 9.10.0" src="https://img.shields.io/badge/version-9.10.0-7558F5?style=for-the-badge">
 <img alt="244 skills" src="https://img.shields.io/badge/skills-244-00A9A5?style=for-the-badge">
 <img alt="40 ملف خط فارسي" src="https://img.shields.io/badge/%D9%85%D9%84%D9%81%20%D8%AE%D8%B7%20%D9%81%D8%A7%D8%B1%D8%B3%D9%8A-40-C85584?style=for-the-badge">
 
-[**⬇️ تنزيل الإصدار 9.9.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.9.0-Public.zip)　·　**مجاني حاليًا**
+[**⬇️ تنزيل الإصدار 9.10.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.10.0-Public.zip)　·　**مجاني حاليًا**
 
 [🧩 الإمكانات](#skills)　 [🛍️ معرض الأعمال](#vitrin)　 [💬 طلبات جاهزة](#examples)　 [🚀 البدء السريع](#start)
 
@@ -96,7 +96,7 @@ codex plugin list --json
 
 </div>
 
-تحقّق من ظهور `parsa-dev-studio@penka-public` ضمن `installed` بالإصدار `9.9.0` والحالة `enabled: true`. اسم العرض هو Penka.
+تحقّق من ظهور `parsa-dev-studio@penka-public` ضمن `installed` بالإصدار `9.10.0` والحالة `enabled: true`. اسم العرض هو Penka.
 
 **تحديث الفهرس وإعادة التثبيت منه**
 
@@ -112,7 +112,7 @@ codex plugin list --json
 
 ### تنزيل ZIP يدويًا للبيئات المتوافقة الأخرى
 
-[**⬇️ تنزيل الإصدار 9.9.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.9.0-Public.zip)
+[**⬇️ تنزيل الإصدار 9.10.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.10.0-Public.zip)
 
 1. نزّل الحزمة وفك ضغطها.
 2. استخدم بيئة تدعم تحميل المهارات واتبع تعليماتها.
@@ -126,7 +126,7 @@ codex plugin list --json
 <details>
 <summary><b>📋 تفاصيل الإصدار والتراخيص</b></summary>
 
-### 🆕 Penka 9.9.0
+### 🆕 Penka 9.10.0
 
 مجموعة الأنماط · اطلب تطبيق الزجاج السائل الشفاف الهجين على شريط التبويب أو اطلب اقتراحات. يُطبّق النمط عند اختياره فقط.
 
