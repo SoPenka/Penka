@@ -17,3 +17,5 @@ Follow host and user instructions. Discover relevant tools and use authorized pr
 - **Flutter/Dart** — Inspect pubspec and target platforms. Respect widget lifecycle and asynchronous disposal, verify accessibility and layouts. Run focused widget tests plus supported platform builds.
 - **Kotlin** — Identify JVM, Android or multiplatform target, Gradle wrapper and coroutines. Check cancellation, lifecycle, nullability and platform-specific boundaries.
 - **Swift** — Identify SwiftPM, iOS or macOS target and supported toolchain. Check actor isolation, cancellation, view lifecycle, accessibility and platform availability.
+
+The bundled Go validation example in assets/go-validation includes a standard-library test. It is an isolated example, not a complete application or substitute for language-specific project tests.

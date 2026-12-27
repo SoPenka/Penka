@@ -7,3 +7,5 @@ description: "Select quick, balanced, deep engineering, design or security workf
 Choose a mode from the explicit user instruction or task scope. Quick handles focused low-risk work with targeted verification. Balanced is the default and checks affected behavior. Deep engineering traces architecture, contracts, failure cases and integration tests. Design covers hierarchy, responsive states, accessibility and visual comparison. Security maps trust boundaries, permission checks and evidence. Select only relevant specialist skills, expanding for real risks. Modes do not promise a token count or suppress required checks.
 
 Follow host and user instructions. Discover relevant tools and use authorized project scope. Record evidence and remaining limitations.
+
+Use scripts/plan.py with a task and --mode quick, balanced, deep, design or security to obtain an inspectable starting plan. It delegates to the existing router and does not activate skills, run checks or measure tokens.
