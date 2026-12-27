@@ -31,3 +31,4 @@ Integrate /favicon.ico, /icon-32.png, apple-touch-icon.png and manifest entries 
 - Ensure sufficient contrast (4.5:1 minimum for readability)
 - Use brand colors consistently
 - Consider both light and dark mode contexts
+For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.

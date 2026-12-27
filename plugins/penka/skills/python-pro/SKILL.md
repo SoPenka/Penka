@@ -26,3 +26,5 @@ Read [full original adapted workflow](WORKFLOW.md) when implementation details, 
 - [standard library](references/standard-library.md)
 - [testing](references/testing.md)
 - [type system](references/type-system.md)
+
+For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.

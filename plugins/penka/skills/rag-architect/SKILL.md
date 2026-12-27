@@ -24,3 +24,5 @@ Read [full original adapted workflow](WORKFLOW.md) when implementation details, 
 - [rag evaluation](references/rag-evaluation.md)
 - [retrieval optimization](references/retrieval-optimization.md)
 - [vector databases](references/vector-databases.md)
+
+For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.

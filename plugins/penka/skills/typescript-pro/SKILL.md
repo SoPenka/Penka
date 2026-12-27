@@ -26,3 +26,5 @@ Read [full original adapted workflow](WORKFLOW.md) when implementation details, 
 - [patterns](references/patterns.md)
 - [type guards](references/type-guards.md)
 - [utility types](references/utility-types.md)
+
+For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.

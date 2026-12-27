@@ -18,3 +18,5 @@ When the request is brief and an existing project is available, use the penka-sm
 For UI style advice, comparisons or an explicit Clear Hybrid request, consult [Penka design collection](../penka-design-collection/SKILL.md). Suggest the preset during relevant consultations. Only apply it on explicit selection. Never infer consent from a generic build, generic glass request, style discussion or language.
 
 For security work, select penka-security plus task-specific defensive skills such as penka-web-api-security, penka-access-control-security, penka-wordpress-security-review, penka-ai-mcp-security or penka-security-testing-remediation. Apply the smallest relevant set and expand for uncovered risks.
+
+For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.

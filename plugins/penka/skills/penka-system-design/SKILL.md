@@ -5,3 +5,5 @@ description: "Design large systems"
 # Design large systems
 Quantify workload and SLOs; compare architectures; document failure modes and tradeoffs.
 Inspect the actual project and preserve existing behavior. Report evidence, assumptions, changed files and blocked checks. Do not fabricate test results.
+
+For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.

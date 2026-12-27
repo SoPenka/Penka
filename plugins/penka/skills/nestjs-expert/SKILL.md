@@ -27,3 +27,5 @@ Read [full original adapted workflow](WORKFLOW.md) when implementation details, 
 - [migration from express](references/migration-from-express.md)
 - [services di](references/services-di.md)
 - [testing patterns](references/testing-patterns.md)
+
+For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.

@@ -26,3 +26,5 @@ Read [full original adapted workflow](WORKFLOW.md) when implementation details, 
 - [queues](references/queues.md)
 - [routing](references/routing.md)
 - [testing](references/testing.md)
+
+For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.

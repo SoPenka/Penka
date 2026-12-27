@@ -25,3 +25,5 @@ Read [full original adapted workflow](WORKFLOW.md) when implementation details, 
 - [resources](references/resources.md)
 - [tools](references/tools.md)
 - [typescript sdk](references/typescript-sdk.md)
+
+For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.

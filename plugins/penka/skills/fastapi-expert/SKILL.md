@@ -27,3 +27,5 @@ Read [full original adapted workflow](WORKFLOW.md) when implementation details, 
 - [migration from django](references/migration-from-django.md)
 - [pydantic v2](references/pydantic-v2.md)
 - [testing async](references/testing-async.md)
+
+For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.

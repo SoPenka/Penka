@@ -272,3 +272,4 @@ When converting PowerPoint files:
    - Inline text editing is available: Hover top-left corner or press E to enter edit mode, click any text to edit, Ctrl+S to save
    - Offer the natural post-draft actions: ask for revisions, edit text directly in the browser, or export/share
 Export locally. For PDF inspect scripts/export-pdf.sh and verify every exported page. Do not publish without a request.
+For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.

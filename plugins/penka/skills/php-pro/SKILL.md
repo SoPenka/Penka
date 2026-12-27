@@ -26,3 +26,5 @@ Read [full original adapted workflow](WORKFLOW.md) when implementation details, 
 - [modern php features](references/modern-php-features.md)
 - [symfony patterns](references/symfony-patterns.md)
 - [testing quality](references/testing-quality.md)
+
+For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.

@@ -5,3 +5,5 @@ description: "Use for skill validator tasks in software projects."
 # Workflow
 Check unique names, frontmatter, referenced files, script syntax and licenses; review prompt injection and unsafe actions before publishing.
 Report actual evidence and limitations. Preserve existing user changes.
+
+For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.

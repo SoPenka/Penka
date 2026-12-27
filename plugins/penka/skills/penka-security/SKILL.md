@@ -9,3 +9,5 @@ Map trust boundaries and assets. Check object-level access, CSRF, XSS, injection
 Use only available tools and project-authorized actions. Preserve existing user data and changes. Report evidence, limitations and unrun tests.
 
 For specialized checks select relevant penka skills for secure code review, web APIs, access control, secrets, supply chain, cloud, AI/MCP, WordPress, ecommerce, threat modeling, incident response and security testing.
+
+For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.
