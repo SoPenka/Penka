@@ -16,6 +16,8 @@ def put(stream,directory,*,require_scan=True,signature_db=None):
     if not raw or len(raw)>8*1024**2:raise ValueError('size')
     if require_scan:
         command=['clamscan','--no-summary','--alert-exceeds-max=yes']
+        if signature_db is None or Path(signature_db).is_dir():
+            command.extend(["--official-db-only=yes","--fail-if-cvd-older-than=2"])
         if signature_db is not None:
             db=Path(signature_db).resolve(strict=True)
             command.append('--database='+str(db))

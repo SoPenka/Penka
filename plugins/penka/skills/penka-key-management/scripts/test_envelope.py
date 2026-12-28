@@ -11,6 +11,8 @@ class Tests(unittest.TestCase):
         client=boto3.client('kms',region_name='us-east-1')
         arn=client.create_key()['KeyMetadata']['Arn']
         scope='test-scope'
+        from check_kms import verify
+        verify(client,arn)
         item=seal(client,arn,scope,b'example')
         self.assertEqual(unseal(client,arn,scope,item),b'example')
         self.assertNotEqual(item,seal(client,arn,scope,b'example'))

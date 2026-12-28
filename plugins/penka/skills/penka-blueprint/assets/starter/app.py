@@ -46,7 +46,11 @@ def init_db(path, password):
         con.commit()
         guard.migrate(con)
 
-def handler(path, kind):
+def handler(path, kind, *, tls_port=None, proxy_token=None):
+    secure=tls_port is not None
+    if secure and not proxy_token:raise ValueError('missing staging proxy token')
+    trusted='https://localhost:'+str(tls_port)
+    cookie_name=('__Host-' if secure else '')+'sid_'+kind
     class Handler(BaseHTTPRequestHandler):
         timeout=10
         def log_message(self, fmt, *args):
@@ -77,17 +81,27 @@ def handler(path, kind):
             if not super().parse_request():return False
             host=self.headers.get('Host','')
             origin=self.headers.get('Origin')
-            if host not in ('127.0.0.1:'+str(self.server.server_port),'localhost:'+str(self.server.server_port)) or (origin and origin!='http://'+host):
+            if len(self.headers.get_all('Host',[]))!=1 or len(self.headers.get_all('Origin',[]))>1:
+                self.reply(403,{'error':'ambiguous headers'})
+                return False
+            if secure:
+                if self.headers.get_all('X-Penka-Proxy',[])!=[proxy_token]:
+                    self.reply(403,{'error':'proxy required'})
+                    return False
+                if 'https://'+host!=trusted or (origin is not None or self.command!='GET') and origin!=trusted:
+                    self.reply(403,{'error':'origin rejected'})
+                    return False
+            elif host not in ('127.0.0.1:'+str(self.server.server_port),'localhost:'+str(self.server.server_port)) or (origin and origin!='http://'+host):
                 self.reply(403,{'error':'origin rejected'})
                 return False
             return True
         def cookie(self,value):
-            return 'sid_'+kind+'='+value+'; HttpOnly; SameSite=Strict; Path=/; Max-Age='+('3600' if value else '0')
+            return cookie_name+'='+value+'; HttpOnly; SameSite=Strict; Path=/; Max-Age='+('3600' if value else '0')+('; Secure' if secure else '')
         def key(self):
             jar=SimpleCookie()
             try:
                 jar.load(self.headers.get("Cookie",""))
-                return guard.digest(jar["sid_"+kind].value)
+                return guard.digest(jar[cookie_name].value)
             except (KeyError,ValueError):return b''
         def session(self, db):
             now=int(time.time())
@@ -104,7 +118,7 @@ def handler(path, kind):
                 content = Path(__file__).with_name(filename).read_bytes()
                 self.send_response(200)
                 self.send_header("Content-Type", "text/html; charset=utf-8" if filename == "index.html" else "text/javascript; charset=utf-8")
-                self.send_header("Content-Security-Policy", "default-src 'self'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; connect-src 'self' ws://localhost:* ws://127.0.0.1:*")
+                self.send_header("Content-Security-Policy", "default-src 'self'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; connect-src 'self'" + ("" if secure else " ws://localhost:* ws://127.0.0.1:*"))
                 self.send_header("Content-Length", str(len(content)))
                 self.end_headers()
                 self.wfile.write(content)
@@ -147,7 +161,7 @@ def handler(path, kind):
                 if not hmac.compare_digest(self.headers.get("X-CSRF-Token","").encode(),current[1].encode()):return self.reply(403,{"error":"invalid CSRF"})
                 uid=current[0]
                 if self.path in ('/api/passkey/start','/api/passkey/finish'):
-                    origin='http://localhost:'+str(self.server.server_port)
+                    origin=trusted if secure else 'http://localhost:'+str(self.server.server_port)
                     if self.headers.get('Origin')!=origin or not passkeys.wa:
                         return self.reply(403,{'error':'Requires localhost and webauthn dependency'})
                     if self.path.endswith('/start'):

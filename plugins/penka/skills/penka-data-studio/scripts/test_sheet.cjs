@@ -17,3 +17,8 @@ for(const [input,expected] of [[[],[0,0,0]],[['001','002'],[2,0,0]],[['01','1','
 }
 assert.throws(()=>audit(Array(100001)),/Partition/);
 console.log('4 sheet fixtures passed');
+const range=values=>JSON.parse(vm.runInNewContext(script+'\nPENKAKEYS(values)',{values},{timeout:1000}));
+assert.deepEqual(range([[1],[2]]),{rows:2,blank:0,duplicates:0});
+assert.deepEqual(range([[' abc '],['abc'],[' '],[0]]),{rows:4,blank:1,duplicates:1});
+assert.throws(()=>range([[1,2]]),/one column/);
+console.log('3 bounded range fixtures passed');

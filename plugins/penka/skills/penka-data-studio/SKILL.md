@@ -21,3 +21,5 @@ For a digit-only conversion request load only scripts/normalize_digits.py. Keep 
 In a dedicated test model import assets/orders.csv as Orders and add the three measures from assets/orders.dax. Use python scripts/powerbi.py DATASET_UUID only with an authorized dataset, Execute Queries enabled and a short-lived read-only access token injected via PENKA_POWERBI_TOKEN. The script sends a fixed aggregate DAX query to the Microsoft Power BI endpoint, does not create tables, and prints only status. Expected distinct orders 2, paid 30 and share 0.30. A simulated response test does not execute DAX.
 
 Run node scripts/test_sheet.cjs for an offline SpreadsheetApp contract test of audit.gs. For live spreadsheet validation use synthetic orders in a new private spreadsheet, keep IDs as text and compare COUNTA, SUMIF and paid share to 2, 30 and 30%. A formula check does not establish Apps Script execution.
+
+For live checks, local drills and deployment limits, consult [verification instructions](../penka-benchmark/VALIDATION-10.3.md).

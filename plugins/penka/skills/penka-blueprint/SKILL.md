@@ -13,3 +13,5 @@ The bundled local examples are in [assets/starter](assets/starter/README.md). Si
 Start with the admin variant for member onboarding. See the team mode instructions and test_team.py for the permission boundaries, transactional checkout, quiz scoring and scheduling. Use single-purpose disposable data.
 
 Read the starter migration and account-security notes before upgrading. Existing session cookies are invalidated during migration. Raw numeric record identifiers are no longer accepted by the public API. The new session controls, optional TOTP, passkey step-up and WebSocket notifications are local demonstrations only.
+
+For live checks, local drills and deployment limits, consult [verification instructions](../penka-benchmark/VALIDATION-10.3.md).
