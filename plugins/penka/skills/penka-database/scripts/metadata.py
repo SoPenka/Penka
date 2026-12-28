@@ -16,7 +16,11 @@ def relational(connection,engine):
         }
 
 def mongo(database):
-    items=database.list_collection_names(filter={'type':'collection'})
+    with database.list_collections(filter={'type':'collection'},nameOnly=True,cursor={'batchSize':101}) as cursor:
+        items=[]
+        for entry in cursor:
+            items.append(entry['name'])
+            if len(items)>100:break
     if len(items)>100:raise ValueError('scope too large')
     return {'collections':len(items),'indexes':sum(len(database[name].index_information()) for name in items)}
 

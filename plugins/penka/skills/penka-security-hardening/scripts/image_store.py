@@ -2,13 +2,24 @@
 import io,os,secrets,stat,warnings,subprocess
 from pathlib import Path
 from PIL import Image
-def put(stream,directory,*,require_scan=True):
+def put(stream,directory,*,require_scan=True,signature_db=None):
     dest=Path(directory)
     if dest.is_symlink() or not dest.is_dir() or dest.stat().st_mode & 0o077:raise ValueError('use a private directory outside the web root')
-    raw=stream.read(8*1024**2+1)
+    limit=8*1024**2
+    buf=bytearray()
+    while len(buf)<=limit:
+        chunk=stream.read(min(65536,limit+1-len(buf)))
+        if chunk==b'':break
+        if not isinstance(chunk,bytes):raise ValueError('blocking binary stream required')
+        buf.extend(chunk)
+    raw=bytes(buf)
     if not raw or len(raw)>8*1024**2:raise ValueError('size')
     if require_scan:
-        subprocess.run(['clamscan','--no-summary','-'],input=raw,timeout=30,check=True,capture_output=True)
+        command=['clamscan','--no-summary','--alert-exceeds-max=yes']
+        if signature_db is not None:
+            db=Path(signature_db).resolve(strict=True)
+            command.append('--database='+str(db))
+        subprocess.run(command+['-'],input=raw,timeout=30,check=True,capture_output=True)
     with warnings.catch_warnings():
         warnings.simplefilter('error',Image.DecompressionBombWarning)
         with Image.open(io.BytesIO(raw),formats=('JPEG','PNG')) as im:

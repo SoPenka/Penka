@@ -15,3 +15,9 @@ Run `python3 scripts/reconcile.py before.csv after.xlsx --key OrderId --amount A
 For Sheets use assets/audit.gs in a reviewed bound script on the intended active sheet. First row is header. Display values can differ from raw values. In Power BI load Orders at one row per order, map OrderId to text, Amount to fixed decimal and Status to text. Add each measure from assets/orders.dax separately. Validate filters with paid 30 and pending 70 (share 30%), then zero total (blank). Verify row-level permissions with a viewer account before sharing.
 
 Run python3 scripts/stage.py source.csv NEW.sqlite --key OrderId for an isolated text staging table and full round-trip verification. XLSX supports --sheet. Preserve the existing destination and review types before a separate import.
+
+For a digit-only conversion request load only scripts/normalize_digits.py. Keep the value as text. Test Persian and Arabic digits, leading zeros, blank input, mixed scripts, punctuation and internal spaces. Do not mix generic text cleanup or database migration instructions into the prompt for this narrow task.
+
+In a dedicated test model import assets/orders.csv as Orders and add the three measures from assets/orders.dax. Use python scripts/powerbi.py DATASET_UUID only with an authorized dataset, Execute Queries enabled and a short-lived read-only access token injected via PENKA_POWERBI_TOKEN. The script sends a fixed aggregate DAX query to the Microsoft Power BI endpoint, does not create tables, and prints only status. Expected distinct orders 2, paid 30 and share 0.30. A simulated response test does not execute DAX.
+
+Run node scripts/test_sheet.cjs for an offline SpreadsheetApp contract test of audit.gs. For live spreadsheet validation use synthetic orders in a new private spreadsheet, keep IDs as text and compare COUNTA, SUMIF and paid share to 2, 30 and 30%. A formula check does not establish Apps Script execution.
