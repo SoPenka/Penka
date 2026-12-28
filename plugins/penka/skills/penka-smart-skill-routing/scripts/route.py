@@ -2,6 +2,10 @@
 import argparse, json, re, unicodedata
 from pathlib import Path
 RULES = [
+ ("penka-project-memory",101,r"project memory|حافظه پروژه|بازخورد تایید شده"),
+ ("penka-load-stress-testing",100,r"load test|stress test|تست فشار|تست بار"),
+ ("penka-dependency-scanner",100,r"dependency audit|outdated dependencies|بررسی وابستگی"),
+ ("penka-skill-validator",100,r"skill audit|skill health|سلامت اسکیل|تداخل اسکیل"),
  ("penka-post-quantum",115,r"پسا ?کوانتوم|post.quantum|ml.kem|ml.dsa|slh.dsa"),
  ("penka-cryptography",110,r"رمزنگاری|encrypt|aes.gcm|chacha20"),
  ("penka-crypto-agility",110,r"crypto agility|مهاجرت رمزنگاری"),
@@ -21,7 +25,7 @@ RULES = [
  ("penka-database-guardian",105,r"امنیت دیتابیس|database security|row.level security|tenant isolation"),
  ("penka-database-modeling",102,r"طراحی دیتابیس|پاکسازی دیتابیس|schema design|erd diagram"),
  ("penka-database-operations",102,r"database migration|database scaling|database backup|بازیابی دیتابیس|کندی دیتابیس"),
- ("penka-database",99,r"sqlite|دیتابیس|پایگاه داده|database"),
+ ("penka-database",82,r"sqlite|postgres|mysql|\bsql\b|دیتابیس|پایگاه داده|database"),
  ("penka-mysql",101,r"mysql|innodb"),
  ("penka-supabase-postgres-best-practices",101,r"postgres|supabase"),
  ("penka-mongodb-query-optimizer",104,r"mongo.*(index|optim|کند|ایندکس)"),
@@ -34,7 +38,7 @@ RULES = [
  ("penka-benchmark", 100, r"penka benchmark|بنچمارک پنکا|مقایسه پنکا"),
  ("penka-modes", 100, r"penka modes|حالت عمیق|حالت سریع|deep engineering mode"),
  ("penka-ui-lab", 100, r"penka ui lab|آزمایشگاه رابط|ui lab"),
- ("penka-visual-qa", 100, r"penka visual qa|بررسی تصویری|visual qa"),
+ ("penka-visual-qa", 100, r"penka visual qa|دارک مود|dark mode|بررسی تصویری|visual qa"),
  ("penka-blueprint", 100, r"penka blueprint|بلوپرینت پنکا"),
  ("penka-data-studio", 100, r"penka data studio|دیتا استودیو|data migration"),
  ("penka-automation-lab", 100, r"penka automation lab|آزمایشگاه اتوماسیون"),
@@ -61,7 +65,7 @@ RULES = [
  ("web-artifacts-builder",86,r"مینی ?اپ|mini app|web artifact"),
  ("ui-ux-pro-max",85,r"پالت رنگ|color palette|font pairing|ترکیب فونت"),
  ("ui-animation",83,r"انیمیشن|transition|animation|موشن"),
- ("penka-responsive-inspector",84,r"ریسپانسیو|واکنش گرا|responsive|بیرون می زنه"),
+ ("penka-responsive-inspector",84,r"تراز بندی|هم پوشانی|ریسپانسیو|واکنش گرا|responsive|بیرون می زنه"),
  ("penka-visual-regression",85,r"visual regression|مقایسه اسکرین|مقایسه تصویر"),
 
  ("wordpress-pro", 86, 'wordpress|وردپرس|woocommerce|ووکامرس'),
@@ -93,7 +97,6 @@ RULES = [
  ("penka-wordpress-engineering", 85, r"wordpress|وردپرس|woocommerce|ووکامرس"),
  ("penka-chat-engineering", 84, r"\bchat\b|چت|websocket|گفت ?و ?گو"),
  ("penka-persian-rtl-advanced", 88, r"\brtl\b|فارسی|عربی|راست چین|راست به چپ|bidi|bilingual|دو زبانه|persian|arabic|farsi"),
- ("penka-database", 82, r"database|postgres|mysql|\bsql\b|دیتابیس|پایگاه داده"),
  ("penka-migration-validation", 86, r"migration|مهاجرت|تغییر اسکیم"),
  ("penka-release-gates", 80, r"release|deploy|انتشار|استقرار|\bهاست\b"),
  ("penka-performance", 79, r"performance|کندی|سرعت|latency|تاخیر|تأخیر"),
@@ -193,7 +196,7 @@ def inspect_project(folder):
             record('fastapi-expert' if re.search(r'\bfastapi\b',clean,re.I) else 'python-pro',file)
     return dict(evidence=evidence,check_candidates=checks,warnings=warnings)
 
-def explain(task, limit=3, project=None):
+def explain(task, limit=3, project=None, *, priority=None, budget=None):
     if not 1 <= limit <= 5: raise ValueError("limit must be 1..5")
     task = normalize(task)
     matches = [(s,p,re.search(rx,task)) for s,p,rx in RULES]
@@ -204,6 +207,11 @@ def explain(task, limit=3, project=None):
         for name,proof in profile["evidence"].items():
             if name not in explicit:ranked.append((name,58 if name=="playwright-expert" else 60,proof[0]))
     ranked.sort(key=lambda x:-x[1])
+    if priority:
+        ranked.insert(0,next((item for item in ranked if item[0]==priority),(priority,120,'mode')))
+    unique={}
+    for item in ranked:unique.setdefault(item[0],item)
+    ranked=list(unique.values())
     matched={s for s,_,_ in ranked}; covered={}
     for s,_,_ in ranked:
         for generic in COVERS.get(s,()):
@@ -212,9 +220,25 @@ def explain(task, limit=3, project=None):
     # Do not let a suppressed specialist suppress a useful unrelated skill.
     covered={k:v for k,v in covered.items() if v not in covered}
     candidates=[x for x in ranked if x[0] not in covered]
-    selected=candidates[:limit]
+    selected=[]
+    deferred=[]
+    if budget is not None:
+        if budget<1:raise ValueError("budget must be positive")
+        root=Path(__file__).resolve().parents[2]
+        used=(root/"penka-engineering/SKILL.md").stat().st_size
+    for item in candidates:
+        name=item[0]
+        if len(selected)>=limit:
+            deferred.append(name)
+            continue
+        if budget is not None:
+            size=(root/name/"SKILL.md").stat().st_size
+            if selected and used+size>budget and name not in RISK:
+                deferred.append(name)
+                continue
+            used+=size
+        selected.append(item)
     active={s for s,_,_ in selected}
-    deferred=[s for s,_,_ in candidates[limit:]]
     followup=sorted({f for s in active for f in FOLLOWUP.get(s,[]) if f not in active})
     return {**({"project":profile} if profile else {}),"selected":["penka-engineering", *[s for s,_,_ in selected]], "reasons": [{"skill":s,"match":m} for s,_,m in selected], "deferred":deferred, "covered":[{"skill":k,"by":v} for k,v in sorted(covered.items())], "followup":followup, "deferred_risks":[s for s in deferred if s in RISK]}
 def route(task): return explain(task)["selected"]

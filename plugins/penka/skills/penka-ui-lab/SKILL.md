@@ -10,3 +10,5 @@ The preview also includes an email form with native validation and a native dial
 Compare Classic, Liquid Glass and Ink in both directions and themes. The source picker exposes HTML and page-level CSS. Scope the CSS before reuse, set data-look on html and connect events in the target application.
 
 Additional previews include Aura, Bento and Editorial. Test the range, view choice and capacity indicators in narrow layouts.
+
+Open assets/index.html for eight looks, mixed-direction components and CSS token export. Run node scripts/matrix.cjs with Playwright for layout checks. Inspect screenshots separately for visual quality and hierarchy.

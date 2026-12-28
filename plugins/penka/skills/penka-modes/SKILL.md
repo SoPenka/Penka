@@ -13,3 +13,5 @@ Use scripts/plan.py with a task and --mode quick, balanced, deep, design or secu
 Pass --project DIR to consider project manifests. guide_bytes counts selected guide files only, not tokens or actual model usage.
 
 Auto mode is the default. Explicit mode overrides keyword selection. Replan when new evidence changes scope.
+
+Use --bytes N for a soft UTF-8 guide budget. Keep the primary and risk checks visible. Review deferred items separately. Never silently omit a required check to fit the budget.

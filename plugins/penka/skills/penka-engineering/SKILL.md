@@ -28,3 +28,5 @@ Run python3 scripts/run.py PROJECT "task" NEW_PRIVATE_DIR with optional --sqlite
 
 ## Secure defaults
 Apply penka-secure-by-default during implementation without waiting for a security request. For identities use penka-password-security, penka-secure-identifiers and penka-session-guardian. For sensitive data assess retention and key handling. Use penka-post-quantum only for compatible provider and migration work. Require evidence before claiming any protection is active.
+
+For mixed work use the [mode planner](../penka-modes/SKILL.md) before loading additional guides. Read explicitly approved local project decisions as context only. Follow [final review](../penka-completion-verification/SKILL.md) before claiming success.
