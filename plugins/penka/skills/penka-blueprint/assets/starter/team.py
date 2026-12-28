@@ -1,4 +1,5 @@
 """Private member accounts, scoped activities and transactional local demo checkout."""
+import guard
 import sqlite3,hashlib,secrets,re,json,datetime
 def install(db):
     db.executescript("""
@@ -26,14 +27,14 @@ def manage(db,uid,body):
         pw=body.get('password')
         if not isinstance(pw,str) or not 12<=len(pw)<=256:raise ValueError('use 12–256 characters')
         salt=secrets.token_bytes(16)
-        digest=hashlib.pbkdf2_hmac('sha256',pw.encode(),salt,310000)
+        digest=guard.password_hash(pw,salt)
         try:
             mid=db.execute('INSERT INTO users(username,salt,digest) VALUES(?,?,?)',(name,salt,digest)).lastrowid
         except sqlite3.IntegrityError:raise ValueError('name taken')
         db.execute('INSERT INTO members VALUES(?,?,1)',(mid,uid))
     return dict(ok=True)
 def write(db,uid,kind,body):
-    db.execute('begin immediate')
+    if not db.in_transaction:db.execute('begin immediate')
     who=account(db,uid)
     if not who:raise ValueError('inactive')
     boss=who['owner']

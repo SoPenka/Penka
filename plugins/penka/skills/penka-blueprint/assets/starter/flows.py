@@ -22,7 +22,7 @@ def validate(kind,data):
 def execute(db,kind,owner,body):
     rid=body.get('id')
     if type(rid)!=int or not 1<=rid<2**63: raise ValueError('invalid id')
-    db.execute('BEGIN IMMEDIATE')
+    if not db.in_transaction:db.execute('BEGIN IMMEDIATE')
     row=db.execute('SELECT body FROM records WHERE kind=? AND owner=? AND id=?',(kind,owner,rid)).fetchone()
     if not row: raise ValueError('record unavailable')
     data=json.loads(row[0])

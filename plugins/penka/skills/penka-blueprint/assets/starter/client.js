@@ -3,6 +3,7 @@ let session;
 async function request(url, options = {}) {
   const response = await fetch(url, options);
   const data = await response.json();
+  if(response.status===401){clearInterval(timer);document.querySelector("#records").replaceChildren();document.querySelector("#main").hidden=true;document.querySelector("#login").hidden=false;}
   if (!response.ok) throw new Error(data.error || 'Request failed');
   return data;
 }
@@ -64,7 +65,8 @@ async function refresh() {
   }));
 }
 async function start() {
-  clearInterval(timer); cart.length=0;
+  clearInterval(timer); if(channel){channel.onclose=null;channel.close()} cart.length=0;
+  document.querySelector('#devices').replaceChildren();document.querySelector('#change').reset();
   try {
     session = await request('/api/session');
     document.getElementById('login').hidden = true;
@@ -116,7 +118,19 @@ document.getElementById('logout').addEventListener('click', async () => {
 });
 
 const cart = [];
-let receipt, timer;
+let receipt, timer, channel;
+function listen(){
+  const watched=session;
+  const fallback=()=>{if(watched===session && !document.querySelector('#main').hidden){
+    clearInterval(timer); timer=setInterval(()=>refresh().catch(e=>{clearInterval(timer);showError(e)}),3000);
+  }};
+  if(!session.live || !window.WebSocket)return fallback();
+  try{
+    channel=new WebSocket('ws://'+location.hostname+':'+session.live);
+    channel.onmessage=()=>{if(watched===session)refresh().catch(showError)};
+    channel.onclose=fallback;
+  }catch{fallback()}
+}
 async function sendTeam(body) {
   const result = await request('/api/team',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':session.csrf},body:JSON.stringify(body)});
   error.textContent = result.total != null ? 'Simulated payment · '+result.total : 'Saved';
@@ -172,4 +186,34 @@ async function toolbar(){
     for(const m of await request('/api/members'))bar.append(control((m.enabled?'Disable ':'Enable ')+m.name,async()=>{await sendTeam({name:m.name,enabled:!m.enabled});await toolbar()}));
   }
 }
+
+async function securityPost(endpoint,body={}) {
+  return request('/api/'+endpoint,{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':session.csrf},body:JSON.stringify(body)});
+}
+async function devices(){
+  const rows=await request('/api/devices');
+  document.querySelector('#devices').replaceChildren(...rows.map(row=>control(
+    'Revoke '+row.scope+' · '+new Date(row.seen*1000).toLocaleString()+(row.current?' (current)':''),
+    async()=>{await securityPost('revoke',{device:row.device});if(row.current)location.reload();else await devices()})));
+}
+async function passkey(){
+  if(!window.PublicKeyCredential?.parseCreationOptionsFromJSON)throw Error('Use a browser supporting WebAuthn JSON');
+  const data=await securityPost('passkey/start');
+  const result=data.register
+    ?await navigator.credentials.create({publicKey:PublicKeyCredential.parseCreationOptionsFromJSON(data.options)})
+    :await navigator.credentials.get({publicKey:PublicKeyCredential.parseRequestOptionsFromJSON(data.options)});
+  await securityPost('passkey/finish',{credential:result.toJSON()});
+  await start();
+  error.textContent='Verified for five minutes';
+}
+document.querySelector('#security').append(
+  control('Sessions',devices),control('Register / verify passkey',passkey),
+  control('Rotate session',async()=>{await securityPost('rotate');location.reload()}),
+  control('Sign out everywhere',async()=>{await securityPost('logout-all');location.reload()}));
+document.querySelector('#change').onsubmit=async e=>{
+  e.preventDefault();
+  const form=e.currentTarget;
+  try{await securityPost('password',Object.fromEntries(new FormData(form)));location.reload()}
+  catch(err){showError(err)}finally{form.reset()}
+};
 start();

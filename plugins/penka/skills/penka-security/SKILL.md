@@ -14,3 +14,5 @@ For relevant tool discovery, execution, authorized setup and alternatives, follo
 
 ## Evidence and boundaries
 For each finding identify the entry point, trust boundary, affected resource, preconditions and concrete evidence. Classify severity with context and distinguish confirmed issues from hypotheses. Use synthetic data for verification. After remediation run targeted negative and positive regression tests. Report tools used and checks that could not run.
+
+Default to penka-secure-by-default. Select penka-cryptography for authenticated encryption, penka-crypto-agility and penka-post-quantum for provider transitions, penka-key-management for rotation, penka-token-security for reset and refresh flows, penka-zero-trust for service boundaries, penka-security-hardening for uploads, and penka-data-privacy for retention. Run penka-security-regression on disposable data and report unverified controls with penka-release-security-gate and penka-security-report.

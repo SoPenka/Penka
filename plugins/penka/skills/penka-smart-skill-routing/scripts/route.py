@@ -2,6 +2,21 @@
 import argparse, json, re, unicodedata
 from pathlib import Path
 RULES = [
+ ("penka-post-quantum",115,r"پسا ?کوانتوم|post.quantum|ml.kem|ml.dsa|slh.dsa"),
+ ("penka-cryptography",110,r"رمزنگاری|encrypt|aes.gcm|chacha20"),
+ ("penka-crypto-agility",110,r"crypto agility|مهاجرت رمزنگاری"),
+ ("penka-password-security",111,r"password hash|argon2|scrypt|هش رمز|هش پسورد"),
+ ("penka-session-guardian",111,r"passkey|webauthn|totp|امنیت نشست|احراز هویت چند"),
+ ("penka-token-security",111,r"refresh token|reset token|توکن یکبار|لینک دانلود خصوصی"),
+ ("penka-secure-identifiers",111,r"opaque id|public id|شناسه امن|شناسه تصادفی|آیدی تصادفی"),
+ ("penka-key-management",110,r"key rotation|مدیریت کلید|\bkms\b"),
+ ("penka-zero-trust",110,r"zero.trust|اعتماد صفر"),
+ ("penka-data-privacy",110,r"حریم خصوصی|data privacy"),
+ ("penka-security-hardening",110,r"upload security|امنیت آپلود|server hardening"),
+ ("penka-security-regression",110,r"security regression|تست مجدد امنیت"),
+ ("penka-release-security-gate",110,r"security gate|کنترل امنیت انتشار"),
+ ("penka-security-report",110,r"گزارش امنیت|security report"),
+ ("penka-secure-by-default",109,r"secure.by.default|امنیت پیش فرض"),
  ("penka-database-selector",104,r"انتخاب دیتابیس|دیتابیس چیست|choose database|database types"),
  ("penka-database-guardian",105,r"امنیت دیتابیس|database security|row.level security|tenant isolation"),
  ("penka-database-modeling",102,r"طراحی دیتابیس|پاکسازی دیتابیس|schema design|erd diagram"),

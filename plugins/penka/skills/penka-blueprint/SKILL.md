@@ -11,3 +11,5 @@ Follow host and user instructions. Discover relevant tools and use authorized pr
 The bundled local examples are in [assets/starter](assets/starter/README.md). Six variants demonstrate SQLite, password-based sign-in, session and CSRF controls and dedicated workflows with event history. They include a small shared UI and are not full product templates. Run the provided tests and never deploy them as production services. Build the actual requested features and security controls on the chosen project stack.
 
 Start with the admin variant for member onboarding. See the team mode instructions and test_team.py for the permission boundaries, transactional checkout, quiz scoring and scheduling. Use single-purpose disposable data.
+
+Read the starter migration and account-security notes before upgrading. Existing session cookies are invalidated during migration. Raw numeric record identifiers are no longer accepted by the public API. The new session controls, optional TOTP, passkey step-up and WebSocket notifications are local demonstrations only.

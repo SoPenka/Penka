@@ -25,3 +25,6 @@ For workflow automation, n8n, Make, Zapier or Node-RED choose [workflow automati
 
 ## Integrated review
 Run python3 scripts/run.py PROJECT "task" NEW_PRIVATE_DIR with optional --sqlite TRUSTED_SNAPSHOT. Use an external private destination. Read summary.json, then only selected guides from plan.json. Check actual versions against lockfiles and runtime requirements. Rerun after changing stack or discovering a risk, with --mode security for access controls or deep for migrations. If tools are unavailable, review sanitized metadata and mark checks skipped. For final review optionally pass --trusted-policy POLICY from Inspector only after independently reviewing each command and using a disposable environment. Exit zero indicates requested tasks ran, not automatic release approval. Require evidence for each user criterion.
+
+## Secure defaults
+Apply penka-secure-by-default during implementation without waiting for a security request. For identities use penka-password-security, penka-secure-identifiers and penka-session-guardian. For sensitive data assess retention and key handling. Use penka-post-quantum only for compatible provider and migration work. Require evidence before claiming any protection is active.
