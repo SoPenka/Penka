@@ -22,10 +22,18 @@ def simulate(config):
         seen.add(identifier)
         current = copy.deepcopy(source)
         try:
+            delays=[]
             for step in config["steps"]:
                 if not isinstance(step, dict): raise ValueError("step must be an object")
                 operation = step.get("op")
-                if operation == "require":
+                if operation == "retry":
+                    failures=current.get('failures',0)
+                    budget=step.get('retries',3)
+                    if type(failures)!=int or failures<0 or type(budget)!=int or not 0<=budget<=8:
+                        raise ValueError('invalid retry bounds')
+                    delays.extend(min(2**i,60) for i in range(min(failures,budget)))
+                    if failures>budget:raise ValueError('retry exhausted')
+                elif operation == "require":
                     field = step.get("field")
                     if not isinstance(field, str): raise ValueError("require needs field")
                     if field not in current or current[field] is None or current[field] == "":
@@ -38,9 +46,9 @@ def simulate(config):
                     raise ValueError("simulated failure")
                 else:
                     raise ValueError("unsupported operation")
-            outcomes.append({"id": identifier, "status": "success", "output": current})
+            outcomes.append({"id": identifier, "status": "success", "output": current,"delay_seconds":delays})
         except ValueError as error:
-            outcomes.append({"id": identifier, "status": "failed", "error": str(error)})
+            outcomes.append({"id": identifier, "status": "failed", "error": str(error),"dead_letter":True,"delay_seconds":delays})
     return {"outcomes": outcomes, "note": "Fixture simulation only. No platform or external service was executed."}
 
 def main():

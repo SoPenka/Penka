@@ -9,3 +9,20 @@ Establish keys, constraints, cardinality and access policy. Parameterize queries
 Use only available tools and project-authorized actions. Preserve existing user data and changes. Report evidence, limitations and unrun tests.
 
 For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.
+
+## Local database lab
+For a trusted SQLite snapshot on SQLite 3.37+ use Python 3.10+ and scripts/lab.py. Before use verify owner approval, free disk, path isolation and private storage. Use a disposable staging copy. Reports include names and counts. Keep them private. Start with health and map. The scan covers ordinary tables, may be expensive, and skips virtual table details. Stop on timeout. Review quick_check and foreign_errors before suggesting changes. PK and leftmost FK index flags are candidates, not prescriptions.
+
+```sh
+python3 scripts/lab.py sample.sqlite health
+python3 scripts/lab.py sample.sqlite map
+python3 scripts/lab.py sample.sqlite plan notes owner
+python3 scripts/lab.py sample.sqlite profile notes body
+python3 scripts/lab.py sample.sqlite copy backup.sqlite
+python3 scripts/lab.py backup.sqlite copy restored.sqlite
+python3 scripts/lab.py sample.sqlite normalize notes body cleaned.sqlite
+```
+
+Profile counts missing, repeated and affected entries without emitting row values. Normalization trims, NFC normalizes, converts Arabic and Persian decimal digits to ASCII and Arabic kaf and yeh to Persian. Only use on explicitly selected human text fields after reviewing possible meaning changes. Never normalize tokens, hashes, secrets, dates or raw evidence. A new copy is mandatory. Triggers, reference keys and repeated normalized values block the operation. No automatic deletion or merging. Reopen the result and compare business totals and representative behavior before proposing a separate cutover. A verified copy tests structural consistency, not business equivalence.
+
+For a new project start with penka-database-selector. Use penka-database-operations for versioning, performance, cost and recovery, penka-database-guardian for security, penka-database-modeling for design and reverse engineering. For engine specifics consult only the relevant local guide. For remote systems use a compatible authorized connector, otherwise request sanitized DDL and plans. Do not copy production data into demos.

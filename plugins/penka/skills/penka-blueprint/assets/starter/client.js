@@ -59,11 +59,12 @@ async function refresh() {
       line.textContent = Object.entries(event).map(([k,v])=>k+' '+v).join(' · ');
       history.append(line);
     }
-    item.append(text, action, edit, remove, history);
+    item.append(text); if(session.account.admin)item.append(action,edit,remove,history); activity(item,row);
     return item;
   }));
 }
 async function start() {
+  clearInterval(timer); cart.length=0;
   try {
     session = await request('/api/session');
     document.getElementById('login').hidden = true;
@@ -89,6 +90,7 @@ async function start() {
     const button = document.createElement('button');
     button.textContent = 'Add';
     form.append(button);
+    form.hidden=!session.account.admin; await toolbar(); if(session.kind==="chat")timer=setInterval(()=>refresh().catch(e=>{clearInterval(timer);showError(e)}),3000);
     await refresh();
   } catch { document.getElementById('login').hidden = false; document.getElementById('main').hidden = true; }
 }
@@ -112,4 +114,62 @@ document.getElementById('logout').addEventListener('click', async () => {
   try { await request('/api/logout', {method:'POST', headers:{'Content-Type':'application/json','X-CSRF-Token':session.csrf}, body:'{}'}); await start(); }
   catch (problem) { showError(problem); }
 });
+
+const cart = [];
+let receipt, timer;
+async function sendTeam(body) {
+  const result = await request('/api/team',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':session.csrf},body:JSON.stringify(body)});
+  error.textContent = result.total != null ? 'Simulated payment · '+result.total : 'Saved';
+  return result;
+}
+function control(label,run) {
+  const b=document.createElement('button');
+  b.type='button'; b.textContent=label;
+  b.onclick=async()=>{b.disabled=true;try{await run()}catch(e){showError(e)}finally{b.disabled=false}};
+  return b;
+}
+function activity(item,row) {
+  const label={store:'Add to cart',crm:'Schedule follow-up',ats:'Book interview',chat:'Send message',lms:session.account.admin?'Set quiz':'Answer quiz'}[session.kind];
+  if(label)item.append(control(label,async()=>{
+    if(session.kind==='store'){
+      const qty=Number(prompt('Units','1'));
+      if(!Number.isSafeInteger(qty)||qty<1||qty>Number(row.stock))throw Error('Check quantity');
+      cart.push({id:row.id,qty,price:Number(row.price)});
+      receipt=crypto.randomUUID();
+      await toolbar();
+      return;
+    }
+    const value=prompt(({crm:'YYYY-MM-DD|Note',ats:'YYYY-MM-DD|Interview details',lms:session.account.admin?'Question|Answer':'Your answer'})[session.kind]||label);
+    if(value){await sendTeam({id:row.id,value}); await refresh()}
+  }));
+  for (const event of row.activity){
+    const line=document.createElement('p');
+    line.textContent=Object.entries(event).map(([k,v])=>k+' '+v).join(' · ');
+    item.append(line);
+  }
+}
+async function toolbar(){
+  const bar=document.querySelector('#bar');
+  bar.replaceChildren();
+  if(session.kind==='store'){
+    bar.append('Cart · '+cart.length+' lines · '+cart.reduce((s,x)=>s+x.price*x.qty,0),
+      control('Clear',async()=>{cart.length=0;await toolbar()}),
+      control('Simulate payment',async()=>{
+        if(!cart.length)return;
+        await sendTeam({cart,request:receipt});
+        cart.length=0; await toolbar(); await refresh();
+      }));
+  }
+  if(session.kind==='admin'){
+    const form=document.createElement('form');
+    const name=document.createElement('input'),pass=document.createElement('input');
+    name.placeholder='Member username';pass.type='password';pass.autocomplete='new-password';pass.placeholder='Password · minimum 12 characters';
+    name.required=pass.required=true;
+    const add=document.createElement('button');add.textContent='Create member';
+    form.append(name,pass,add);
+    form.onsubmit=async e=>{e.preventDefault();try{await sendTeam({name:name.value,password:pass.value});await toolbar()}catch(e){showError(e)}};
+    bar.append(form);
+    for(const m of await request('/api/members'))bar.append(control((m.enabled?'Disable ':'Enable ')+m.name,async()=>{await sendTeam({name:m.name,enabled:!m.enabled});await toolbar()}));
+  }
+}
 start();

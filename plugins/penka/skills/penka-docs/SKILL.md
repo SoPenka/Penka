@@ -11,3 +11,5 @@ Follow host and user instructions. Discover relevant tools and use authorized pr
 scripts/inventory.py enumerates bounded source filenames without reading file contents, following symlinks or scanning dependency directories. Use it as a starting point for the source inspection needed to generate accurate documentation. It does not infer endpoints or architecture.
 
 Regenerate with `python3 scripts/generate.py PROJECT > PROJECT-FA.md` after source changes. Review inferred routes, package commands, import edges and tracked changes. Dynamic registrations and untracked files need manual review. Keep snapshots private until checked.
+
+For automatic regeneration invoke the integrated review on each authorized build with a unique external output path. Include schema.mmd only for approved snapshots, render in a Mermaid viewer, and compare the resulting scope to the migration. Keep internal names out of public releases.

@@ -1,6 +1,7 @@
 """Small local-only SQLite CRUD demonstrations. Not for production."""
 import argparse
 import flows
+import team
 import hashlib
 import hmac
 import json
@@ -32,6 +33,7 @@ def init_db(path, password):
         CREATE TABLE IF NOT EXISTS records(id INTEGER PRIMARY KEY, kind TEXT NOT NULL, owner INTEGER NOT NULL, body TEXT NOT NULL);
         CREATE TABLE IF NOT EXISTS sessions(token BLOB PRIMARY KEY, owner INTEGER NOT NULL, csrf TEXT NOT NULL, expires INTEGER NOT NULL);
         """)
+        team.install(con)
         if not con.execute("SELECT id FROM users WHERE username=?", ("admin",)).fetchone():
             salt = secrets.token_bytes(16)
             digest = hashlib.pbkdf2_hmac("sha256", password.encode(), salt, 310000)
@@ -63,7 +65,8 @@ def handler(path, kind):
                 token = jar["sid"].value
             except (KeyError, ValueError):
                 return None
-            return db.execute("SELECT owner, csrf FROM sessions WHERE token=? AND expires>?", (hashlib.sha256(token.encode()).digest(), int(time.time()))).fetchone()
+            current=db.execute("SELECT owner, csrf FROM sessions WHERE token=? AND expires>?", (hashlib.sha256(token.encode()).digest(), int(time.time()))).fetchone()
+            return current if current and team.account(db,current[0]) else None
         def do_GET(self):
             if self.path in ("/", "/client.js"):
                 filename = "index.html" if self.path == "/" else "client.js"
@@ -78,13 +81,18 @@ def handler(path, kind):
             with sqlite3.connect(path) as db:
                 current = self.session(db)
                 if not current: return self.reply(401, {"error":"authentication required"})
-                if self.path == "/api/session": return self.reply(200, {"kind":kind,"action":flows.LABELS[kind],"sequence":flows.STAGES.get(kind),"fields":SCHEMAS[kind],"csrf":current[1]})
+                who=team.account(db,current[0])
+                if self.path == "/api/members" and who['admin'] and kind=='admin':
+                    return self.reply(200,[dict(name=n,enabled=bool(e)) for n,e in db.execute('select username,enabled from users join members on users.id=uid where boss=?',(current[0],))])
+                if self.path == "/api/session": return self.reply(200, {"account":who,"kind":kind,"action":flows.LABELS[kind],"sequence":flows.STAGES.get(kind),"fields":SCHEMAS[kind],"csrf":current[1]})
                 if self.path == "/api/records":
-                    rows = db.execute("SELECT id, body FROM records WHERE kind=? AND owner=? ORDER BY id DESC LIMIT 100",(kind,current[0])).fetchall()
+                    if kind=='admin' and not who['admin']:return self.reply(403,{'error':'admin required'})
+                    rows = db.execute("SELECT id, body FROM records WHERE kind=? AND owner=? ORDER BY id DESC LIMIT 100",(kind,who["owner"])).fetchall()
                     items=[]
                     for i,body in rows:
                         events=db.execute("SELECT created,event FROM history WHERE owner=? AND kind=? AND record=? ORDER BY id DESC LIMIT 20",(current[0],kind,i))
-                        items.append({"id":i,**json.loads(body),"history":[dict(at=t,**json.loads(e)) for t,e in events]})
+                        if kind=='lms' and not who['admin'] and json.loads(body)['status']=='draft':continue
+                        items.append({"id":i,**json.loads(body),"activity":team.timeline(db,kind,i,current[0],who),"history":[dict(at=t,**json.loads(e)) for t,e in events]})
                     return self.reply(200,items)
                 return self.reply(404,{"error":"not found"})
         def do_POST(self):
@@ -94,13 +102,23 @@ def handler(path, kind):
                 if self.path == "/api/login":
                     row=db.execute("SELECT id,salt,digest FROM users WHERE username=?", (str(body.get("username","")),)).fetchone()
                     candidate=hashlib.pbkdf2_hmac("sha256",str(body.get("password","")).encode(),row[1] if row else b"0"*16,310000)
-                    if not row or not hmac.compare_digest(candidate,row[2]): return self.reply(401,{"error":"invalid credentials"})
+                    if not row or not hmac.compare_digest(candidate,row[2]) or not team.account(db,row[0]) or (kind=="admin" and not team.account(db,row[0])["admin"]): return self.reply(401,{"error":"invalid credentials"})
                     token,csrf=secrets.token_urlsafe(32),secrets.token_urlsafe(24)
                     db.execute("INSERT INTO sessions VALUES(?,?,?,?)",(hashlib.sha256(token.encode()).digest(),row[0],csrf,int(time.time())+3600))
                     return self.reply(200,{"ok":True},"sid="+token+"; HttpOnly; SameSite=Strict; Path=/; Max-Age=3600")
                 current=self.session(db)
                 if not current:return self.reply(401,{"error":"authentication required"})
                 if not hmac.compare_digest(self.headers.get("X-CSRF-Token",""),current[1]):return self.reply(403,{"error":"invalid CSRF"})
+                if self.path == "/api/team":
+                    try:
+                        event=team.write(db,current[0],kind,body)
+                        db.commit()
+                        return self.reply(200,event)
+                    except (ValueError,TypeError):
+                        db.rollback()
+                        return self.reply(409,{"error":"Check input, availability or permissions"})
+                if self.path!="/api/logout" and not team.account(db,current[0])["admin"]:
+                    return self.reply(403,{"error":"admin required"})
                 if self.path == "/api/action":
                     try:
                         event=flows.execute(db,kind,current[0],body)
@@ -135,6 +153,7 @@ def handler(path, kind):
                     return self.reply(401, {"error":"authentication required"})
                 if not hmac.compare_digest(self.headers.get("X-CSRF-Token", ""), current[1]):
                     return self.reply(403, {"error":"invalid CSRF"})
+                if not team.account(db,current[0])["admin"]:return self.reply(403,{"error":"admin required"})
                 if method == "PUT":
                     try:
                         data = self.body()
@@ -146,6 +165,7 @@ def handler(path, kind):
                     if not flows.validate(kind,data):return self.reply(400,{"error":"invalid price, stock, email or stage"})
                     cur = db.execute("UPDATE records SET body=? WHERE id=? AND kind=? AND owner=?", (json.dumps(data), record_id, kind, current[0]))
                 else:
+                    db.execute("DELETE FROM activity WHERE rid=? AND kind=? AND EXISTS(SELECT 1 FROM records WHERE id=? AND owner=? AND kind=?)",(record_id,kind,record_id,current[0],kind))
                     db.execute("DELETE FROM history WHERE record=? AND kind=? AND owner=?",(record_id,kind,current[0]))
                     cur = db.execute("DELETE FROM records WHERE id=? AND kind=? AND owner=?", (record_id, kind, current[0]))
                 if cur.rowcount != 1:

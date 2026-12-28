@@ -15,3 +15,5 @@ Run `python3 scripts/trial.py REPO config.json first.diff revised.diff`. Config 
 {"checks":[["python3","-m","unittest","test_bug"],["python3","-m","unittest"]],"scope":["app.py"],"failure_code":1}
 ```
 Confirm the first failure is the expected defect by examining the original failing test. Generate a minimal unified Git diff from the diagnosed cause. Each candidate starts at HEAD. Inspect rejected cases, revise and retry. A verified index is one-based. Review the selected diff, check the actual worktree for conflicts, apply with git apply --check then git apply when authorized, and rerun checks there. The evaluator never applies to the original project.
+
+Use --verified-copy NEW_DIRECTORY to materialize the first passing patch in a separate clean checkout. Use only immutable reviewed candidates. Failed attempts are discarded. Keep the original untouched until the user authorizes applying the result.

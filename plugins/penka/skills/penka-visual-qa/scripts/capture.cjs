@@ -30,12 +30,18 @@ async function run() {
   const results = [];
   try {
     for (const item of config.pages) for (const viewport of config.viewports) {
-      const context = await browser.newContext({ viewport, reducedMotion: 'reduce' });
+      const context = await browser.newContext({ viewport, locale:item.locale || 'en-US', colorScheme:item.theme || 'light', reducedMotion: 'reduce' });
       const page = await context.newPage();
       const entry = { page: item.name, viewport, status: 'failed' };
       try {
         const response = await page.goto(item.url, { waitUntil: 'load', timeout: 30000 });
         if (!response || !response.ok()) throw new Error('HTTP response was not successful');
+        for (const selector of item.click || []) await page.locator(selector).click({timeout:5000});
+        if (item.ready) await page.locator(item.ready).waitFor({state:'visible', timeout:5000});
+        entry.locale = await page.evaluate(()=>navigator.language);
+        entry.direction = await page.evaluate(()=>getComputedStyle(document.body).direction);
+        entry.links = await page.evaluate(()=>Array.from(new Set(Array.from(document.links)
+          .filter(a=>a.origin===location.origin && !a.search && !a.hash).map(a=>a.pathname))).slice(0,100));
         await page.evaluate(() => document.fonts.ready);
         const metrics = await page.evaluate(() => ({
           documentWidth: document.documentElement.scrollWidth,

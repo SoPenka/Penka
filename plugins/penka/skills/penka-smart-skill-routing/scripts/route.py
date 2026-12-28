@@ -2,6 +2,18 @@
 import argparse, json, re, unicodedata
 from pathlib import Path
 RULES = [
+ ("penka-database-selector",104,r"انتخاب دیتابیس|دیتابیس چیست|choose database|database types"),
+ ("penka-database-guardian",105,r"امنیت دیتابیس|database security|row.level security|tenant isolation"),
+ ("penka-database-modeling",102,r"طراحی دیتابیس|پاکسازی دیتابیس|schema design|erd diagram"),
+ ("penka-database-operations",102,r"database migration|database scaling|database backup|بازیابی دیتابیس|کندی دیتابیس"),
+ ("penka-database",99,r"sqlite|دیتابیس|پایگاه داده|database"),
+ ("penka-mysql",101,r"mysql|innodb"),
+ ("penka-supabase-postgres-best-practices",101,r"postgres|supabase"),
+ ("penka-mongodb-query-optimizer",104,r"mongo.*(index|optim|کند|ایندکس)"),
+ ("penka-mongodb-schema-design",101,r"mongo.*(schema|design|مدل|طراحی)"),
+ ("penka-redis-connections",104,r"redis.*(connection|pool|timeout|اتصال)"),
+ ("penka-redis-core",100,r"redis|ردیس"),
+ ("penka-prisma-client-api",101,r"prisma"),
  ("penka-doctor", 100, r"penka doctor|پِنکا دکتر|پنکا دکتر|تشخیص ساختار پروژه|project health"),
  ("penka-autofix", 100, r"penka autofix|اتو ?فیکس|رفع خودکار باگ"),
  ("penka-benchmark", 100, r"penka benchmark|بنچمارک پنکا|مقایسه پنکا"),

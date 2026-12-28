@@ -22,3 +22,6 @@ When the request is brief and an existing project is available, use the penka-sm
 For relevant tool discovery, execution, authorized setup and alternatives, follow [tool selection](../penka-execution-tool-routing/SKILL.md), subject to host and user instructions.
 
 For workflow automation, n8n, Make, Zapier or Node-RED choose [workflow automation](../penka-workflow-automation/SKILL.md) and relevant platform-specific skills. Verify actual tools and capabilities before use.
+
+## Integrated review
+Run python3 scripts/run.py PROJECT "task" NEW_PRIVATE_DIR with optional --sqlite TRUSTED_SNAPSHOT. Use an external private destination. Read summary.json, then only selected guides from plan.json. Check actual versions against lockfiles and runtime requirements. Rerun after changing stack or discovering a risk, with --mode security for access controls or deep for migrations. If tools are unavailable, review sanitized metadata and mark checks skipped. For final review optionally pass --trusted-policy POLICY from Inspector only after independently reviewing each command and using a disposable environment. Exit zero indicates requested tasks ran, not automatic release approval. Require evidence for each user criterion.

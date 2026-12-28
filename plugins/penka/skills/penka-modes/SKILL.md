@@ -11,3 +11,5 @@ Follow host and user instructions. Discover relevant tools and use authorized pr
 Use scripts/plan.py with a task and --mode quick, balanced, deep, design or security to obtain an inspectable starting plan. It delegates to the existing router and does not activate skills, run checks or measure tokens.
 
 Pass --project DIR to consider project manifests. guide_bytes counts selected guide files only, not tokens or actual model usage.
+
+Auto mode is the default. Explicit mode overrides keyword selection. Replan when new evidence changes scope.

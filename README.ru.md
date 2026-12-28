@@ -9,11 +9,11 @@
 <h1>Penka</h1>
 <p dir="ltr"><strong>От первого экрана до проверки последнего исправления</strong></p>
 
-<img alt="Version 9.13.0" src="https://img.shields.io/badge/version-9.13.0-7558F5?style=for-the-badge">
-<img alt="244 skills" src="https://img.shields.io/badge/skills-244-00A9A5?style=for-the-badge">
+<img alt="Version 10.0.0" src="https://img.shields.io/badge/version-10.0.0-7558F5?style=for-the-badge">
+<img alt="255 skills" src="https://img.shields.io/badge/skills-255-00A9A5?style=for-the-badge">
 <img alt="40 файлов персидских шрифтов" src="https://img.shields.io/badge/%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%20%D0%BF%D0%B5%D1%80%D1%81%D0%B8%D0%B4%D1%81%D0%BA%D0%B8%D1%85%20%D1%88%D1%80%D0%B8%D1%84%D1%82%D0%BE%D0%B2-40-C85584?style=for-the-badge">
 
-[**⬇️ Скачать версию 9.13.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.13.0-Public.zip)　·　**Пока бесплатно**
+[**⬇️ Скачать версию 10.0.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.0.0-Public.zip)　·　**Пока бесплатно**
 
 [🧩 Возможности](#skills)　 [🛍️ Галерея](#vitrin)　 [💬 Примеры запросов](#examples)　 [🚀 Быстрый старт](#start)
 
@@ -23,7 +23,7 @@
 
 <div dir="ltr">
 
-Penka объединяет 244 специализированных руководства для ИИ-ассистентов. Каждый навык отвечает за конкретную задачу. Например, при обновлении страницы оплаты можно сначала разобрать путь покупателя, затем адаптировать форму для телефона и написать тесты для неудачных платежей.
+Penka объединяет 255 специализированных руководства для ИИ-ассистентов. Каждый навык отвечает за конкретную задачу. Например, при обновлении страницы оплаты можно сначала разобрать путь покупателя, затем адаптировать форму для телефона и написать тесты для неудачных платежей.
 
 <a name="vitrin"></a>
 
@@ -96,7 +96,7 @@ codex plugin list --json
 
 </div>
 
-В разделе `installed` найдите `parsa-dev-studio@penka-public` с версией `9.13.0` и флагом `enabled: true`. В интерфейсе плагин называется Penka.
+В разделе `installed` найдите `parsa-dev-studio@penka-public` с версией `10.0.0` и флагом `enabled: true`. В интерфейсе плагин называется Penka.
 
 **Обновление каталога и повторная установка из него**
 
@@ -112,7 +112,7 @@ codex plugin list --json
 
 ### ZIP для ручной установки в других совместимых средах
 
-[**⬇️ Скачать версию 9.13.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.13.0-Public.zip)
+[**⬇️ Скачать версию 10.0.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.0.0-Public.zip)
 
 1. Скачайте и распакуйте архив.
 2. Используйте совместимую среду с поддержкой навыков и следуйте её инструкциям.
@@ -126,7 +126,13 @@ codex plugin list --json
 <details>
 <summary><b>📋 Версия и условия использования</b></summary>
 
-### 🆕 Penka 9.13.0
+### 🆕 Penka 10.0.0
+
+255 навыков · Проверка SQLite, схема таблиц, копирование и очистка персидского текста в копии. Семь руководств от пяти поставщиков, отчёт по проекту, шесть стилей и шесть локальных командных демо. Используйте тестовые данные. Внешние сервисы и сравнение моделей требуют настройки.
+
+[Database Lab](plugins/penka/skills/penka-database/SKILL.md) · [Team demos](plugins/penka/skills/penka-blueprint/assets/starter/README.md)
+
+### Penka 9.13.0
 
 Проверяйте исправления в отдельных копиях Git и сравнивайте парные запуски перед выпуском. В комплекте шесть локальных однопользовательских шаблонов, три стиля интерфейса, сравнение снимков и таблиц, примеры n8n и кода. Для сравнения моделей задайте команды запуска.
 

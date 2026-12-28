@@ -49,6 +49,7 @@ def setup(args):
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('repo'); p.add_argument('config'); p.add_argument('patches',type=Path,nargs='+')
+    p.add_argument('--verified-copy',type=Path,help='new separate checkout for the passing patch')
     a=p.parse_args()
     root,rev,c=setup(a)
     def evaluate(patch=None):
@@ -58,9 +59,21 @@ if __name__=='__main__':
     if before['checks'][0]['code']==c.get('failure_code',1):
         for i,patch in enumerate(a.patches):
             try:
+                import hashlib
+                digest=hashlib.sha256(patch.read_bytes()).hexdigest()
                 after=evaluate(patch)
                 result['attempts'].append(after)
                 if after['files'] and all(x['code']==0 for x in after['checks']):
+                    if digest!=hashlib.sha256(patch.read_bytes()).hexdigest():raise ValueError('patch changed')
+                    if a.verified_copy:
+                        target=a.verified_copy.resolve()
+                        if target.is_relative_to(root):raise ValueError('copy must be outside source')
+                        target.mkdir(mode=0o700)
+                        git(target,'clone','-q','--no-local','--no-checkout','--',str(root),'.')
+                        git(target,'checkout','-q','--detach',rev)
+                        git(target,'apply','--index','--',str(patch.resolve()))
+                        result['copy']=str(target)
+                    result['patch_sha256']=digest
                     result['verified']=i+1
                     break
             except (subprocess.CalledProcessError,ValueError) as e:

@@ -83,6 +83,18 @@ def inspect(root):
                 if not (Path(folder)/name).is_symlink():
                     nested.append(dict(file=str((Path(folder)/name).relative_to(root)),technology=MANIFESTS[name]))
     report["workspaces"]=nested
+    report["runtime_requirements"]={}
+    for hint in (".node-version",".python-version",".nvmrc",".ruby-version"):
+        f=root/hint
+        if f.is_file() and not f.is_symlink() and f.stat().st_size<=100:
+            import re
+            version=f.read_text(errors="replace").strip()
+            if re.fullmatch(r"v?[0-9]+(?:[.][0-9]+){0,2}",version):
+                report["runtime_requirements"][hint]=version
+    hints={v.lstrip("v").split(".")[0] for k,v in report["runtime_requirements"].items() if k in (".node-version",".nvmrc")}
+    if len(hints)>1:report["warnings"].append("conflicting Node major versions")
+    for marker,name in (("pnpm-lock.yaml","pnpm"),("package-lock.json","npm"),("yarn.lock","yarn")):
+        if marker in lockfiles and not shutil.which(name):report["warnings"].append("missing package manager: "+name)
     if pkg.is_file() and not node_locks:report["warnings"].append("no known JS lockfile at root")
     report["health"]="review" if report["warnings"] else "no detected inventory issues"
     report["note"]="Executable lookup only. Verify tool identity and versions before use."

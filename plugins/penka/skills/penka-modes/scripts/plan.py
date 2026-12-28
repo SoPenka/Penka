@@ -13,6 +13,13 @@ PROFILES = {
     "security": {"limit": 3, "followup": ["trust boundaries", "negative authorization tests", "evidence"]},
 }
 def plan(task, mode, router_path, project=None):
+    if mode=='auto':
+        import re
+        mode=next((m for m,pattern in [
+          ('security','security|auth|permission|امنیت|دسترسی|ورود'),
+          ('deep','migrat|architect|refactor|database|دیتابیس|معماری|مهاجرت'),
+          ('design','design|layout|css|طراحی|ظاهر'),
+          ('quick','typo|quick|غلط املایی|سریع')] if re.search(pattern,task,re.I)),'balanced')
     spec = importlib.util.spec_from_file_location("penka_router", router_path)
     router = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(router)
@@ -29,7 +36,7 @@ def plan(task, mode, router_path, project=None):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("task")
-    p.add_argument("--mode", choices=PROFILES, default="balanced")
+    p.add_argument("--mode", choices=[*PROFILES,"auto"], default="auto")
     p.add_argument("--project")
     a = p.parse_args()
     path = Path(__file__).resolve().parents[2] / "penka-smart-skill-routing/scripts/route.py"

@@ -9,11 +9,11 @@
 <h1>Penka</h1>
 <p dir="ltr"><strong>从第一个界面到最后一次回归测试</strong></p>
 
-<img alt="Version 9.13.0" src="https://img.shields.io/badge/version-9.13.0-7558F5?style=for-the-badge">
-<img alt="244 skills" src="https://img.shields.io/badge/skills-244-00A9A5?style=for-the-badge">
+<img alt="Version 10.0.0" src="https://img.shields.io/badge/version-10.0.0-7558F5?style=for-the-badge">
+<img alt="255 skills" src="https://img.shields.io/badge/skills-255-00A9A5?style=for-the-badge">
 <img alt="40 个波斯文字体文件" src="https://img.shields.io/badge/%E4%B8%AA%E6%B3%A2%E6%96%AF%E6%96%87%E5%AD%97%E4%BD%93%E6%96%87%E4%BB%B6-40-C85584?style=for-the-badge">
 
-[**⬇️ 下载 9.13.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.13.0-Public.zip)　·　**目前免费**
+[**⬇️ 下载 10.0.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.0.0-Public.zip)　·　**目前免费**
 
 [🧩 功能一览](#skills)　 [🛍️ 项目展示](#vitrin)　 [💬 提示词示例](#examples)　 [🚀 快速上手](#start)
 
@@ -23,7 +23,7 @@
 
 <div dir="ltr">
 
-Penka 为 AI 助手提供 244 项专业技能，每项技能都围绕一项具体任务展开。例如，改进结账页面时，可以先梳理购买流程，再优化手机上的表单，最后为支付失败的场景编写测试。
+Penka 为 AI 助手提供 255 项专业技能，每项技能都围绕一项具体任务展开。例如，改进结账页面时，可以先梳理购买流程，再优化手机上的表单，最后为支付失败的场景编写测试。
 
 <a name="vitrin"></a>
 
@@ -96,7 +96,7 @@ codex plugin list --json
 
 </div>
 
-在 `installed` 列表中确认 `parsa-dev-studio@penka-public` 的版本为 `9.13.0`，且状态为 `enabled: true`。插件显示名称为 Penka。
+在 `installed` 列表中确认 `parsa-dev-studio@penka-public` 的版本为 `10.0.0`，且状态为 `enabled: true`。插件显示名称为 Penka。
 
 **刷新插件市场并从更新后的目录重新安装**
 
@@ -112,7 +112,7 @@ codex plugin list --json
 
 ### 其他兼容环境可手动下载 ZIP
 
-[**⬇️ 下载 9.13.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-9.13.0-Public.zip)
+[**⬇️ 下载 10.0.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.0.0-Public.zip)
 
 1. 下载并解压压缩包。
 2. 使用支持加载技能的兼容环境并遵循其说明。
@@ -126,7 +126,13 @@ codex plugin list --json
 <details>
 <summary><b>📋 版本与许可</b></summary>
 
-### 🆕 Penka 9.13.0
+### 🆕 Penka 10.0.0
+
+255 项技能 · SQLite 健康检查、表关系图、备份验证和副本中的波斯语文本清理。包含五个来源的七份数据库指南、综合项目报告、六种界面风格和六个本地团队示例。请使用测试数据。在线服务和模型对比需要另行配置。
+
+[Database Lab](plugins/penka/skills/penka-database/SKILL.md) · [Team demos](plugins/penka/skills/penka-blueprint/assets/starter/README.md)
+
+### Penka 9.13.0
 
 在独立的 Git 副本中测试修复、比较成对运行结果并检查发布条件。包含六个本地单用户模板、三种界面风格、截图对比、表格核对、n8n 工作流及编程示例。比较模型前需自行配置运行命令。
 

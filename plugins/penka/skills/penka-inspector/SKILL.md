@@ -15,3 +15,5 @@ Use `python3 scripts/gate.py REPO TRUSTED_POLICY.json` in a clean disposable che
 {"base":"HEAD~1","allowed":["app.py"],"required":["app.py"],"checks":{"regression":["python3","-B","-m","unittest"]}}
 ```
 Review commands first. They execute with host permissions. Pin the approved base SHA. Verify test discovery and inspect logs independently. Exit status, output hashes, scope and whitespace do not prove test quality. Require separate review of migrations, environment secrets, restore path and post-deploy health before deployment.
+
+For database changes require migration ID, before/after counts and invariants, owner/other-role tests, rollback rehearsal and a verified independent restore. Block on failed evidence. Distinguish extraction of a static policy from testing enforcement with actual restricted credentials.

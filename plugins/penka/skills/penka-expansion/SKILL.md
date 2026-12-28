@@ -28,3 +28,16 @@ From a disposable copy of assets/orders use integer minor units, positive quanti
 - rustc --test rust/quote.rs -o quote-tests then ./quote-tests.
 - swift swift/Quote.swift with preconditions enabled.
 - cd flutter and run dart check.dart then flutter pub get and flutter test. The Dart helper caps totals at the exact web integer boundary. Use the widget inside a Flutter app with configured platform targets.
+
+## Integrating the examples with persistence
+Do not use client quotes as the checkout authority. Read the current price inside a transaction, bind actor and idempotency key, debit inventory conditionally and insert a receipt. Test duplicate submissions, competing reservations, cancellation, rollback and lost responses with the project's own database.
+
+| Stack | Integration seam | Regression proof |
+|---|---|---|
+| .NET | Pass CancellationToken through EF Core async calls and use a scoped DbContext per request. Check affected rows on conditional updates and handle concurrency exceptions separately. | Two independent contexts compete for one unit. Assert one success and one conflict. |
+| Spring | Move write operations into an injected transactional service. Avoid self-invocation bypass. Bind a unique receipt key and map known conflicts at the controller boundary. | Run integration tests outside an enclosing rollback-only test transaction and query committed receipts. |
+| Go | BeginTx with request context, defer Rollback, use tx methods exclusively and check Commit errors. | Cancel after reservation and verify no orphan ledger row through a separate connection. |
+| Rust | Pass a transaction handle by mutable reference and propagate typed errors. Keep retries outside transaction scope. | Inject an insert failure, drop the transaction and assert stock has not changed. |
+| Flutter | Keep a durable local outbox keyed by request ID. Preserve the ID after a timeout and guard setState with mounted after awaits. | Test offline restart, replay and disposal while a request is pending. |
+| Kotlin | Use a repository transaction and propagate CancellationException. Expose pending and confirmed states separately through Flow. | Cancel the coroutine and verify pending operations are reconciled on resume. |
+| Swift | Serialize local state with an actor. Recheck identity after an await and persist the pending key before network work. | Race a delayed completion with logout and assert no cross-account update. |

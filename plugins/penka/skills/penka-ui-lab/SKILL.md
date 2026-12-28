@@ -8,3 +8,5 @@ Open [the standalone preview](assets/index.html) to inspect the included surface
 The preview also includes an email form with native validation and a native dialog. These are sample components without persistence or a backend.
 
 Compare Classic, Liquid Glass and Ink in both directions and themes. The source picker exposes HTML and page-level CSS. Scope the CSS before reuse, set data-look on html and connect events in the target application.
+
+Additional previews include Aura, Bento and Editorial. Test the range, view choice and capacity indicators in narrow layouts.
