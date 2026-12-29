@@ -1,0 +1,15 @@
+<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Penka · همکاری زنده</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fb;color:#14263c;font:16px/1.9 system-ui}
+main{width:min(960px,94%);margin:6vh auto}header,section,form,aside{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:15px 0}
+header{justify-content:space-between}strong{letter-spacing:3px;color:#425bc4}h1{font-size:clamp(22px,4vw,36px);margin:0}button,input,select{font:inherit;border:1px solid #ccd5e2;border-radius:10px;padding:7px 12px;max-width:100%}button{background:#2346bb;color:white;cursor:pointer}button:disabled{opacity:.5}#status{background:#ddf6f0;color:#11543e;padding:5px 16px;border-radius:24px}#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#d9dfeb;border:1px solid #d9dfeb;border-radius:16px;overflow:hidden}label{padding:6px;background:white;min-width:0;font:12px system-ui;color:#536379}label input{display:block;width:100%;border:0;font:16px system-ui;color:#12243f;padding:8px 3px;background:transparent}label:focus-within{box-shadow:inset 0 0 0 2px #4368ed}label[data-pending]{background:#fff3ce}label[data-peer]{box-shadow:inset 0 -3px #00856f}aside{background:#fff2dc;border-radius:12px;padding:12px;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;direction:ltr}small{color:#4b617b}[hidden]{display:none!important}
+</style><main><header><strong dir="ltr">PENKA / LIVE</strong><span id="status" role="status">ورود آزمایشی</span></header>
+<h1>فضای کار مشترک</h1>
+<form id="login"><input type="password" id="code" placeholder="کد ورود از ترمینال" required autocomplete="off"><button>ورود</button></form>
+<div id="workspace" hidden><section><b id="who"></b><span id="peers"></span><small id="stats"></small></section>
+<div id="grid" dir="ltr"></div>
+<small>برای ثبت از سلول خارج شوید. زرد یعنی در انتظار ارسال و سبز نشانگر انتخاب همکار است.</small>
+<div id="issues" aria-live="polite"></div>
+<section><button id="alerts">فعال‌سازی اعلان محلی</button><button id="history">تاریخچه</button><input id="at" aria-label="شماره نسخه" type="number" min="0" value="0"></section>
+<section id="admin" hidden><span>دسترسی همکار</span><select id="role"><option value="write">ویرایش</option><option value="read">مشاهده</option><option value="off">قطع دسترسی</option></select><button id="change">اعمال</button><button id="metrics">گزارش زنده</button></section>
+<pre id="result"></pre></div></main><script src="/queue.js"></script><script src="/client.js"></script></html>

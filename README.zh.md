@@ -9,11 +9,11 @@
 <h1>Penka</h1>
 <p dir="ltr"><strong>从第一个界面到最后一次回归测试</strong></p>
 
-<img alt="Version 10.5.0" src="https://img.shields.io/badge/version-10.5.0-7558F5?style=for-the-badge">
+<img alt="Version 10.6.0" src="https://img.shields.io/badge/version-10.6.0-7558F5?style=for-the-badge">
 <img alt="270 skills" src="https://img.shields.io/badge/skills-270-00A9A5?style=for-the-badge">
 <img alt="40 个波斯文字体文件" src="https://img.shields.io/badge/%E4%B8%AA%E6%B3%A2%E6%96%AF%E6%96%87%E5%AD%97%E4%BD%93%E6%96%87%E4%BB%B6-40-C85584?style=for-the-badge">
 
-[**⬇️ 下载 10.5.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.5.0-Public.zip)　·　**目前免费**
+[**⬇️ 下载 10.6.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.0-Public.zip)　·　**目前免费**
 
 [🧩 功能一览](#skills)　 [🛍️ 项目展示](#vitrin)　 [💬 提示词示例](#examples)　 [🚀 快速上手](#start)
 
@@ -96,7 +96,7 @@ codex plugin list --json
 
 </div>
 
-在 `installed` 列表中确认 `parsa-dev-studio@penka-public` 的版本为 `10.5.0`，且状态为 `enabled: true`。插件显示名称为 Penka。
+在 `installed` 列表中确认 `parsa-dev-studio@penka-public` 的版本为 `10.6.0`，且状态为 `enabled: true`。插件显示名称为 Penka。
 
 **刷新插件市场并从更新后的目录重新安装**
 
@@ -112,7 +112,7 @@ codex plugin list --json
 
 ### 其他兼容环境可手动下载 ZIP
 
-[**⬇️ 下载 10.5.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.5.0-Public.zip)
+[**⬇️ 下载 10.6.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.0-Public.zip)
 
 1. 下载并解压压缩包。
 2. 使用支持加载技能的兼容环境并遵循其说明。
@@ -126,7 +126,13 @@ codex plugin list --json
 <details>
 <summary><b>📋 版本与许可</b></summary>
 
-### 🆕 Penka 10.5.0
+### 🆕 Penka 10.6.0
+
+新增实时协作实验室，支持离线编辑、冲突处理、在线状态、权限更新和历史回放。已完成一次更新向 1000 个本地连接的分发测试。
+
+[Live Lab](plugins/penka/skills/penka-realtime-engineering/lab/README.md)
+
+### Penka 10.5.0
 
 六个模板均支持实时更新。新增面向应用和服务的 WebSocket 与 SSE 事件流，支持按序重放，并提供本地测试。
 

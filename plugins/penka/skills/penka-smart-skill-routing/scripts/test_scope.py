@@ -7,7 +7,7 @@ from plan import plan,PROFILES
 
 class Scope(unittest.TestCase):
     def test_realtime(self):
-        for prompt in ('ریل تایم','ریلتایم','اعلان لحظه‌ای','چت زنده','real-time dashboard','SSE','WebSocket','Socket.IO','WebRTC','MQTT','SignalR','实时','в реальном времени','الوقت الحقيقي'):
+        for prompt in ('ویرایش هم‌زمان سلول','offline sync','CRDT','live collaboration','اشتراک صفحه','ریل تایم','ریلتایم','اعلان لحظه‌ای','چت زنده','real-time dashboard','SSE','WebSocket','Socket.IO','WebRTC','MQTT','SignalR','实时','в реальном времени','الوقت الحقيقي'):
             self.assertIn('penka-realtime-engineering',route.route(prompt),prompt)
         self.assertNotIn('penka-realtime-engineering',route.route('assets'))
     def test_duplicates(self):

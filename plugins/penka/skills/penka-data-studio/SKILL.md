@@ -23,3 +23,5 @@ In a dedicated test model import assets/orders.csv as Orders and add the three m
 Run node scripts/test_sheet.cjs for an offline SpreadsheetApp contract test of audit.gs. For live spreadsheet validation use synthetic orders in a new private spreadsheet, keep IDs as text and compare COUNTA, SUMIF and paid share to 2, 30 and 30%. A formula check does not establish Apps Script execution.
 
 For live checks, local drills and deployment limits, consult [verification instructions](../penka-benchmark/VALIDATION-10.3.md).
+
+For collaborative editing, offline queueing and conflict tests consult the [live application lab](../penka-realtime-engineering/lab/README.md).

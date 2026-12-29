@@ -9,11 +9,11 @@
 <h1>Penka</h1>
 <p dir="rtl"><strong>از طراحی اولین صفحه تا تست آخرین تغییر</strong></p>
 
-<img alt="Version 10.5.0" src="https://img.shields.io/badge/version-10.5.0-7558F5?style=for-the-badge">
+<img alt="Version 10.6.0" src="https://img.shields.io/badge/version-10.6.0-7558F5?style=for-the-badge">
 <img alt="270 skills" src="https://img.shields.io/badge/skills-270-00A9A5?style=for-the-badge">
 <img alt="40 فایل فونت فارسی" src="https://img.shields.io/badge/%D9%81%D8%A7%DB%8C%D9%84%20%D9%81%D9%88%D9%86%D8%AA%20%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-40-C85584?style=for-the-badge">
 
-[**⬇️ دانلود نسخه ۱۰.۵.۰**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.5.0-Public.zip)　·　**فعلاً رایگان**
+[**⬇️ دانلود نسخه ۱۰.۶.۰**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.0-Public.zip)　·　**فعلاً رایگان**
 
 [🧩 امکانات](#skills)　 [🛍️ نمونه‌کار](#vitrin)　 [💬 پرامپت‌های آماده](#examples)　 [🚀 شروع سریع](#start)
 
@@ -96,7 +96,7 @@ codex plugin list --json
 
 </div>
 
-در فهرست `installed` دنبال `parsa-dev-studio@penka-public` با نسخهٔ `10.5.0` و وضعیت `enabled: true` بگرد. نام نمایشی پلاگین Penka است.
+در فهرست `installed` دنبال `parsa-dev-studio@penka-public` با نسخهٔ `10.6.0` و وضعیت `enabled: true` بگرد. نام نمایشی پلاگین Penka است.
 
 **تازه‌سازی کاتالوگ و نصب مجدد از کاتالوگ به‌روز**
 
@@ -112,7 +112,7 @@ codex plugin list --json
 
 ### دانلود دستی ZIP برای سایر محیط‌های سازگار
 
-[**⬇️ دانلود نسخه ۱۰.۵.۰**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.5.0-Public.zip)
+[**⬇️ دانلود نسخه ۱۰.۶.۰**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.0-Public.zip)
 
 1. بسته را دانلود و استخراج کن.
 2. از محیط سازگار با بارگذاری اسکیل‌ها استفاده کن و دستور همان محیط را دنبال کن.
@@ -126,7 +126,13 @@ codex plugin list --json
 <details>
 <summary><b>📋 اطلاعات نسخه و مجوزها</b></summary>
 
-### 🆕 Penka 10.5.0
+### 🆕 Penka 10.6.0
+
+نمونهٔ همکاری زنده با صف آفلاین، انتخاب بین تغییرات متداخل، نمایش حضور، دسترسی لحظه‌ای و تاریخچه اضافه شد. دریافت یک تغییر روی هزار اتصال محلی آزمایش شد.
+
+[Live Lab](plugins/penka/skills/penka-realtime-engineering/lab/README.md)
+
+### Penka 10.5.0
 
 به‌روزرسانی لحظه‌ای در هر شش قالب، جریان رویداد مستقل برای سایت، نرم‌افزار و سرویس‌ها، بازیابی به‌ترتیب پس از قطع اتصال و آزمون عملی WebSocket و SSE اضافه شد.
 

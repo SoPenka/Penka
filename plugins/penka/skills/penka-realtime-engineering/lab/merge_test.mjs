@@ -1,0 +1,15 @@
+import {documentSession} from './merge.mjs';
+import assert from 'node:assert/strict';
+const a=documentSession(),b=documentSession(),backup=documentSession();
+a.text.insert(0,'پنکا');
+b.accept(a.changes());
+a.text.insert(0,'یک ');
+b.text.insert(4,' دو');
+const left=a.changes(b.version()),right=b.changes(a.version());
+a.accept(right);b.accept(left);a.accept(right);
+assert.equal(a.text.toString(),'یک پنکا دو');
+assert.equal(a.text.toString(),b.text.toString());
+backup.accept(a.changes());
+assert.equal(backup.text.toString(),a.text.toString());
+for(const session of [a,b,backup])session.close();
+console.log('Yjs offline convergence, duplicate update and restore passed');
