@@ -14,3 +14,5 @@ Inspect an existing automation before modifying it. Preserve identifiers, connec
 
 ## Version and deployment awareness
 Confirm the target platform version and current official documentation. For n8n 3.x, use a supported distribution for that release. The npm package currently provides the 2.x line, so a successful npm test does not establish 3.x compatibility. Never copy or redistribute n8n's application as part of this skill bundle. Respect the license for the user's deployment model.
+
+When state must propagate live, use [real-time engineering](../penka-realtime-engineering/SKILL.md). Choose the transport for this workload, preserve authorization and verify across independent sessions after disconnect.

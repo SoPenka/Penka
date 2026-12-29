@@ -3,13 +3,16 @@ let session;
 async function request(url, options = {}) {
   const response = await fetch(url, options);
   const data = await response.json();
-  if(response.status===401){clearInterval(timer);document.querySelector("#records").replaceChildren();document.querySelector("#main").hidden=true;document.querySelector("#login").hidden=false;}
+  if(response.status===401){stopLive();session=null;document.querySelector("#records").replaceChildren();document.querySelector("#main").hidden=true;document.querySelector("#login").hidden=false;}
   if (!response.ok) throw new Error(data.error || 'Request failed');
   return data;
 }
 function showError(problem) { error.textContent = problem.message; }
 async function refresh() {
+  const watched=session, seq=++revision;
   const rows = await request('/api/records');
+  if(!watched||watched!==session||seq!==revision)return;
+  watched.records=new Set(rows.map(row=>row.id));
   const list = document.getElementById('records');
   list.replaceChildren(...rows.map(row => {
     const item = document.createElement('li');
@@ -65,7 +68,7 @@ async function refresh() {
   }));
 }
 async function start() {
-  clearInterval(timer); if(channel){channel.onclose=null;channel.close()} cart.length=0;
+  stopLive();session=null; cart.length=0;
   document.querySelector('#devices').replaceChildren();document.querySelector('#change').reset();
   try {
     session = await request('/api/session');
@@ -92,7 +95,7 @@ async function start() {
     const button = document.createElement('button');
     button.textContent = 'Add';
     form.append(button);
-    form.hidden=!session.account.admin; await toolbar(); if(session.kind==="chat")timer=setInterval(()=>refresh().catch(e=>{clearInterval(timer);showError(e)}),3000);
+    form.hidden=!session.account.admin; await toolbar(); listen();
     await refresh();
   } catch { document.getElementById('login').hidden = false; document.getElementById('main').hidden = true; }
 }
@@ -118,18 +121,76 @@ document.getElementById('logout').addEventListener('click', async () => {
 });
 
 const cart = [];
-let receipt, timer, channel;
+let receipt, revision=0, stopLive=()=>{};
 function listen(){
-  const watched=session;
-  const fallback=()=>{if(watched===session && !document.querySelector('#main').hidden){
-    clearInterval(timer); timer=setInterval(()=>refresh().catch(e=>{clearInterval(timer);showError(e)}),3000);
-  }};
-  if(!session.live || !window.WebSocket)return fallback();
-  try{
-    channel=new WebSocket('ws://'+location.hostname+':'+session.live);
-    channel.onmessage=()=>{if(watched===session)refresh().catch(showError)};
-    channel.onclose=fallback;
-  }catch{fallback()}
+  const watched=session, status=document.createElement('small');
+  const log=document.createElement('details'), summary=document.createElement('summary');
+  summary.textContent='Replies since sign-in';
+  log.append(summary);
+  if(watched.kind==='chat')document.querySelector('#records').before(log);
+  document.querySelector('#label').after(status);
+  let stream,retry,watchdog,attempt=0,stopped=false,busy=false,pending=false;
+  const valid=()=>!stopped && watched===session;
+  function clean(){
+    clearTimeout(watchdog);clearTimeout(retry);
+    if(stream){stream.onmessage=stream.onerror=stream.onclose=null;stream.close();stream=null}
+  }
+  stopLive=()=>{stopped=true;clean();status.remove();log.remove()};
+  function reconnect(){
+    clean();
+    if(valid())refresh().catch(e=>{if(valid())showError(e)});
+    if(!valid())return;
+    status.textContent=' · Reconnecting';
+    retry=setTimeout(connect,Math.min(15000,400*2**Math.min(attempt++,6))+Math.random()*350);
+  }
+  async function sync(){
+    pending=true;
+    if(busy)return;
+    busy=true;
+    try{
+      while(valid() && pending){
+        pending=false;
+        let more=watched.kind==='chat';
+        while(valid() && more){
+          const data=await request('/api/replies?after='+watched.cursor);
+          if(!valid())return;
+          for(const event of data.events){
+            const entry=document.createElement('p');
+            entry.dataset.record=event.record;
+            entry.textContent=event.at+' · '+event.actor+' · '+event.reply;
+            log.append(entry);
+            if(log.childElementCount>101)log.children[1].remove();
+            watched.cursor=event.seq;
+          }
+          more=data.more;
+        }
+        if(valid()){
+          await refresh();
+          if(valid() && watched.kind==='admin')await members();
+          if(valid())for(const entry of log.querySelectorAll('p')){
+            if(!watched.records?.has(entry.dataset.record))entry.remove();
+          }
+        }
+      }
+    }catch(e){if(valid()){showError(e);reconnect()}}
+    finally{busy=false}
+  }
+  function connect(){
+    if(!valid())return;
+    const ws=watched.live && window.WebSocket && attempt%2===0;
+    try{
+      stream=ws?new WebSocket('ws://'+location.hostname+':'+watched.live):new EventSource('/api/events');
+      watchdog=setTimeout(reconnect,8000);
+      stream.onmessage=()=>{
+        clearTimeout(watchdog);attempt=0;
+        status.textContent=ws?' · Live / WebSocket':' · Live / SSE';
+        sync();
+      };
+      stream.onerror=reconnect;
+      if(ws)stream.onclose=reconnect;
+    }catch{reconnect()}
+  }
+  connect();
 }
 async function sendTeam(body) {
   const result = await request('/api/team',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':session.csrf},body:JSON.stringify(body)});
@@ -154,7 +215,17 @@ function activity(item,row) {
       return;
     }
     const value=prompt(({crm:'YYYY-MM-DD|Note',ats:'YYYY-MM-DD|Interview details',lms:session.account.admin?'Question|Answer':'Your answer'})[session.kind]||label);
-    if(value){await sendTeam({id:row.id,value}); await refresh()}
+    if(value){
+      const command={id:row.id,value};
+      const current=session;
+      if(current.kind==='chat')command.request=crypto.randomUUID();
+      try{await sendTeam(command)}
+      catch(e){
+        if(!command.request || !(e instanceof TypeError) || current!==session)throw e;
+        await sendTeam(command);
+      }
+      if(current===session)await refresh();
+    }
   }));
   for (const event of row.activity){
     const line=document.createElement('p');
@@ -183,10 +254,20 @@ async function toolbar(){
     form.append(name,pass,add);
     form.onsubmit=async e=>{e.preventDefault();try{await sendTeam({name:name.value,password:pass.value});await toolbar()}catch(e){showError(e)}};
     bar.append(form);
-    for(const m of await request('/api/members'))bar.append(control((m.enabled?'Disable ':'Enable ')+m.name,async()=>{await sendTeam({name:m.name,enabled:!m.enabled});await toolbar()}));
+    const list=document.createElement('div');list.id='members';bar.append(list);
+    await members();
   }
 }
 
+let memberRevision=0;
+async function members(){
+  const rev=++memberRevision,watched=session,list=document.querySelector('#members');
+  const rows=await request('/api/members');
+  if(rev!==memberRevision || watched!==session || !list)return;
+  list.replaceChildren(...rows.map(m=>control((m.enabled?'Disable ':'Enable ')+m.name,async()=>{
+    await sendTeam({name:m.name,enabled:!m.enabled});await members()
+  })));
+}
 async function securityPost(endpoint,body={}) {
   return request('/api/'+endpoint,{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':session.csrf},body:JSON.stringify(body)});
 }

@@ -1,0 +1,44 @@
+<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Penka · WebRTC</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(ellipse at 30% 0%,#193345,transparent 65%),#0b1118;color:#def3ff;font:17px/1.9 system-ui}
+main{width:min(92vw,580px);padding:clamp(20px,5vw,46px);border:1px solid #ffffff25;border-radius:32px;background:#101b25}
+small{color:#69e4cd;letter-spacing:3px}p{color:#b0c5d2}h1{font-size:clamp(24px,5vw,36px);margin:14px 0}
+button{color:#05281d;background:#70efd4;border:none;border-radius:16px;padding:12px 25px;font:inherit;cursor:pointer}button:disabled{opacity:.55}
+output{display:block;color:#a6f6e8;margin:18px 0;font-variant-numeric:tabular-nums}
+</style><main><small dir="ltr">PENKA / WEBRTC</small><h1>زمان رفت‌وبرگشت پیام</h1><p>دو اتصال در همین مرورگر می‌سازیم و ۲۰ پیام آزمایشی را از کانال داده می‌فرستیم. نتیجه فقط سرعت ارتباط محلی را نشان می‌دهد.</p>
+<button>شروع آزمایش</button><output aria-live="polite">آماده</output></main>
+<script>
+const button=document.querySelector('button'),out=document.querySelector('output');
+button.onclick=async()=>{
+ button.disabled=true;out.textContent='در حال اتصال…';
+ let a,b,timer;
+ try{
+  a=new RTCPeerConnection({iceServers:[]});b=new RTCPeerConnection({iceServers:[]});
+  const times=[];
+  await new Promise((resolve,reject)=>{
+   timer=setTimeout(()=>reject(Error('timeout')),12000);
+   b.ondatachannel=e=>{const peer=e.channel;peer.onmessage=m=>peer.send(m.data)};
+   const channel=a.createDataChannel('echo',{ordered:true});
+   let start;
+   function send(){start=performance.now();channel.send(String(times.length))}
+   channel.onopen=send;
+   channel.onmessage=e=>{
+    if(e.data!==String(times.length))return reject(Error('order'));
+    times.push(performance.now()-start);
+    if(times.length<20)send();else resolve();
+   };
+   async function exchange(from,to,offer){
+    const gathered=new Promise(done=>{from.onicecandidate=e=>{if(!e.candidate)done()}});
+    await from.setLocalDescription(offer?await from.createOffer():await from.createAnswer());
+    await gathered;
+    await to.setRemoteDescription(from.localDescription);
+   }
+   exchange(a,b,true).then(()=>exchange(b,a,false)).catch(reject);
+  });
+  times.sort((x,y)=>x-y);
+  out.textContent='۲۰ از ۲۰ پیام برگشت · صدک ۹۵ برابر '+times[18].toFixed(2)+' میلی‌ثانیه';
+ }catch{out.textContent='اتصال برقرار نشد. پشتیبانی WebRTC و تنظیمات مرورگر را بررسی کنید.'}
+ finally{clearTimeout(timer);a?.close();b?.close();button.disabled=false}
+};
+</script></html>

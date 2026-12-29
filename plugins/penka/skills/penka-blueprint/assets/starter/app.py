@@ -51,7 +51,13 @@ def handler(path, kind, *, tls_port=None, proxy_token=None):
     if secure and not proxy_token:raise ValueError('missing staging proxy token')
     trusted='https://localhost:'+str(tls_port)
     cookie_name=('__Host-' if secure else '')+'sid_'+kind
+    bus=live.Hub(kind)
     class Handler(BaseHTTPRequestHandler):
+        hub=bus
+        def committed(self,db):
+            db.commit()
+            bus.publish()
+
         timeout=10
         def log_message(self, fmt, *args):
             pass
@@ -109,10 +115,12 @@ def handler(path, kind, *, tls_port=None, proxy_token=None):
             current=db.execute("SELECT owner, csrf, expires, signed FROM sessions WHERE token=? AND scope=? AND expires>? AND seen>?",(key,kind,now,now-900)).fetchone()
             if not current or not team.account(db,current[0]):return None
             if kind=='admin' and not team.account(db,current[0])['admin']:return None
-            if self.path!='/api/records' or self.command!='GET':
+            if self.command!='GET' or (self.path not in ('/api/records','/api/members') and not self.path.startswith('/api/replies?')):
                 db.execute('update sessions set seen=? where token=?',(now,key))
             return current
         def do_GET(self):
+            if self.path=='/api/events':
+                return live.stream(self,path,bus)
             if self.path in ("/", "/client.js"):
                 filename = "index.html" if self.path == "/" else "client.js"
                 content = Path(__file__).with_name(filename).read_bytes()
@@ -134,7 +142,17 @@ def handler(path, kind, *, tls_port=None, proxy_token=None):
                     return self.reply(200,[dict(device=d,scope=k,seen=t,current=h==self.key()) for d,k,t,h in db.execute('select device,scope,seen,token from sessions where owner=? and expires>? and seen>?',(current[0],int(time.time()),int(time.time())-900))])
                 if self.path == "/api/members" and who['admin'] and kind=='admin':
                     return self.reply(200,[dict(name=n,enabled=bool(e)) for n,e in db.execute('select username,enabled from users join members on users.id=uid where boss=?',(current[0],))])
-                if self.path == "/api/session": return self.reply(200, {"live":getattr(self.server,"live_port",None),"account":{"name":who["name"],"admin":who["admin"]},"kind":kind,"action":flows.LABELS[kind],"sequence":flows.STAGES.get(kind),"fields":SCHEMAS[kind],"csrf":current[1]})
+                if self.path == "/api/session": return self.reply(200, {"cursor":str(db.execute("SELECT coalesce(max(id),0) FROM activity WHERE kind='chat'").fetchone()[0]) if kind=='chat' else None,"live":getattr(self.server,"live_port",None),"account":{"name":who["name"],"admin":who["admin"]},"kind":kind,"action":flows.LABELS[kind],"sequence":flows.STAGES.get(kind),"fields":SCHEMAS[kind],"csrf":current[1]})
+                if kind=='chat' and self.path.startswith('/api/replies?after='):
+                    cursor=self.path.partition('=')[2]
+                    if not cursor.isascii() or not cursor.isdigit() or len(cursor)>18:
+                        return self.reply(400,{'error':'invalid cursor'})
+                    rows=db.execute("""SELECT a.id,r.public_id,a.body,a.stamp FROM activity a
+                        JOIN records r ON a.rid=r.id AND r.kind=a.kind
+                        WHERE a.kind='chat' AND r.owner=? AND a.id>? ORDER BY a.id LIMIT 101""",
+                        (who['owner'],int(cursor))).fetchall()
+                    return self.reply(200,dict(more=len(rows)>100,events=[
+                        dict(seq=str(i),record=pub,at=stamp,**json.loads(body)) for i,pub,body,stamp in rows[:100]]))
                 if self.path == "/api/records":
                     if kind=='admin' and not who['admin']:return self.reply(403,{'error':'admin required'})
                     rows = db.execute("SELECT id, body, public_id FROM records WHERE kind=? AND owner=? ORDER BY id DESC LIMIT 100",(kind,who["owner"])).fetchall()
@@ -173,7 +191,7 @@ def handler(path, kind, *, tls_port=None, proxy_token=None):
                     db.execute('delete from sessions where token=?',(self.key(),))
                     raw=guard.issue(db,uid,kind,current[2],int(time.time()))
                     db.execute('update sessions set step_up=? where token=?',(int(time.time()),guard.digest(raw)))
-                    db.commit()
+                    self.committed(db)
                     return self.reply(200,{'ok':True},self.cookie(raw))
                 if self.path=='/api/password' or (kind=='admin' and self.path=='/api/team'):
                     if db.execute('select 1 from passkey where uid=?',(uid,)).fetchone() and not db.execute('select 1 from sessions where token=? and step_up>?',(self.key(),time.time()-300)).fetchone():
@@ -184,7 +202,7 @@ def handler(path, kind, *, tls_port=None, proxy_token=None):
                         device=body.get('device')
                         if not isinstance(device,str):return self.reply(400,{'error':'invalid device'})
                         db.execute('delete from sessions where owner=? and device=?',(uid,device))
-                        db.commit()
+                        self.committed(db)
                         return self.reply(200,{'ok':True})
                     if self.path=='/api/password':
                         new=body.get('new')
@@ -203,7 +221,7 @@ def handler(path, kind, *, tls_port=None, proxy_token=None):
                         db.execute('delete from sessions where token=?',(self.key(),))
                     if self.path=='/api/rotate':token=guard.issue(db,uid,kind,current[2],current[3])
                     guard.audit(db,self.path)
-                    db.commit()
+                    self.committed(db)
                     return self.reply(200,{'ok':True},self.cookie(token))
                 if self.path in ('/api/team','/api/action'):
                     who=team.account(db,uid)
@@ -219,7 +237,7 @@ def handler(path, kind, *, tls_port=None, proxy_token=None):
                 if self.path == "/api/team":
                     try:
                         event=team.write(db,current[0],kind,body)
-                        db.commit()
+                        self.committed(db)
                         return self.reply(200,event)
                     except (ValueError,TypeError):
                         db.rollback()
@@ -229,7 +247,7 @@ def handler(path, kind, *, tls_port=None, proxy_token=None):
                 if self.path == "/api/action":
                     try:
                         event=flows.execute(db,kind,current[0],body)
-                        db.commit()
+                        self.committed(db)
                         return self.reply(200,event)
                     except ValueError as exc:
                         db.rollback()
@@ -240,7 +258,7 @@ def handler(path, kind, *, tls_port=None, proxy_token=None):
                     if not flows.validate(kind,body):return self.reply(400,{"error":"invalid price, stock, email or stage"})
                     pub=guard.opaque()
                     db.execute("INSERT INTO records(kind,owner,body,public_id) VALUES(?,?,?,?)",(kind,current[0],json.dumps(body),pub))
-                    db.commit()
+                    self.committed(db)
                     return self.reply(201,{"id":pub})
                 return self.reply(404,{"error":"not found"})
         def modify(self, method):
@@ -273,6 +291,7 @@ def handler(path, kind, *, tls_port=None, proxy_token=None):
                     cur = db.execute("DELETE FROM records WHERE id=? AND kind=? AND owner=?", (record_id, kind, current[0]))
                 if cur.rowcount != 1:
                     return self.reply(404, {"error":"not found"})
+                self.committed(db)
                 return self.reply(200, {"ok":True})
         def do_PUT(self):
             return self.modify("PUT")
@@ -289,7 +308,7 @@ if __name__ == "__main__":
     init_db(a.db,os.environ.get("PENKA_STARTER_PASSWORD",""))
     print(f"API at http://127.0.0.1:{a.port}",flush=True)
     server=ThreadingHTTPServer(("127.0.0.1",a.port),handler(a.db,a.kind))
-    channel=live.start(a.db,server.server_port) if a.kind=='chat' else None
+    channel=live.start(a.db,server.server_port,server.RequestHandlerClass.hub)
     if channel:server.live_port=channel.socket.getsockname()[1]
     try:server.serve_forever()
     finally:

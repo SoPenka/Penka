@@ -1,0 +1,16 @@
+import {subscribe} from './client.mjs';
+import assert from 'node:assert/strict';
+globalThis.location=new URL('https://app.example.invalid');
+let ws;
+globalThis.WebSocket=class {constructor(url){ws=this;this.url=url} close(){this.onclose?.({code:1000})}};
+let cursor='0',seen=[];
+const stop=subscribe({url:'/ws',load:()=>cursor,apply:async e=>seen.push(e.id),save:id=>{cursor=id}});
+await new Promise(setImmediate);
+assert.equal(ws.url.protocol,'wss:');
+for(const id of ['2','2','4'])ws.onmessage({data:JSON.stringify({id})});
+await new Promise(setImmediate);
+assert.deepEqual(seen,['2','4']);
+assert.equal(cursor,'4');
+stop();
+assert.throws(()=>subscribe({url:'https://other.invalid/ws'}));
+console.log('client queue passed with mock WebSocket');

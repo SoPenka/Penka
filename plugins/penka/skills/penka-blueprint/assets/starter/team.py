@@ -5,6 +5,14 @@ def install(db):
     db.executescript("""
     CREATE TABLE IF NOT EXISTS members(uid INTEGER PRIMARY KEY, boss INTEGER NOT NULL, enabled INTEGER NOT NULL);
     CREATE TABLE IF NOT EXISTS activity(id INTEGER PRIMARY KEY,actor INTEGER,kind TEXT,rid INTEGER,body TEXT,stamp TEXT DEFAULT CURRENT_TIMESTAMP);
+    CREATE TABLE IF NOT EXISTS chat_watermark(last INTEGER);
+    INSERT INTO chat_watermark SELECT coalesce(max(id),0) FROM activity HAVING NOT EXISTS(SELECT 1 FROM chat_watermark);
+    CREATE TRIGGER IF NOT EXISTS chat_sequence AFTER INSERT ON activity WHEN new.kind='chat'
+    BEGIN
+        UPDATE activity SET id=max(new.id,(SELECT last+1 FROM chat_watermark)) WHERE id=new.id;
+        UPDATE chat_watermark SET last=max(new.id,last+1);
+    END;
+    CREATE TABLE IF NOT EXISTS chat_keys(actor INTEGER,request TEXT,digest TEXT,PRIMARY KEY(actor,request));
     CREATE INDEX IF NOT EXISTS activity_lookup ON activity(kind,rid,actor,id);
     CREATE TABLE IF NOT EXISTS receipts(actor INTEGER,request TEXT,total INTEGER,PRIMARY KEY(actor,request));
     """)
@@ -85,7 +93,18 @@ def write(db,uid,kind,body):
             if not q:raise ValueError('quiz unavailable')
             quiz=json.loads(q[0])
             event=dict(question=quiz['question'],score=100 if quiz['answer'].casefold()==value.strip().casefold() else 0)
-    elif kind=='chat':event=dict(reply=value)
+    elif kind=='chat':
+        event=dict(reply=value,sender=who['name'])
+        if 'request' in body:
+            key=body['request']
+            if not isinstance(key,str) or not re.fullmatch('[a-zA-Z0-9_-]{16,80}',key):raise ValueError('bad request key')
+            public=db.execute("SELECT public_id FROM records WHERE kind='chat' AND id=?",(rid,)).fetchone()[0]
+            digest=hashlib.sha256(json.dumps([public,value]).encode()).hexdigest()
+            old=db.execute('SELECT digest FROM chat_keys WHERE actor=? AND request=?',(uid,key)).fetchone()
+            if old:
+                if old[0]!=digest:raise ValueError('request conflict')
+                return dict(replayed=True)
+            db.execute('INSERT INTO chat_keys VALUES(?,?,?)',(uid,key,digest))
     elif kind in ('crm','ats'):
         when,sep,note=value.partition('|')
         if not sep or not note.strip():raise ValueError('date|note required')

@@ -9,11 +9,11 @@
 <h1>Penka</h1>
 <p dir="ltr"><strong>From the first screen to the final regression test</strong></p>
 
-<img alt="Version 10.4.0" src="https://img.shields.io/badge/version-10.4.0-7558F5?style=for-the-badge">
+<img alt="Version 10.5.0" src="https://img.shields.io/badge/version-10.5.0-7558F5?style=for-the-badge">
 <img alt="270 skills" src="https://img.shields.io/badge/skills-270-00A9A5?style=for-the-badge">
 <img alt="40 Persian font files" src="https://img.shields.io/badge/Persian%20font%20files-40-C85584?style=for-the-badge">
 
-[**⬇️ Download version 10.4.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.4.0-Public.zip)　·　**Free for now**
+[**⬇️ Download version 10.5.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.5.0-Public.zip)　·　**Free for now**
 
 [🧩 Capabilities](#skills)　 [🛍️ Showcase](#vitrin)　 [💬 Try a prompt](#examples)　 [🚀 Quick start](#start)
 
@@ -96,7 +96,7 @@ codex plugin list --json
 
 </div>
 
-Check `installed` for `parsa-dev-studio@penka-public`, version `10.4.0` and `enabled: true`. Penka is the display name.
+Check `installed` for `parsa-dev-studio@penka-public`, version `10.5.0` and `enabled: true`. Penka is the display name.
 
 **Refresh the marketplace and reinstall from the updated catalog**
 
@@ -112,7 +112,7 @@ codex plugin list --json
 
 ### Manual ZIP download · other compatible hosts
 
-[**⬇️ Download version 10.4.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.4.0-Public.zip)
+[**⬇️ Download version 10.5.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.5.0-Public.zip)
 
 1. Download and extract the package.
 2. Use a compatible host that supports loading plugin skills and follow its instructions.
@@ -126,7 +126,13 @@ codex plugin list --json
 <details>
 <summary><b>📋 Release details & licensing</b></summary>
 
-### 🆕 Penka 10.4.0
+### 🆕 Penka 10.5.0
+
+Live updates in all six starters and a reusable WebSocket and SSE feed with ordered replay for applications and services. Includes browser tests and local delivery measurements.
+
+[Realtime](plugins/penka/skills/penka-realtime-engineering/INTEGRATION.md) · [Validation](plugins/penka/skills/penka-realtime-engineering/VALIDATION.md)
+
+### Penka 10.4.0
 
 Deduplicated routing, optional guide budgets, approved local project notes and release checks. UI Lab now exports CSS tokens across eight styles.
 

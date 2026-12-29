@@ -6,6 +6,10 @@ sys.path.insert(0,str(root/'penka-modes/scripts'))
 from plan import plan,PROFILES
 
 class Scope(unittest.TestCase):
+    def test_realtime(self):
+        for prompt in ('ریل تایم','ریلتایم','اعلان لحظه‌ای','چت زنده','real-time dashboard','SSE','WebSocket','Socket.IO','WebRTC','MQTT','SignalR','实时','в реальном времени','الوقت الحقيقي'):
+            self.assertIn('penka-realtime-engineering',route.route(prompt),prompt)
+        self.assertNotIn('penka-realtime-engineering',route.route('assets'))
     def test_duplicates(self):
         for task in ('database','دیتابیس','امنیت دیتابیس mysql','postgres security migration auth database'):
             x=route.explain(task)
