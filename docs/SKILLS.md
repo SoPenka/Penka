@@ -1,10 +1,14 @@
+<img src="prism/hero.svg" width="100%" alt="Penka">
+
 # Penka · 270 skills
 
-[🇬🇧 English](../README.en.md)　[🇮🇷 فارسی](../README.fa.md)　[🇸🇦 العربية](../README.ar.md)　[🇷🇺 Русский](../README.ru.md)　[🇨🇳 中文](../README.zh.md)
+[🇬🇧 English](../README.en.md)　[🇮🇷 فارسی](../README.fa.md)　[🇸🇦 العربية](../README.ar.md)　[🇷🇺 Русский](../README.ru.md)　[🇨🇳 中文](../README.zh.md)
 
 [Project diagnostics](#group-0) · [UI design and accessibility](#group-1) · [Web and mobile development](#group-2) · [Databases](#group-3) · [Security](#group-4) · [Data and automation](#group-5) · [Testing and delivery](#group-6)
 
 <a name="group-0"></a>
+
+<img src="prism/s7.svg" width="100%" alt="">
 
 ## 🔍 Project diagnostics · 51
 
@@ -63,6 +67,8 @@
 - [ponytail](../plugins/penka/skills/ponytail/SKILL.md)
 
 <a name="group-1"></a>
+
+<img src="prism/s8.svg" width="100%" alt="">
 
 ## 🎨 UI design and accessibility · 53
 
@@ -124,6 +130,8 @@
 
 <a name="group-2"></a>
 
+<img src="prism/s9.svg" width="100%" alt="">
+
 ## 💻 Web and mobile development · 37
 
 توسعهٔ وب و موبایل · تطوير الويب والهاتف · Веб и мобильная разработка · 网站与移动开发
@@ -168,6 +176,8 @@
 
 <a name="group-3"></a>
 
+<img src="prism/s10.svg" width="100%" alt="">
+
 ## 🗄️ Databases · 22
 
 پایگاه داده · قواعد البيانات · Базы данных · 数据库
@@ -196,6 +206,8 @@
 - [supabase-postgres-best-practices](../plugins/penka/skills/supabase-postgres-best-practices/SKILL.md)
 
 <a name="group-4"></a>
+
+<img src="prism/s11.svg" width="100%" alt="">
 
 ## 🛡️ Security · 35
 
@@ -239,6 +251,8 @@
 
 <a name="group-5"></a>
 
+<img src="prism/s12.svg" width="100%" alt="">
+
 ## ⚡ Data and automation · 29
 
 داده و اتوماسیون · البيانات والأتمتة · Данные и автоматизация · 数据与自动化
@@ -274,6 +288,8 @@
 - [using-n8n-skills-official](../plugins/penka/skills/using-n8n-skills-official/SKILL.md)
 
 <a name="group-6"></a>
+
+<img src="prism/s13.svg" width="100%" alt="">
 
 ## 🧪 Testing and delivery · 43
 

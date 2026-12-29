@@ -1,16 +1,20 @@
 <a name="top"></a>
 <div align="center">
 
-[🇬🇧 English](README.en.md)　[🇮🇷 فارسی](README.fa.md)　[🇸🇦 العربية](README.ar.md)　[🇷🇺 Русский](README.ru.md)　**🇨🇳 中文**
+[🇬🇧 English](README.en.md)　[🇮🇷 فارسی](README.fa.md)　[🇸🇦 العربية](README.ar.md)　[🇷🇺 Русский](README.ru.md)　**🇨🇳 中文**
 
-<img src="docs/penka.svg" width="100%" alt="Penka · Codex · UI / API / QA">
+<img src="docs/prism/hero.svg" width="100%" alt="Penka · Codex · UI / API / QA">
+
+<a href="docs/SKILLS.md"><img width="48%" src="docs/prism/zh0.svg" alt="270 项技能"></a> <a href="plugins/penka/skills/penka-ui-lab/SKILL.md"><img width="48%" src="docs/prism/zh1.svg" alt="8 种界面风格"></a>
+
+<a href="plugins/penka/skills/penka-blueprint/assets/starter/README.md"><img width="48%" src="docs/prism/zh2.svg" alt="6 个示例应用"></a> <a href="plugins/penka/skills/penka-typography-engineering/SKILL.md"><img width="48%" src="docs/prism/zh3.svg" alt="40 个波斯语字体文件"></a>
 
 <h1 dir="ltr">Penka for Codex · 270 项 AI 编程技能</h1>
 <p dir="ltr">Penka 帮助编程助手设计界面、审查 API、复现错误并验证修复。你可以从自己仓库中的一个任务开始，也可以在本地体验实时协作、自动化与数据库示例。</p>
 
-[**⬇️ 下载 10.6.1 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)　·　**目前免费**
+<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip"><img width="48%" src="docs/prism/zh4.svg" alt="⬇️ 下载 10.6.1 版本"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/zh5.svg" alt="270 · Penka"></a>
 
-<table><tr><td align="center" width="25%"><b><a href="docs/SKILLS.md">270</a></b><br><sub>项技能</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-ui-lab/SKILL.md">8</a></b><br><sub>种界面风格</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-blueprint/assets/starter/README.md">6</a></b><br><sub>个示例应用</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-typography-engineering/SKILL.md">40</a></b><br><sub>个波斯语字体文件</sub></td></tr></table>
+[**⬇️ 下载 10.6.1 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)　·　**目前免费**
 
 [安装](#start)  ·  [技能](#skills)  ·  [协作实验室](#live)  ·  [案例](#vitrin)  ·  [提示词](#examples)  ·  [常见问题](#faq)  ·  [版本记录](#releases)
 
@@ -19,6 +23,8 @@
 <div dir="ltr">
 
 <a name="start"></a>
+
+<img src="docs/prism/s0.svg" width="100%" alt="">
 
 ## 🚀 从 GitHub 安装 Penka
 
@@ -78,25 +84,61 @@ SHA-256 · Penka-10.6.1-Public.zip
 
 <a name="skills"></a>
 
+<img src="docs/prism/s1.svg" width="100%" alt="">
+
 ## 🧩 为项目选择合适的技能
 
 每个链接都会打开指南或可运行的示例。模式规划工具会根据任务推荐一组相关指南。
 
-| 指南 | 用途 |
-| --- | --- |
-| 🔍 **项目诊断** | 检查项目结构和工具，在独立副本中复现错误并验证修复。<br>[Doctor](plugins/penka/skills/penka-doctor/SKILL.md) · [AutoFix](plugins/penka/skills/penka-autofix/SKILL.md) · [Modes](plugins/penka/skills/penka-modes/SKILL.md) |
-| 🎨 **界面设计与无障碍** | 比较八种风格，导出 CSS 变量，在深浅主题和两种文字方向下检查移动端布局。<br>[UI Lab](plugins/penka/skills/penka-ui-lab/SKILL.md) · [Liquid Glass](plugins/penka/skills/penka-design-collection/SKILL.md) · [RTL](plugins/penka/skills/penka-persian-rtl-advanced/SKILL.md) |
-| 💻 **网站与移动开发** | 将 React 或 Next.js 页面接入 API，审查 WordPress 权限，设计移动端离线体验。<br>[React](plugins/penka/skills/react-expert/SKILL.md) · [WordPress](plugins/penka/skills/wordpress-pro/SKILL.md) · [Mobile](plugins/penka/skills/penka-mobile-desktop/SKILL.md) |
-| 🗄️ **数据库** | 设计表关系，检查 SQLite 和 PostgreSQL 索引，并演练备份恢复。<br>[SQLite](plugins/penka/skills/penka-database/SKILL.md) · [PostgreSQL](plugins/penka/skills/postgres-pro/SKILL.md) · [Redis](plugins/penka/skills/penka-redis-core/SKILL.md) |
-| 🛡️ **软件安全** | 发布前审查角色权限、会话过期、密钥管理和依赖项。<br>[Access](plugins/penka/skills/penka-access-control-security/SKILL.md) · [Sessions](plugins/penka/skills/penka-session-guardian/SKILL.md) · [Review](plugins/penka/skills/penka-secure-code-review/SKILL.md) |
-| ⚡ **数据与自动化** | 核对 CSV 文件，识别表格中的重复标识符，用测试数据验证 n8n 工作流。<br>[Data Studio](plugins/penka/skills/penka-data-studio/SKILL.md) · [n8n](plugins/penka/skills/using-n8n-skills-official/SKILL.md) · [Automation](plugins/penka/skills/penka-automation-lab/SKILL.md) |
-| 🧪 **测试与发布** | 对比页面截图，执行回归测试，检查发布证据与回滚步骤。<br>[Visual QA](plugins/penka/skills/penka-visual-qa/SKILL.md) · [Inspector](plugins/penka/skills/penka-inspector/SKILL.md) · [Benchmark](plugins/penka/skills/penka-benchmark/SKILL.md) |
+### <img src="docs/prism/i7.svg" width="35" alt=""> 项目诊断
+
+检查项目结构和工具，在独立副本中复现错误并验证修复。
+
+[Doctor](plugins/penka/skills/penka-doctor/SKILL.md) · [AutoFix](plugins/penka/skills/penka-autofix/SKILL.md) · [Modes](plugins/penka/skills/penka-modes/SKILL.md)
+
+### <img src="docs/prism/i8.svg" width="35" alt=""> 界面设计与无障碍
+
+比较八种风格，导出 CSS 变量，在深浅主题和两种文字方向下检查移动端布局。
+
+[UI Lab](plugins/penka/skills/penka-ui-lab/SKILL.md) · [Liquid Glass](plugins/penka/skills/penka-design-collection/SKILL.md) · [RTL](plugins/penka/skills/penka-persian-rtl-advanced/SKILL.md)
+
+### <img src="docs/prism/i9.svg" width="35" alt=""> 网站与移动开发
+
+将 React 或 Next.js 页面接入 API，审查 WordPress 权限，设计移动端离线体验。
+
+[React](plugins/penka/skills/react-expert/SKILL.md) · [WordPress](plugins/penka/skills/wordpress-pro/SKILL.md) · [Mobile](plugins/penka/skills/penka-mobile-desktop/SKILL.md)
+
+### <img src="docs/prism/i10.svg" width="35" alt=""> 数据库
+
+设计表关系，检查 SQLite 和 PostgreSQL 索引，并演练备份恢复。
+
+[SQLite](plugins/penka/skills/penka-database/SKILL.md) · [PostgreSQL](plugins/penka/skills/postgres-pro/SKILL.md) · [Redis](plugins/penka/skills/penka-redis-core/SKILL.md)
+
+### <img src="docs/prism/i11.svg" width="35" alt=""> 软件安全
+
+发布前审查角色权限、会话过期、密钥管理和依赖项。
+
+[Access](plugins/penka/skills/penka-access-control-security/SKILL.md) · [Sessions](plugins/penka/skills/penka-session-guardian/SKILL.md) · [Review](plugins/penka/skills/penka-secure-code-review/SKILL.md)
+
+### <img src="docs/prism/i12.svg" width="35" alt=""> 数据与自动化
+
+核对 CSV 文件，识别表格中的重复标识符，用测试数据验证 n8n 工作流。
+
+[Data Studio](plugins/penka/skills/penka-data-studio/SKILL.md) · [n8n](plugins/penka/skills/using-n8n-skills-official/SKILL.md) · [Automation](plugins/penka/skills/penka-automation-lab/SKILL.md)
+
+### <img src="docs/prism/i13.svg" width="35" alt=""> 测试与发布
+
+对比页面截图，执行回归测试，检查发布证据与回滚步骤。
+
+[Visual QA](plugins/penka/skills/penka-visual-qa/SKILL.md) · [Inspector](plugins/penka/skills/penka-inspector/SKILL.md) · [Benchmark](plugins/penka/skills/penka-benchmark/SKILL.md)
 
 **[🗂️ 浏览全部 270 项技能](docs/SKILLS.md)**
 
 <a name="live"></a>
 
 ## ⚡ 通过 WebSocket 和 SSE 实时协作
+
+<img src="docs/prism/pulse.svg" width="100%" alt="WebSocket · 1,000 · p95 256.83 ms">
 
 在两个浏览器配置中打开共享表格，分别在线和离线修改同一单元格，比较并选择要保留的值。还可以实时调整协作者权限。示例包含持久化队列、历史记录和独立的 Yjs 文本合并演示。
 
@@ -107,6 +149,8 @@ SHA-256 · Penka-10.6.1-Public.zip
 
 <a name="vitrin"></a>
 
+<img src="docs/prism/s3.svg" width="100%" alt="">
+
 ## 🛍️ Vitrin · 多语言商店
 
 对比首页主题并查看商品详情。选择页面顶部的语言即可切换截图。订单和付款均为模拟数据。
@@ -116,6 +160,8 @@ SHA-256 · Penka-10.6.1-Public.zip
 <table><tr><td width="50%" align="center"><a href="vitrin-zh-dark.jpg"><img src="vitrin-zh-dark.jpg" alt="Vitrin · 深色主题" width="100%"></a><br><sub>深色主题</sub></td><td width="50%" align="center"><a href="vitrin-zh-product.jpg"><img src="vitrin-zh-product.jpg" alt="Vitrin · 商品详情与规格" width="100%"></a><br><sub>商品详情与规格</sub></td></tr></table>
 
 <a name="examples"></a>
+
+<img src="docs/prism/s4.svg" width="100%" alt="">
 
 ## 💬 可直接使用的提示词
 
@@ -144,7 +190,7 @@ SHA-256 · Penka-10.6.1-Public.zip
 
 <a name="faq"></a>
 
-## 💡 常见问题
+## <img src="docs/prism/i5.svg" width="32" alt=""> 常见问题
 
 <details>
 <summary><b>Penka 包含 AI 模型吗？</b></summary>
@@ -169,7 +215,7 @@ SHA-256 · Penka-10.6.1-Public.zip
 
 <a name="releases"></a>
 
-## 📚 版本记录
+## <img src="docs/prism/i6.svg" width="32" alt=""> 版本记录
 
 <details>
 <summary><b>10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>

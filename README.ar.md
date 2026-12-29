@@ -1,16 +1,20 @@
 <a name="top"></a>
 <div align="center">
 
-[🇬🇧 English](README.en.md)　[🇮🇷 فارسی](README.fa.md)　**🇸🇦 العربية**　[🇷🇺 Русский](README.ru.md)　[🇨🇳 中文](README.zh.md)
+[🇬🇧 English](README.en.md)　[🇮🇷 فارسی](README.fa.md)　**🇸🇦 العربية**　[🇷🇺 Русский](README.ru.md)　[🇨🇳 中文](README.zh.md)
 
-<img src="docs/penka.svg" width="100%" alt="Penka · Codex · UI / API / QA">
+<img src="docs/prism/hero.svg" width="100%" alt="Penka · Codex · UI / API / QA">
+
+<a href="docs/SKILLS.md"><img width="48%" src="docs/prism/ar0.svg" alt="270 مهارة"></a> <a href="plugins/penka/skills/penka-ui-lab/SKILL.md"><img width="48%" src="docs/prism/ar1.svg" alt="8 أنماط تصميم"></a>
+
+<a href="plugins/penka/skills/penka-blueprint/assets/starter/README.md"><img width="48%" src="docs/prism/ar2.svg" alt="6 تطبيقات تجريبية"></a> <a href="plugins/penka/skills/penka-typography-engineering/SKILL.md"><img width="48%" src="docs/prism/ar3.svg" alt="40 ملف خط فارسي"></a>
 
 <h1 dir="rtl">Penka لمستخدمي Codex · ٢٧٠ مهارة للبرمجة بالذكاء الاصطناعي</h1>
 <p dir="rtl">يساعد Penka مساعد البرمجة على تصميم الواجهات ومراجعة واجهات API وإعادة إنتاج الأخطاء واختبار التعديلات. ابدأ بمهمة في مشروعك أو جرّب أمثلة التعاون الفوري والأتمتة وقواعد البيانات محليًا.</p>
 
-[**⬇️ تنزيل الإصدار 10.6.1**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)　·　**مجاني حاليًا**
+<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip"><img width="48%" src="docs/prism/ar4.svg" alt="⬇️ تنزيل الإصدار 10.6.1"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/ar5.svg" alt="270 · Penka"></a>
 
-<table><tr><td align="center" width="25%"><b><a href="docs/SKILLS.md">270</a></b><br><sub>مهارة</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-ui-lab/SKILL.md">8</a></b><br><sub>أنماط تصميم</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-blueprint/assets/starter/README.md">6</a></b><br><sub>تطبيقات تجريبية</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-typography-engineering/SKILL.md">40</a></b><br><sub>ملف خط فارسي</sub></td></tr></table>
+[**⬇️ تنزيل الإصدار 10.6.1**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)　·　**مجاني حاليًا**
 
 [التثبيت](#start)  ·  [المهارات](#skills)  ·  [المختبر المباشر](#live)  ·  [معرض الأعمال](#vitrin)  ·  [أمثلة للطلبات](#examples)  ·  [أسئلة شائعة](#faq)  ·  [سجل الإصدارات](#releases)
 
@@ -19,6 +23,8 @@
 <div dir="rtl">
 
 <a name="start"></a>
+
+<img src="docs/prism/s0.svg" width="100%" alt="">
 
 ## 🚀 تثبيت Penka من GitHub
 
@@ -78,25 +84,61 @@ SHA-256 · Penka-10.6.1-Public.zip
 
 <a name="skills"></a>
 
+<img src="docs/prism/s1.svg" width="100%" alt="">
+
 ## 🧩 اختر المهارة المناسبة لمشروعك
 
 يفتح كل رابط دليلاً أو مثالاً قابلاً للتشغيل. تقترح أداة اختيار الوضع مجموعة محدودة من الأدلة المرتبطة بطلبك.
 
-| الأدلة | الاستخدام |
-| --- | --- |
-| 🔍 **تشخيص المشروع** | افحص بنية المشروع وأدواته، ثم أعد إنتاج المشكلة في نسخة معزولة واختبر الإصلاح.<br>[Doctor](plugins/penka/skills/penka-doctor/SKILL.md) · [AutoFix](plugins/penka/skills/penka-autofix/SKILL.md) · [Modes](plugins/penka/skills/penka-modes/SKILL.md) |
-| 🎨 **تصميم الواجهات وإمكانية الوصول** | قارن ثمانية أنماط وصدّر متغيرات CSS واختبر تخطيط الهاتف في الوضعين الفاتح والداكن وباتجاهي الكتابة.<br>[UI Lab](plugins/penka/skills/penka-ui-lab/SKILL.md) · [Liquid Glass](plugins/penka/skills/penka-design-collection/SKILL.md) · [RTL](plugins/penka/skills/penka-persian-rtl-advanced/SKILL.md) |
-| 💻 **تطوير الويب والهاتف** | اربط صفحات React أو Next.js بواجهة API وراجع صلاحيات WordPress وخطط للعمل دون اتصال.<br>[React](plugins/penka/skills/react-expert/SKILL.md) · [WordPress](plugins/penka/skills/wordpress-pro/SKILL.md) · [Mobile](plugins/penka/skills/penka-mobile-desktop/SKILL.md) |
-| 🗄️ **قواعد البيانات** | صمّم العلاقات بين الجداول وافحص SQLite وراجع فهارس PostgreSQL واختبر استعادة النسخ الاحتياطية.<br>[SQLite](plugins/penka/skills/penka-database/SKILL.md) · [PostgreSQL](plugins/penka/skills/postgres-pro/SKILL.md) · [Redis](plugins/penka/skills/penka-redis-core/SKILL.md) |
-| 🛡️ **أمن البرمجيات** | راجع صلاحيات الأدوار وانتهاء الجلسات وحفظ المفاتيح واعتماديات المشروع قبل النشر.<br>[Access](plugins/penka/skills/penka-access-control-security/SKILL.md) · [Sessions](plugins/penka/skills/penka-session-guardian/SKILL.md) · [Review](plugins/penka/skills/penka-secure-code-review/SKILL.md) |
-| ⚡ **البيانات والأتمتة** | قارن ملفات CSV واكتشف المعرّفات المكررة في الجداول واختبر مسارات n8n ببيانات تجريبية.<br>[Data Studio](plugins/penka/skills/penka-data-studio/SKILL.md) · [n8n](plugins/penka/skills/using-n8n-skills-official/SKILL.md) · [Automation](plugins/penka/skills/penka-automation-lab/SKILL.md) |
-| 🧪 **الاختبارات والإصدارات** | قارن لقطات الشاشة واختبر عودة الأخطاء السابقة وراجع نتائج الاختبار وخطة الرجوع إلى الإصدار السابق.<br>[Visual QA](plugins/penka/skills/penka-visual-qa/SKILL.md) · [Inspector](plugins/penka/skills/penka-inspector/SKILL.md) · [Benchmark](plugins/penka/skills/penka-benchmark/SKILL.md) |
+### <img src="docs/prism/i7.svg" width="35" alt=""> تشخيص المشروع
+
+افحص بنية المشروع وأدواته، ثم أعد إنتاج المشكلة في نسخة معزولة واختبر الإصلاح.
+
+[Doctor](plugins/penka/skills/penka-doctor/SKILL.md) · [AutoFix](plugins/penka/skills/penka-autofix/SKILL.md) · [Modes](plugins/penka/skills/penka-modes/SKILL.md)
+
+### <img src="docs/prism/i8.svg" width="35" alt=""> تصميم الواجهات وإمكانية الوصول
+
+قارن ثمانية أنماط وصدّر متغيرات CSS واختبر تخطيط الهاتف في الوضعين الفاتح والداكن وباتجاهي الكتابة.
+
+[UI Lab](plugins/penka/skills/penka-ui-lab/SKILL.md) · [Liquid Glass](plugins/penka/skills/penka-design-collection/SKILL.md) · [RTL](plugins/penka/skills/penka-persian-rtl-advanced/SKILL.md)
+
+### <img src="docs/prism/i9.svg" width="35" alt=""> تطوير الويب والهاتف
+
+اربط صفحات React أو Next.js بواجهة API وراجع صلاحيات WordPress وخطط للعمل دون اتصال.
+
+[React](plugins/penka/skills/react-expert/SKILL.md) · [WordPress](plugins/penka/skills/wordpress-pro/SKILL.md) · [Mobile](plugins/penka/skills/penka-mobile-desktop/SKILL.md)
+
+### <img src="docs/prism/i10.svg" width="35" alt=""> قواعد البيانات
+
+صمّم العلاقات بين الجداول وافحص SQLite وراجع فهارس PostgreSQL واختبر استعادة النسخ الاحتياطية.
+
+[SQLite](plugins/penka/skills/penka-database/SKILL.md) · [PostgreSQL](plugins/penka/skills/postgres-pro/SKILL.md) · [Redis](plugins/penka/skills/penka-redis-core/SKILL.md)
+
+### <img src="docs/prism/i11.svg" width="35" alt=""> أمن البرمجيات
+
+راجع صلاحيات الأدوار وانتهاء الجلسات وحفظ المفاتيح واعتماديات المشروع قبل النشر.
+
+[Access](plugins/penka/skills/penka-access-control-security/SKILL.md) · [Sessions](plugins/penka/skills/penka-session-guardian/SKILL.md) · [Review](plugins/penka/skills/penka-secure-code-review/SKILL.md)
+
+### <img src="docs/prism/i12.svg" width="35" alt=""> البيانات والأتمتة
+
+قارن ملفات CSV واكتشف المعرّفات المكررة في الجداول واختبر مسارات n8n ببيانات تجريبية.
+
+[Data Studio](plugins/penka/skills/penka-data-studio/SKILL.md) · [n8n](plugins/penka/skills/using-n8n-skills-official/SKILL.md) · [Automation](plugins/penka/skills/penka-automation-lab/SKILL.md)
+
+### <img src="docs/prism/i13.svg" width="35" alt=""> الاختبارات والإصدارات
+
+قارن لقطات الشاشة واختبر عودة الأخطاء السابقة وراجع نتائج الاختبار وخطة الرجوع إلى الإصدار السابق.
+
+[Visual QA](plugins/penka/skills/penka-visual-qa/SKILL.md) · [Inspector](plugins/penka/skills/penka-inspector/SKILL.md) · [Benchmark](plugins/penka/skills/penka-benchmark/SKILL.md)
 
 **[🗂️ تصفح دليل المهارات الكامل](docs/SKILLS.md)**
 
 <a name="live"></a>
 
 ## ⚡ التعاون الفوري باستخدام WebSocket وSSE
+
+<img src="docs/prism/pulse.svg" width="100%" alt="WebSocket · 1,000 · p95 256.83 ms">
 
 افتح جدولاً مشتركًا في ملفين للمتصفح. عدّل الخلية نفسها مع الاتصال وبدونه، ثم اختر القيمة التي تريد حفظها. غيّر صلاحيات زميلك أثناء العمل. يشمل المختبر طابورًا دائمًا وسجل التعديلات ومثالاً منفصلاً لدمج النصوص عبر Yjs.
 
@@ -107,6 +149,8 @@ SHA-256 · Penka-10.6.1-Public.zip
 
 <a name="vitrin"></a>
 
+<img src="docs/prism/s3.svg" width="100%" alt="">
+
 ## 🛍️ Vitrin · متجر متعدد اللغات
 
 قارن الصفحة الرئيسية في الوضعين وافتح تفاصيل المنتج. اختر لغة من أعلى الصفحة لتغيير الصور. الطلبات والمدفوعات تجريبية.
@@ -116,6 +160,8 @@ SHA-256 · Penka-10.6.1-Public.zip
 <table><tr><td width="50%" align="center"><a href="vitrin-ar-dark.jpg"><img src="vitrin-ar-dark.jpg" alt="Vitrin · المتجر في الوضع الداكن" width="100%"></a><br><sub>المتجر في الوضع الداكن</sub></td><td width="50%" align="center"><a href="vitrin-ar-product.jpg"><img src="vitrin-ar-product.jpg" alt="Vitrin · تفاصيل المنتج ومواصفاته" width="100%"></a><br><sub>تفاصيل المنتج ومواصفاته</sub></td></tr></table>
 
 <a name="examples"></a>
+
+<img src="docs/prism/s4.svg" width="100%" alt="">
 
 ## 💬 طلبات جاهزة للتجربة
 
@@ -144,7 +190,7 @@ SHA-256 · Penka-10.6.1-Public.zip
 
 <a name="faq"></a>
 
-## 💡 أسئلة شائعة
+## <img src="docs/prism/i5.svg" width="32" alt=""> أسئلة شائعة
 
 <details>
 <summary><b>هل يشمل Penka نموذج ذكاء اصطناعي؟</b></summary>
@@ -169,7 +215,7 @@ SHA-256 · Penka-10.6.1-Public.zip
 
 <a name="releases"></a>
 
-## 📚 سجل الإصدارات
+## <img src="docs/prism/i6.svg" width="32" alt=""> سجل الإصدارات
 
 <details>
 <summary><b>10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>

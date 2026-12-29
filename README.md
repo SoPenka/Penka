@@ -1,16 +1,20 @@
 <a name="top"></a>
 <div align="center">
 
-**🇬🇧 English**　[🇮🇷 فارسی](README.fa.md)　[🇸🇦 العربية](README.ar.md)　[🇷🇺 Русский](README.ru.md)　[🇨🇳 中文](README.zh.md)
+**🇬🇧 English**　[🇮🇷 فارسی](README.fa.md)　[🇸🇦 العربية](README.ar.md)　[🇷🇺 Русский](README.ru.md)　[🇨🇳 中文](README.zh.md)
 
-<img src="docs/penka.svg" width="100%" alt="Penka · Codex · UI / API / QA">
+<img src="docs/prism/hero.svg" width="100%" alt="Penka · Codex · UI / API / QA">
+
+<a href="docs/SKILLS.md"><img width="48%" src="docs/prism/en0.svg" alt="270 skills"></a> <a href="plugins/penka/skills/penka-ui-lab/SKILL.md"><img width="48%" src="docs/prism/en1.svg" alt="8 UI styles"></a>
+
+<a href="plugins/penka/skills/penka-blueprint/assets/starter/README.md"><img width="48%" src="docs/prism/en2.svg" alt="6 starter apps"></a> <a href="plugins/penka/skills/penka-typography-engineering/SKILL.md"><img width="48%" src="docs/prism/en3.svg" alt="40 Persian font files"></a>
 
 <h1 dir="ltr">Penka for Codex · 270 AI coding skills</h1>
 <p dir="ltr">Penka helps coding agents design interfaces, review APIs, debug software and test changes. Start with a task in your own repository or explore the local demos for real-time collaboration, automation and database work.</p>
 
-[**⬇️ Download version 10.6.1**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)　·　**Free for now**
+<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip"><img width="48%" src="docs/prism/en4.svg" alt="⬇️ Download version 10.6.1"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/en5.svg" alt="270 · Penka"></a>
 
-<table><tr><td align="center" width="25%"><b><a href="docs/SKILLS.md">270</a></b><br><sub>skills</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-ui-lab/SKILL.md">8</a></b><br><sub>UI styles</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-blueprint/assets/starter/README.md">6</a></b><br><sub>starter apps</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-typography-engineering/SKILL.md">40</a></b><br><sub>Persian font files</sub></td></tr></table>
+[**⬇️ Download version 10.6.1**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)　·　**Free for now**
 
 [Install](#start)  ·  [Explore skills](#skills)  ·  [Live lab](#live)  ·  [Showcase](#vitrin)  ·  [Prompts](#examples)  ·  [FAQ](#faq)  ·  [Release history](#releases)
 
@@ -19,6 +23,8 @@
 <div dir="ltr">
 
 <a name="start"></a>
+
+<img src="docs/prism/s0.svg" width="100%" alt="">
 
 ## 🚀 Install Penka from GitHub
 
@@ -78,25 +84,61 @@ After installation, select Penka in your host and try a focused task.
 
 <a name="skills"></a>
 
+<img src="docs/prism/s1.svg" width="100%" alt="">
+
 ## 🧩 Find the right skill for your project
 
 Choose a starting point below. Each link opens a guide or a runnable example. The mode planner suggests a smaller set of relevant guides.
 
-| Project guides | What you can do |
-| --- | --- |
-| 🔍 **Project diagnostics** | Inspect manifests and tools. Reproduce a bug in a disposable copy and test a focused fix.<br>[Doctor](plugins/penka/skills/penka-doctor/SKILL.md) · [AutoFix](plugins/penka/skills/penka-autofix/SKILL.md) · [Modes](plugins/penka/skills/penka-modes/SKILL.md) |
-| 🎨 **UI design and accessibility** | Compare eight design styles, export CSS variables and check mobile layouts in light, dark, RTL and LTR modes.<br>[UI Lab](plugins/penka/skills/penka-ui-lab/SKILL.md) · [Liquid Glass](plugins/penka/skills/penka-design-collection/SKILL.md) · [RTL](plugins/penka/skills/penka-persian-rtl-advanced/SKILL.md) |
-| 💻 **Web and mobile development** | Connect React or Next.js screens to an API. Review WordPress permissions or plan offline mobile states.<br>[React](plugins/penka/skills/react-expert/SKILL.md) · [WordPress](plugins/penka/skills/wordpress-pro/SKILL.md) · [Mobile](plugins/penka/skills/penka-mobile-desktop/SKILL.md) |
-| 🗄️ **Databases** | Model relationships, inspect SQLite, review PostgreSQL indexes and rehearse a restore.<br>[SQLite](plugins/penka/skills/penka-database/SKILL.md) · [PostgreSQL](plugins/penka/skills/postgres-pro/SKILL.md) · [Redis](plugins/penka/skills/penka-redis-core/SKILL.md) |
-| 🛡️ **Security** | Review access by role, session expiry, secret handling and dependencies before deployment.<br>[Access](plugins/penka/skills/penka-access-control-security/SKILL.md) · [Sessions](plugins/penka/skills/penka-session-guardian/SKILL.md) · [Review](plugins/penka/skills/penka-secure-code-review/SKILL.md) |
-| ⚡ **Data and automation** | Reconcile CSV files, check spreadsheet keys and test n8n workflows with synthetic events.<br>[Data Studio](plugins/penka/skills/penka-data-studio/SKILL.md) · [n8n](plugins/penka/skills/using-n8n-skills-official/SKILL.md) · [Automation](plugins/penka/skills/penka-automation-lab/SKILL.md) |
-| 🧪 **Testing and delivery** | Compare screenshots, run regression checks and review release evidence and rollback steps.<br>[Visual QA](plugins/penka/skills/penka-visual-qa/SKILL.md) · [Inspector](plugins/penka/skills/penka-inspector/SKILL.md) · [Benchmark](plugins/penka/skills/penka-benchmark/SKILL.md) |
+### <img src="docs/prism/i7.svg" width="35" alt=""> Project diagnostics
+
+Inspect manifests and tools. Reproduce a bug in a disposable copy and test a focused fix.
+
+[Doctor](plugins/penka/skills/penka-doctor/SKILL.md) · [AutoFix](plugins/penka/skills/penka-autofix/SKILL.md) · [Modes](plugins/penka/skills/penka-modes/SKILL.md)
+
+### <img src="docs/prism/i8.svg" width="35" alt=""> UI design and accessibility
+
+Compare eight design styles, export CSS variables and check mobile layouts in light, dark, RTL and LTR modes.
+
+[UI Lab](plugins/penka/skills/penka-ui-lab/SKILL.md) · [Liquid Glass](plugins/penka/skills/penka-design-collection/SKILL.md) · [RTL](plugins/penka/skills/penka-persian-rtl-advanced/SKILL.md)
+
+### <img src="docs/prism/i9.svg" width="35" alt=""> Web and mobile development
+
+Connect React or Next.js screens to an API. Review WordPress permissions or plan offline mobile states.
+
+[React](plugins/penka/skills/react-expert/SKILL.md) · [WordPress](plugins/penka/skills/wordpress-pro/SKILL.md) · [Mobile](plugins/penka/skills/penka-mobile-desktop/SKILL.md)
+
+### <img src="docs/prism/i10.svg" width="35" alt=""> Databases
+
+Model relationships, inspect SQLite, review PostgreSQL indexes and rehearse a restore.
+
+[SQLite](plugins/penka/skills/penka-database/SKILL.md) · [PostgreSQL](plugins/penka/skills/postgres-pro/SKILL.md) · [Redis](plugins/penka/skills/penka-redis-core/SKILL.md)
+
+### <img src="docs/prism/i11.svg" width="35" alt=""> Security
+
+Review access by role, session expiry, secret handling and dependencies before deployment.
+
+[Access](plugins/penka/skills/penka-access-control-security/SKILL.md) · [Sessions](plugins/penka/skills/penka-session-guardian/SKILL.md) · [Review](plugins/penka/skills/penka-secure-code-review/SKILL.md)
+
+### <img src="docs/prism/i12.svg" width="35" alt=""> Data and automation
+
+Reconcile CSV files, check spreadsheet keys and test n8n workflows with synthetic events.
+
+[Data Studio](plugins/penka/skills/penka-data-studio/SKILL.md) · [n8n](plugins/penka/skills/using-n8n-skills-official/SKILL.md) · [Automation](plugins/penka/skills/penka-automation-lab/SKILL.md)
+
+### <img src="docs/prism/i13.svg" width="35" alt=""> Testing and delivery
+
+Compare screenshots, run regression checks and review release evidence and rollback steps.
+
+[Visual QA](plugins/penka/skills/penka-visual-qa/SKILL.md) · [Inspector](plugins/penka/skills/penka-inspector/SKILL.md) · [Benchmark](plugins/penka/skills/penka-benchmark/SKILL.md)
 
 **[🗂️ Browse the complete directory of 270 skills](docs/SKILLS.md)**
 
 <a name="live"></a>
 
 ## ⚡ Live collaboration with WebSocket and SSE
+
+<img src="docs/prism/pulse.svg" width="100%" alt="WebSocket · 1,000 · p95 256.83 ms">
 
 Open a shared board in two browser profiles. Edit the same cell offline and online, compare both versions, then change an editor’s permissions while connected. The lab includes a durable queue, history and a separate Yjs text merge example.
 
@@ -107,6 +149,8 @@ Open a shared board in two browser profiles. Edit the same cell offline and onli
 
 <a name="vitrin"></a>
 
+<img src="docs/prism/s3.svg" width="100%" alt="">
+
 ## 🛍️ Vitrin · Multilingual storefront
 
 Explore the catalog, compare themes and open a product page. Select a language at the top to change the screenshots. Orders and payments use simulated data.
@@ -116,6 +160,8 @@ Explore the catalog, compare themes and open a product page. Select a language a
 <table><tr><td width="50%" align="center"><a href="vitrin-en-dark.jpg"><img src="vitrin-en-dark.jpg" alt="Vitrin · Dark storefront" width="100%"></a><br><sub>Dark storefront</sub></td><td width="50%" align="center"><a href="vitrin-en-product.jpg"><img src="vitrin-en-product.jpg" alt="Vitrin · Product details and specifications" width="100%"></a><br><sub>Product details and specifications</sub></td></tr></table>
 
 <a name="examples"></a>
+
+<img src="docs/prism/s4.svg" width="100%" alt="">
 
 ## 💬 Prompts to try
 
@@ -144,7 +190,7 @@ Include the relevant files, project constraints and a clear way to verify the re
 
 <a name="faq"></a>
 
-## 💡 FAQ
+## <img src="docs/prism/i5.svg" width="32" alt=""> FAQ
 
 <details>
 <summary><b>Does Penka include an AI model?</b></summary>
@@ -169,7 +215,7 @@ Penka is currently free to use. Original Penka material may not be modified or r
 
 <a name="releases"></a>
 
-## 📚 Release history
+## <img src="docs/prism/i6.svg" width="32" alt=""> Release history
 
 <details>
 <summary><b>10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
