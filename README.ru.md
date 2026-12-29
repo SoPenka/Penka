@@ -1,90 +1,28 @@
 <a name="top"></a>
 <div align="center">
 
-[🇬🇧 English](README.en.md) · [🇮🇷 فارسی](README.fa.md) · [🇸🇦 العربية](README.ar.md) · **🇷🇺 Русский** · [🇨🇳 中文](README.zh.md)
+[🇬🇧 English](README.en.md)　[🇮🇷 فارسی](README.fa.md)　[🇸🇦 العربية](README.ar.md)　**🇷🇺 Русский**　[🇨🇳 中文](README.zh.md)
 
-<br>
-<img src="penka-logo.png" width="116" alt="Penka">
+<img src="docs/penka.svg" width="100%" alt="Penka · Codex · UI / API / QA">
 
-<h1>Penka</h1>
-<p dir="ltr"><strong>От первого экрана до проверки последнего исправления</strong></p>
-
-<img alt="Version 10.6.1" src="https://img.shields.io/badge/version-10.6.1-7558F5?style=for-the-badge">
-<img alt="270 skills" src="https://img.shields.io/badge/skills-270-00A9A5?style=for-the-badge">
-<img alt="40 файлов персидских шрифтов" src="https://img.shields.io/badge/%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%20%D0%BF%D0%B5%D1%80%D1%81%D0%B8%D0%B4%D1%81%D0%BA%D0%B8%D1%85%20%D1%88%D1%80%D0%B8%D1%84%D1%82%D0%BE%D0%B2-40-C85584?style=for-the-badge">
+<h1 dir="ltr">Penka для Codex · 270 навыков для ИИ-ассистентов</h1>
+<p dir="ltr">Penka помогает ИИ-ассистенту проектировать интерфейсы, проверять API, воспроизводить ошибки и тестировать исправления. Начните с задачи в своём репозитории или запустите локальные примеры совместной работы, автоматизации и работы с базами данных.</p>
 
 [**⬇️ Скачать версию 10.6.1**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)　·　**Пока бесплатно**
 
-[🧩 Возможности](#skills)　 [🛍️ Галерея](#vitrin)　 [💬 Примеры запросов](#examples)　 [🚀 Быстрый старт](#start)
+<table><tr><td align="center" width="25%"><b><a href="docs/SKILLS.md">270</a></b><br><sub>навыков</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-ui-lab/SKILL.md">8</a></b><br><sub>стилей интерфейса</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-blueprint/assets/starter/README.md">6</a></b><br><sub>демоприложений</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-typography-engineering/SKILL.md">40</a></b><br><sub>файлов персидских шрифтов</sub></td></tr></table>
+
+[Установка](#start)  ·  [Навыки](#skills)  ·  [Лаборатория](#live)  ·  [Галерея](#vitrin)  ·  [Запросы](#examples)  ·  [Вопросы](#faq)  ·  [История версий](#releases)
 
 </div>
 
----
-
 <div dir="ltr">
-
-Penka объединяет 270 специализированных руководства для ИИ-ассистентов. Каждый навык отвечает за конкретную задачу. Например, при обновлении страницы оплаты можно сначала разобрать путь покупателя, затем адаптировать форму для телефона и написать тесты для неудачных платежей.
-
-<a name="vitrin"></a>
-
-## 🛍️ Галерея · Магазин Vitrin
-
-<a href="vitrin-ru-light.jpg"><img src="vitrin-ru-light.jpg" width="100%" alt="Главная в светлой теме"></a>
-
-<table dir="ltr">
-<tr><td width="50%" align="center"><a href="vitrin-ru-dark.jpg"><img src="vitrin-ru-dark.jpg" width="100%" alt="Главная в тёмной теме"></a><br><b>Главная в тёмной теме</b></td><td width="50%" align="center"><a href="vitrin-ru-product.jpg"><img src="vitrin-ru-product.jpg" width="100%" alt="Страница товара"></a><br><b>Страница товара</b></td></tr>
-</table>
-
-Сравните карточки товаров в двух темах и посмотрите, как на странице товара расположены описание, характеристики и варианты покупки. Чтобы увидеть те же экраны на другом языке, выберите флаг вверху. Товары, заказы и оплата демонстрационные.
-
-<a name="skills"></a>
-
-## 🧩 Возможности
-
-| Область | О чём попросить Penka |
-| :--- | :--- |
-| 🎨 **Дизайн интерфейса** | Выбрать расположение цены, вариантов цвета и кнопки покупки. Продумать вид страницы во время загрузки и при отсутствии товара. |
-| 🧩 **Фронтенд** | Разбить макет на компоненты React, вынести цвета и отступы в переменные CSS и учесть настройку уменьшения движения. |
-| 🌐 **Локализация** | Проверить длинные названия товаров, числа и артикулы. При смене направления письма проверить стрелки и выравнивание полей. |
-| ⚙️ **Бэкенд и данные** | Подготовить примеры запросов и ответов API для оформления заказа, описать ошибки валидации и связь заказа с его позициями. |
-| 🔌 **WordPress** | Проверить права разных ролей и влияние изменений плагина на учётные записи других пользователей. |
-| 🧪 **Тесты и отладка** | Воспроизвести ошибку, найти её причину в коде и написать тест, который падает до исправления и проходит после него. |
-| 📦 **Подготовка релиза** | Составить список изменений, проверить зависимости и описать шаги развёртывания и отката. |
-
-<a name="examples"></a>
-
-## 💬 Примеры запросов
-
-Приложите нужные файлы, укажите ограничения проекта и критерии приёмки.
-
-<details open>
-<summary><b>🎨 Мобильная версия</b></summary>
-
-> Проверь страницу товара при ширине 360 пикселей. Сохрани фирменные цвета, сделай цену и кнопку покупки заметнее. Устрани горизонтальную прокрутку при длинном названии. Покажи результат в обеих темах.
-
-</details>
-
-<details>
-<summary><b>🛒 Ошибка корзины</b></summary>
-
-> При быстром двойном нажатии товар добавляется дважды. Воспроизведи ошибку, проследи путь запроса до API и добавь тесты на повторные нажатия и обрыв соединения.
-
-</details>
-
-<details>
-<summary><b>🔎 Проверка перед релизом</b></summary>
-
-> Пройди регистрацию на русском и английском языках только с клавиатуры. Для каждой ошибки укажи серьёзность, шаги воспроизведения и способ исправления. Отдельно перечисли проверки, которые не удалось выполнить.
-
-</details>
 
 <a name="start"></a>
 
-## 🚀 Быстрый старт
+## 🚀 Установка Penka из GitHub
 
-### Установка с GitHub через Codex CLI
-
-Понадобятся Git и версия Codex CLI с поддержкой `codex plugin marketplace`. Выполните команды в терминале. Распаковывать ZIP не нужно.
+Понадобятся Git и версия Codex CLI с поддержкой плагинов. Этими командами мы установили и включили версию 10.6.1 в чистом профиле Codex CLI 0.172.0-alpha.2.
 
 <div dir="ltr">
 
@@ -97,6 +35,9 @@ codex plugin list --json
 </div>
 
 В разделе `installed` найдите `parsa-dev-studio@penka-public` с версией `10.6.1` и флагом `enabled: true`. В интерфейсе плагин называется Penka.
+
+<details>
+<summary><b>📦 Обновление, проверка и загрузка ZIP</b></summary>
 
 **Обновление каталога и повторная установка из него**
 
@@ -119,14 +60,121 @@ codex plugin list --json
 3. Опишите проект, ограничения и желаемый результат, выбрав подходящие навыки при наличии такой возможности.
 4. Проверьте изменения и выполните тесты проекта.
 
-> ℹ️ Скачайте ZIP. Способ установки зависит от поддержки пакетов или навыков вашей средой ИИ. Публичный выпуск ещё не отправлен и не одобрен в каталоге ChatGPT.
+<div dir="ltr">
 
----
+SHA-256 · Penka-10.6.1-Public.zip
+
+~~~text
+6e0404e760cceb8f8f2782fc9fa0e3617c53c501070d7fb860f98edbbf111418
+~~~
+
+</div>
+
+</details>
+
+После установки выберите Penka в своей среде и задайте конкретную задачу.
+
+> Обновляй остатки товаров на панели в реальном времени. Сохраняй неотправленные правки при потере связи. Проверь одновременное изменение одного товара с двух аккаунтов и покажи разрешение конфликта.
+
+<a name="skills"></a>
+
+## 🧩 Как выбрать навык для проекта
+
+Ссылки ведут к руководствам и запускаемым примерам. Планировщик режимов подберёт небольшой набор инструкций под задачу.
+
+| Руководства | Задачи |
+| --- | --- |
+| 🔍 **Диагностика проекта** | Изучите структуру и инструменты, воспроизведите ошибку в отдельной копии и проверьте исправление.<br>[Doctor](plugins/penka/skills/penka-doctor/SKILL.md) · [AutoFix](plugins/penka/skills/penka-autofix/SKILL.md) · [Modes](plugins/penka/skills/penka-modes/SKILL.md) |
+| 🎨 **Дизайн и доступность** | Сравните восемь стилей, экспортируйте переменные CSS и проверьте мобильную вёрстку в двух темах и обоих направлениях письма.<br>[UI Lab](plugins/penka/skills/penka-ui-lab/SKILL.md) · [Liquid Glass](plugins/penka/skills/penka-design-collection/SKILL.md) · [RTL](plugins/penka/skills/penka-persian-rtl-advanced/SKILL.md) |
+| 💻 **Веб и мобильная разработка** | Подключите React или Next.js к API, проверьте права WordPress или продумайте работу приложения без сети.<br>[React](plugins/penka/skills/react-expert/SKILL.md) · [WordPress](plugins/penka/skills/wordpress-pro/SKILL.md) · [Mobile](plugins/penka/skills/penka-mobile-desktop/SKILL.md) |
+| 🗄️ **Базы данных** | Спроектируйте связи таблиц, проверьте SQLite и индексы PostgreSQL, отработайте восстановление из копии.<br>[SQLite](plugins/penka/skills/penka-database/SKILL.md) · [PostgreSQL](plugins/penka/skills/postgres-pro/SKILL.md) · [Redis](plugins/penka/skills/penka-redis-core/SKILL.md) |
+| 🛡️ **Безопасность** | Перед выпуском проверьте роли, сроки действия сессий, хранение ключей и зависимости.<br>[Access](plugins/penka/skills/penka-access-control-security/SKILL.md) · [Sessions](plugins/penka/skills/penka-session-guardian/SKILL.md) · [Review](plugins/penka/skills/penka-secure-code-review/SKILL.md) |
+| ⚡ **Данные и автоматизация** | Сверьте CSV, найдите повторяющиеся ключи в таблице и проверьте процессы n8n на тестовых данных.<br>[Data Studio](plugins/penka/skills/penka-data-studio/SKILL.md) · [n8n](plugins/penka/skills/using-n8n-skills-official/SKILL.md) · [Automation](plugins/penka/skills/penka-automation-lab/SKILL.md) |
+| 🧪 **Тесты и выпуск** | Сравните снимки экрана, запустите регрессионные тесты и проверьте план отката.<br>[Visual QA](plugins/penka/skills/penka-visual-qa/SKILL.md) · [Inspector](plugins/penka/skills/penka-inspector/SKILL.md) · [Benchmark](plugins/penka/skills/penka-benchmark/SKILL.md) |
+
+**[🗂️ Каталог всех 270 навыков](docs/SKILLS.md)**
+
+<a name="live"></a>
+
+## ⚡ Совместная работа через WebSocket и SSE
+
+Откройте таблицу в двух профилях браузера. Измените одну ячейку онлайн и офлайн, сравните версии и выберите нужную. Измените права коллеги во время работы. Есть очередь операций, история и отдельный пример слияния текста с Yjs.
+
+[Запуск](plugins/penka/skills/penka-realtime-engineering/lab/README.md) · [Выбор транспорта](plugins/penka/skills/penka-realtime-engineering/INTEGRATION.md) · [Результаты](plugins/penka/skills/penka-realtime-engineering/VALIDATION.md)
+
+> **Локальный тест**<br>
+> Два процесса на одном компьютере доставили одно обновление по 1000 соединениям WebSocket. Для 95% соединений задержка не превысила 256,83 мс. Производительность рабочего сервера нужно измерять отдельно.
+
+<a name="vitrin"></a>
+
+## 🛍️ Vitrin · Магазин на пяти языках
+
+Сравните темы и откройте карточку товара. Язык снимков меняется вместе с языком страницы. Заказы и оплата имитируются.
+
+<a href="vitrin-ru-light.jpg"><img src="vitrin-ru-light.jpg" alt="Vitrin · Светлая тема" width="100%"></a>
+
+<table><tr><td width="50%" align="center"><a href="vitrin-ru-dark.jpg"><img src="vitrin-ru-dark.jpg" alt="Vitrin · Тёмная тема" width="100%"></a><br><sub>Тёмная тема</sub></td><td width="50%" align="center"><a href="vitrin-ru-product.jpg"><img src="vitrin-ru-product.jpg" alt="Vitrin · Описание и характеристики товара" width="100%"></a><br><sub>Описание и характеристики товара</sub></td></tr></table>
+
+<a name="examples"></a>
+
+## 💬 Примеры запросов
+
+Приложите нужные файлы, укажите ограничения проекта и критерии приёмки.
 
 <details>
-<summary><b>📋 Версия и условия использования</b></summary>
+<summary><b>🎨 Мобильная версия</b></summary>
 
-### 🆕 Penka 10.6.1
+> Проверь страницу товара при ширине 360 пикселей. Сохрани фирменные цвета, сделай цену и кнопку покупки заметнее. Устрани горизонтальную прокрутку при длинном названии. Покажи результат в обеих темах.
+
+</details>
+
+<details>
+<summary><b>🛒 Ошибка корзины</b></summary>
+
+> При быстром двойном нажатии товар добавляется дважды. Воспроизведи ошибку, проследи путь запроса до API и добавь тесты на повторные нажатия и обрыв соединения.
+
+</details>
+
+<details>
+<summary><b>🔎 Проверка перед релизом</b></summary>
+
+> Пройди регистрацию на русском и английском языках только с клавиатуры. Для каждой ошибки укажи серьёзность, шаги воспроизведения и способ исправления. Отдельно перечисли проверки, которые не удалось выполнить.
+
+</details>
+
+<a name="faq"></a>
+
+## 💡 Вопросы
+
+<details>
+<summary><b>Входит ли в Penka модель ИИ?</b></summary>
+
+Модель, инструменты и разрешения предоставляет среда запуска. Penka содержит инструкции, скрипты и примеры. Перед запуском изучите код.
+
+</details>
+
+<details>
+<summary><b>Можно ли работать без Codex?</b></summary>
+
+Некоторые среды поддерживают загрузку пакета или отдельных инструкций. Следуйте документации среды. В публичном каталоге плагинов ChatGPT Penka пока нет.
+
+</details>
+
+<details>
+<summary><b>Можно ли использовать бесплатно?</b></summary>
+
+Сейчас использование бесплатное. Изменение и распространение оригинальных материалов Penka запрещено. У сторонних компонентов свои лицензии.
+
+</details>
+
+<a name="releases"></a>
+
+## 📚 История версий
+
+<details>
+<summary><b>10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+
+### Penka 10.6.1
 
 Проверки браузера совместимы с политикой защиты содержимого страницы.
 
@@ -149,6 +197,11 @@ codex plugin list --json
 Выбор инструкций без повторов, ограничение объёма текста, локальные заметки с подтверждением и проверки выпуска. Экспорт переменных CSS для восьми стилей.
 
 [Validation](plugins/penka/skills/penka-benchmark/VALIDATION-10.4.md)
+
+</details>
+
+<details>
+<summary><b>10.3.0 → 9.0.0</b></summary>
 
 ### Penka 10.3.0
 
@@ -182,9 +235,11 @@ codex plugin list --json
 
 [Liquid Glass · HTML](plugins/penka/skills/penka-design-collection/assets/clear-hybrid/Liquid-Glass-Day-Night.html) · [📖](plugins/penka/skills/penka-design-collection/assets/clear-hybrid/Liquid-Glass-Day-Night.md)
 
-### 🆕 Изменения версии 9.0.0
+### Изменения версии 9.0.0
 
 Новая айдентика и логотип Penka, переименованные навыки, 203 навыка и 40 файлов персидских шрифтов в публичном пакете.
+
+</details>
 
 ### 📌 Важные сведения
 
@@ -194,8 +249,12 @@ codex plugin list --json
 
 Оригинальные материалы Penka предоставляются для использования без разрешения на изменение и распространение. Сторонние компоненты сохраняют свои лицензии. Поддержка: [parsa.nanakar@gmail.com](mailto:parsa.nanakar@gmail.com).
 
-</details>
-
 </div>
 
-<p align="center"><a href="#top">↑ Наверх</a></p>
+---
+
+<div align="center">
+
+<a href="#top">↑ Наверх</a>　·　<a href="mailto:parsa.nanakar@gmail.com">Поддержка</a>　·　<a href="https://github.com/SoPenka/Penka">GitHub</a>
+
+</div>

@@ -1,90 +1,28 @@
 <a name="top"></a>
 <div align="center">
 
-[🇬🇧 English](README.en.md) · [🇮🇷 فارسی](README.fa.md) · [🇸🇦 العربية](README.ar.md) · [🇷🇺 Русский](README.ru.md) · **🇨🇳 中文**
+[🇬🇧 English](README.en.md)　[🇮🇷 فارسی](README.fa.md)　[🇸🇦 العربية](README.ar.md)　[🇷🇺 Русский](README.ru.md)　**🇨🇳 中文**
 
-<br>
-<img src="penka-logo.png" width="116" alt="Penka">
+<img src="docs/penka.svg" width="100%" alt="Penka · Codex · UI / API / QA">
 
-<h1>Penka</h1>
-<p dir="ltr"><strong>从第一个界面到最后一次回归测试</strong></p>
-
-<img alt="Version 10.6.1" src="https://img.shields.io/badge/version-10.6.1-7558F5?style=for-the-badge">
-<img alt="270 skills" src="https://img.shields.io/badge/skills-270-00A9A5?style=for-the-badge">
-<img alt="40 个波斯文字体文件" src="https://img.shields.io/badge/%E4%B8%AA%E6%B3%A2%E6%96%AF%E6%96%87%E5%AD%97%E4%BD%93%E6%96%87%E4%BB%B6-40-C85584?style=for-the-badge">
+<h1 dir="ltr">Penka for Codex · 270 项 AI 编程技能</h1>
+<p dir="ltr">Penka 帮助编程助手设计界面、审查 API、复现错误并验证修复。你可以从自己仓库中的一个任务开始，也可以在本地体验实时协作、自动化与数据库示例。</p>
 
 [**⬇️ 下载 10.6.1 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)　·　**目前免费**
 
-[🧩 功能一览](#skills)　 [🛍️ 项目展示](#vitrin)　 [💬 提示词示例](#examples)　 [🚀 快速上手](#start)
+<table><tr><td align="center" width="25%"><b><a href="docs/SKILLS.md">270</a></b><br><sub>项技能</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-ui-lab/SKILL.md">8</a></b><br><sub>种界面风格</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-blueprint/assets/starter/README.md">6</a></b><br><sub>个示例应用</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-typography-engineering/SKILL.md">40</a></b><br><sub>个波斯语字体文件</sub></td></tr></table>
+
+[安装](#start)  ·  [技能](#skills)  ·  [协作实验室](#live)  ·  [案例](#vitrin)  ·  [提示词](#examples)  ·  [常见问题](#faq)  ·  [版本记录](#releases)
 
 </div>
 
----
-
 <div dir="ltr">
-
-Penka 为 AI 助手提供 270 项专业技能，每项技能都围绕一项具体任务展开。例如，改进结账页面时，可以先梳理购买流程，再优化手机上的表单，最后为支付失败的场景编写测试。
-
-<a name="vitrin"></a>
-
-## 🛍️ 项目展示 · Vitrin 网上商店
-
-<a href="vitrin-zh-light.jpg"><img src="vitrin-zh-light.jpg" width="100%" alt="浅色模式首页"></a>
-
-<table dir="ltr">
-<tr><td width="50%" align="center"><a href="vitrin-zh-dark.jpg"><img src="vitrin-zh-dark.jpg" width="100%" alt="深色模式首页"></a><br><b>深色模式首页</b></td><td width="50%" align="center"><a href="vitrin-zh-product.jpg"><img src="vitrin-zh-product.jpg" width="100%" alt="商品详情"></a><br><b>商品详情</b></td></tr>
-</table>
-
-对比两种主题下的商品卡片，再查看详情页如何安排商品说明、技术规格和购买选项。点击顶部的国旗即可查看相同页面的其他语言版本。商品、订单和支付均为模拟演示。
-
-<a name="skills"></a>
-
-## 🧩 功能一览
-
-| 工作领域 | 可以请 Penka 做什么 |
-| :--- | :--- |
-| 🎨 **界面设计** | 安排商品价格、颜色选项和购买按钮的位置，并设计加载中和缺货时的页面状态。 |
-| 🧩 **前端开发** | 将设计稿拆分为可复用的 React 组件，用 CSS 变量统一间距和颜色，并适配用户减少动态效果的偏好。 |
-| 🌐 **多语言适配** | 检查中英文、数字和商品编号混排时的换行，切换到从右向左的语言时检查箭头方向和表单对齐方式。 |
-| ⚙️ **后端与数据** | 为下单 API 提供请求和响应示例，列出校验错误，并设计订单与订单明细之间的关联。 |
-| 🔌 **WordPress** | 审查不同角色的权限，检查插件改动是否会意外影响其他用户的账户。 |
-| 🧪 **测试与调试** | 复现问题并定位代码中的原因，编写修复前失败、修复后通过的回归测试。 |
-| 📦 **版本发布** | 汇总改动，检查依赖项，整理部署流程和回滚步骤。 |
-
-<a name="examples"></a>
-
-## 💬 提示词示例
-
-请附上相关文件，说明项目限制和验收标准。
-
-<details open>
-<summary><b>🎨 优化移动端</b></summary>
-
-> 请在 360 像素宽度下检查商品页。保留品牌配色，让价格和购买按钮更醒目，避免超长商品名导致横向滚动。展示两种主题的效果。
-
-</details>
-
-<details>
-<summary><b>🛒 修复购物车问题</b></summary>
-
-> 快速连点两次会重复添加商品。请复现问题，追踪请求直至 API，并为重复点击和网络中断编写测试。
-
-</details>
-
-<details>
-<summary><b>🔎 发布前检查</b></summary>
-
-> 请仅使用键盘完成中文和英文注册流程。逐项说明问题的严重程度、复现步骤和修复建议，另列出无法执行的检查。
-
-</details>
 
 <a name="start"></a>
 
-## 🚀 快速上手
+## 🚀 从 GitHub 安装 Penka
 
-### 使用 Codex CLI 从 GitHub 安装
-
-请先安装 Git 和支持 `codex plugin marketplace` 的 Codex CLI。在终端运行以下命令，无需解压 ZIP 文件。
+请安装 Git 和支持插件的 Codex CLI。我们已在全新的 Codex CLI 0.172.0-alpha.2 配置中使用以下命令安装并启用 10.6.1 版。
 
 <div dir="ltr">
 
@@ -97,6 +35,9 @@ codex plugin list --json
 </div>
 
 在 `installed` 列表中确认 `parsa-dev-studio@penka-public` 的版本为 `10.6.1`，且状态为 `enabled: true`。插件显示名称为 Penka。
+
+<details>
+<summary><b>📦 更新、验证与下载 ZIP</b></summary>
 
 **刷新插件市场并从更新后的目录重新安装**
 
@@ -119,14 +60,121 @@ codex plugin list --json
 3. 描述项目、限制和目标，在支持时选择相关技能。
 4. 部署前审查修改并运行项目测试。
 
-> ℹ️ 下载 ZIP。安装方式取决于 AI 环境是否支持该插件包或技能。公开版本尚未提交至 ChatGPT 插件目录，也未获得审核批准。
+<div dir="ltr">
 
----
+SHA-256 · Penka-10.6.1-Public.zip
+
+~~~text
+6e0404e760cceb8f8f2782fc9fa0e3617c53c501070d7fb860f98edbbf111418
+~~~
+
+</div>
+
+</details>
+
+安装后，在开发环境中选择 Penka，先尝试一项具体任务。
+
+> 让仪表盘实时显示库存，断网时保存尚未发送的修改。用两个账号同时编辑同一件商品，并展示如何解决冲突。
+
+<a name="skills"></a>
+
+## 🧩 为项目选择合适的技能
+
+每个链接都会打开指南或可运行的示例。模式规划工具会根据任务推荐一组相关指南。
+
+| 指南 | 用途 |
+| --- | --- |
+| 🔍 **项目诊断** | 检查项目结构和工具，在独立副本中复现错误并验证修复。<br>[Doctor](plugins/penka/skills/penka-doctor/SKILL.md) · [AutoFix](plugins/penka/skills/penka-autofix/SKILL.md) · [Modes](plugins/penka/skills/penka-modes/SKILL.md) |
+| 🎨 **界面设计与无障碍** | 比较八种风格，导出 CSS 变量，在深浅主题和两种文字方向下检查移动端布局。<br>[UI Lab](plugins/penka/skills/penka-ui-lab/SKILL.md) · [Liquid Glass](plugins/penka/skills/penka-design-collection/SKILL.md) · [RTL](plugins/penka/skills/penka-persian-rtl-advanced/SKILL.md) |
+| 💻 **网站与移动开发** | 将 React 或 Next.js 页面接入 API，审查 WordPress 权限，设计移动端离线体验。<br>[React](plugins/penka/skills/react-expert/SKILL.md) · [WordPress](plugins/penka/skills/wordpress-pro/SKILL.md) · [Mobile](plugins/penka/skills/penka-mobile-desktop/SKILL.md) |
+| 🗄️ **数据库** | 设计表关系，检查 SQLite 和 PostgreSQL 索引，并演练备份恢复。<br>[SQLite](plugins/penka/skills/penka-database/SKILL.md) · [PostgreSQL](plugins/penka/skills/postgres-pro/SKILL.md) · [Redis](plugins/penka/skills/penka-redis-core/SKILL.md) |
+| 🛡️ **软件安全** | 发布前审查角色权限、会话过期、密钥管理和依赖项。<br>[Access](plugins/penka/skills/penka-access-control-security/SKILL.md) · [Sessions](plugins/penka/skills/penka-session-guardian/SKILL.md) · [Review](plugins/penka/skills/penka-secure-code-review/SKILL.md) |
+| ⚡ **数据与自动化** | 核对 CSV 文件，识别表格中的重复标识符，用测试数据验证 n8n 工作流。<br>[Data Studio](plugins/penka/skills/penka-data-studio/SKILL.md) · [n8n](plugins/penka/skills/using-n8n-skills-official/SKILL.md) · [Automation](plugins/penka/skills/penka-automation-lab/SKILL.md) |
+| 🧪 **测试与发布** | 对比页面截图，执行回归测试，检查发布证据与回滚步骤。<br>[Visual QA](plugins/penka/skills/penka-visual-qa/SKILL.md) · [Inspector](plugins/penka/skills/penka-inspector/SKILL.md) · [Benchmark](plugins/penka/skills/penka-benchmark/SKILL.md) |
+
+**[🗂️ 浏览全部 270 项技能](docs/SKILLS.md)**
+
+<a name="live"></a>
+
+## ⚡ 通过 WebSocket 和 SSE 实时协作
+
+在两个浏览器配置中打开共享表格，分别在线和离线修改同一单元格，比较并选择要保留的值。还可以实时调整协作者权限。示例包含持久化队列、历史记录和独立的 Yjs 文本合并演示。
+
+[运行示例](plugins/penka/skills/penka-realtime-engineering/lab/README.md) · [通信方式](plugins/penka/skills/penka-realtime-engineering/INTEGRATION.md) · [测试报告](plugins/penka/skills/penka-realtime-engineering/VALIDATION.md)
+
+> **本地测试**<br>
+> 同一台机器上的两个进程将一次更新送达 1000 个 WebSocket 连接。95% 的连接在 256.83 毫秒内收到更新。生产环境的吞吐量需要单独测试。
+
+<a name="vitrin"></a>
+
+## 🛍️ Vitrin · 多语言商店
+
+对比首页主题并查看商品详情。选择页面顶部的语言即可切换截图。订单和付款均为模拟数据。
+
+<a href="vitrin-zh-light.jpg"><img src="vitrin-zh-light.jpg" alt="Vitrin · 浅色主题" width="100%"></a>
+
+<table><tr><td width="50%" align="center"><a href="vitrin-zh-dark.jpg"><img src="vitrin-zh-dark.jpg" alt="Vitrin · 深色主题" width="100%"></a><br><sub>深色主题</sub></td><td width="50%" align="center"><a href="vitrin-zh-product.jpg"><img src="vitrin-zh-product.jpg" alt="Vitrin · 商品详情与规格" width="100%"></a><br><sub>商品详情与规格</sub></td></tr></table>
+
+<a name="examples"></a>
+
+## 💬 可直接使用的提示词
+
+请附上相关文件，说明项目限制和验收标准。
 
 <details>
-<summary><b>📋 版本与许可</b></summary>
+<summary><b>🎨 优化移动端</b></summary>
 
-### 🆕 Penka 10.6.1
+> 请在 360 像素宽度下检查商品页。保留品牌配色，让价格和购买按钮更醒目，避免超长商品名导致横向滚动。展示两种主题的效果。
+
+</details>
+
+<details>
+<summary><b>🛒 修复购物车问题</b></summary>
+
+> 快速连点两次会重复添加商品。请复现问题，追踪请求直至 API，并为重复点击和网络中断编写测试。
+
+</details>
+
+<details>
+<summary><b>🔎 发布前检查</b></summary>
+
+> 请仅使用键盘完成中文和英文注册流程。逐项说明问题的严重程度、复现步骤和修复建议，另列出无法执行的检查。
+
+</details>
+
+<a name="faq"></a>
+
+## 💡 常见问题
+
+<details>
+<summary><b>Penka 包含 AI 模型吗？</b></summary>
+
+模型、工具和权限由运行环境提供。Penka 包含指南、脚本和示例。运行前请检查代码。
+
+</details>
+
+<details>
+<summary><b>不用 Codex 也能使用吗？</b></summary>
+
+部分环境支持加载完整插件或单独的技能。请遵循相应环境的安装说明。Penka 暂未在 ChatGPT 公共插件商店上架。
+
+</details>
+
+<details>
+<summary><b>使用是否免费？</b></summary>
+
+目前可以免费使用。Penka 原创内容不允许修改或再分发。第三方组件保留各自的许可条款。
+
+</details>
+
+<a name="releases"></a>
+
+## 📚 版本记录
+
+<details>
+<summary><b>10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+
+### Penka 10.6.1
 
 浏览器测试现已兼容现有内容安全策略。
 
@@ -149,6 +197,11 @@ codex plugin list --json
 去重路由、可选的指南字节预算、经确认的本地项目记录和发布检查。界面实验室支持八种样式的 CSS 变量导出。
 
 [Validation](plugins/penka/skills/penka-benchmark/VALIDATION-10.4.md)
+
+</details>
+
+<details>
+<summary><b>10.3.0 → 9.0.0</b></summary>
 
 ### Penka 10.3.0
 
@@ -182,9 +235,11 @@ codex plugin list --json
 
 [Liquid Glass · HTML](plugins/penka/skills/penka-design-collection/assets/clear-hybrid/Liquid-Glass-Day-Night.html) · [📖](plugins/penka/skills/penka-design-collection/assets/clear-hybrid/Liquid-Glass-Day-Night.md)
 
-### 🆕 9.0.0 更新
+### 9.0.0 更新
 
 全新 Penka 名称和图标、重命名的技能、203 项技能，以及 40 个公开波斯语字体文件。
+
+</details>
 
 ### 📌 重要说明
 
@@ -194,8 +249,12 @@ codex plugin list --json
 
 Penka 原创内容可供使用，未授予修改或重新分发的许可。第三方组件遵循各自的许可证。支持邮箱：[parsa.nanakar@gmail.com](mailto:parsa.nanakar@gmail.com)。
 
-</details>
-
 </div>
 
-<p align="center"><a href="#top">↑ 返回顶部</a></p>
+---
+
+<div align="center">
+
+<a href="#top">↑ 返回顶部</a>　·　<a href="mailto:parsa.nanakar@gmail.com">支持</a>　·　<a href="https://github.com/SoPenka/Penka">GitHub</a>
+
+</div>

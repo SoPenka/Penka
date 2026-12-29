@@ -1,90 +1,28 @@
 <a name="top"></a>
 <div align="center">
 
-**🇬🇧 English** · [🇮🇷 فارسی](README.fa.md) · [🇸🇦 العربية](README.ar.md) · [🇷🇺 Русский](README.ru.md) · [🇨🇳 中文](README.zh.md)
+**🇬🇧 English**　[🇮🇷 فارسی](README.fa.md)　[🇸🇦 العربية](README.ar.md)　[🇷🇺 Русский](README.ru.md)　[🇨🇳 中文](README.zh.md)
 
-<br>
-<img src="penka-logo.png" width="116" alt="Penka">
+<img src="docs/penka.svg" width="100%" alt="Penka · Codex · UI / API / QA">
 
-<h1>Penka</h1>
-<p dir="ltr"><strong>From the first screen to the final regression test</strong></p>
-
-<img alt="Version 10.6.1" src="https://img.shields.io/badge/version-10.6.1-7558F5?style=for-the-badge">
-<img alt="270 skills" src="https://img.shields.io/badge/skills-270-00A9A5?style=for-the-badge">
-<img alt="40 Persian font files" src="https://img.shields.io/badge/Persian%20font%20files-40-C85584?style=for-the-badge">
+<h1 dir="ltr">Penka for Codex · 270 AI coding skills</h1>
+<p dir="ltr">Penka helps coding agents design interfaces, review APIs, debug software and test changes. Start with a task in your own repository or explore the local demos for real-time collaboration, automation and database work.</p>
 
 [**⬇️ Download version 10.6.1**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)　·　**Free for now**
 
-[🧩 Capabilities](#skills)　 [🛍️ Showcase](#vitrin)　 [💬 Try a prompt](#examples)　 [🚀 Quick start](#start)
+<table><tr><td align="center" width="25%"><b><a href="docs/SKILLS.md">270</a></b><br><sub>skills</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-ui-lab/SKILL.md">8</a></b><br><sub>UI styles</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-blueprint/assets/starter/README.md">6</a></b><br><sub>starter apps</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-typography-engineering/SKILL.md">40</a></b><br><sub>Persian font files</sub></td></tr></table>
+
+[Install](#start)  ·  [Explore skills](#skills)  ·  [Live lab](#live)  ·  [Showcase](#vitrin)  ·  [Prompts](#examples)  ·  [FAQ](#faq)  ·  [Release history](#releases)
 
 </div>
 
----
-
 <div dir="ltr">
-
-Penka is a collection of 270 specialist guides for AI assistants. Each skill focuses on a specific task. For a checkout redesign, you can start by mapping the purchase flow, refine the form on mobile, then write tests for failed payments.
-
-<a name="vitrin"></a>
-
-## 🛍️ Showcase · Vitrin storefront
-
-<a href="vitrin-en-light.jpg"><img src="vitrin-en-light.jpg" width="100%" alt="Home in light mode"></a>
-
-<table dir="ltr">
-<tr><td width="50%" align="center"><a href="vitrin-en-dark.jpg"><img src="vitrin-en-dark.jpg" width="100%" alt="Home in dark mode"></a><br><b>Home in dark mode</b></td><td width="50%" align="center"><a href="vitrin-en-product.jpg"><img src="vitrin-en-product.jpg" width="100%" alt="Product details"></a><br><b>Product details</b></td></tr>
-</table>
-
-Compare the product cards across themes, then open the detail view to see how descriptions and specifications sit alongside purchase options. Choose a flag above to see the same screens in another language. Products, orders and payments are simulated.
-
-<a name="skills"></a>
-
-## 🧩 Capabilities
-
-| Project area | What to ask Penka to do |
-| :--- | :--- |
-| 🎨 **UI design** | Decide where price, swatches and the buy button belong on a product page. Include loading and sold-out states. |
-| 🧩 **Frontend** | Turn a layout into reusable React components, centralize spacing and color in CSS, and respect reduced-motion preferences. |
-| 🌐 **Localization** | Check mixed Persian text, numbers and product codes. Review arrow direction and field alignment when switching between RTL and LTR. |
-| ⚙️ **Backend & data** | Define request and response examples for an order API, document validation errors and model the relationship between orders and line items. |
-| 🔌 **WordPress** | Review role permissions and check whether a plugin change affects other users’ accounts. |
-| 🧪 **Testing & debugging** | Reproduce an issue, trace it to the code and write a regression test that fails before the fix and passes afterwards. |
-| 📦 **Release planning** | Summarize changes, review dependencies and document deployment and rollback steps. |
-
-<a name="examples"></a>
-
-## 💬 Try a prompt
-
-Include the relevant files, project constraints and a clear way to verify the result.
-
-<details open>
-<summary><b>🎨 Mobile redesign</b></summary>
-
-> Review this product page at 360 px. Keep the brand colors, make the price and buy button easier to read, and prevent long titles from causing horizontal scrolling. Show both themes.
-
-</details>
-
-<details>
-<summary><b>🛒 Cart bug</b></summary>
-
-> A rapid double tap adds the item twice. Reproduce the issue, trace the request to the API and add tests for repeated taps and a dropped connection.
-
-</details>
-
-<details>
-<summary><b>🔎 Release review</b></summary>
-
-> Test sign-up in Persian and English using only the keyboard. For each issue, report severity, reproduction steps and a proposed fix. List any checks you could not run separately.
-
-</details>
 
 <a name="start"></a>
 
-## 🚀 Quick start
+## 🚀 Install Penka from GitHub
 
-### Install from GitHub with Codex CLI
-
-Use a recent Codex CLI with `codex plugin marketplace` and Git. Run these commands in a terminal. No ZIP extraction is needed.
+Use Git and a Codex CLI that supports plugins. These commands installed and enabled version 10.6.1 in a clean profile with Codex CLI 0.172.0-alpha.2.
 
 <div dir="ltr">
 
@@ -97,6 +35,9 @@ codex plugin list --json
 </div>
 
 Check `installed` for `parsa-dev-studio@penka-public`, version `10.6.1` and `enabled: true`. Penka is the display name.
+
+<details>
+<summary><b>📦 Update, verify or download the ZIP</b></summary>
 
 **Refresh the marketplace and reinstall from the updated catalog**
 
@@ -119,14 +60,121 @@ codex plugin list --json
 3. Describe your project, constraints and desired outcome. Select relevant skills when the host supports selection.
 4. Review changes and run project-specific tests before deployment.
 
-> ℹ️ Installation depends on whether your AI host supports this plugin package or its skills. The ChatGPT plugin directory listing has not been submitted or approved, so public store installation is unavailable.
+<div dir="ltr">
 
----
+SHA-256 · Penka-10.6.1-Public.zip
+
+~~~text
+6e0404e760cceb8f8f2782fc9fa0e3617c53c501070d7fb860f98edbbf111418
+~~~
+
+</div>
+
+</details>
+
+After installation, select Penka in your host and try a focused task.
+
+> Add live stock updates to this dashboard. Keep unsent changes after a disconnect. Have two users edit the same item and show how the conflict is resolved.
+
+<a name="skills"></a>
+
+## 🧩 Find the right skill for your project
+
+Choose a starting point below. Each link opens a guide or a runnable example. The mode planner suggests a smaller set of relevant guides.
+
+| Project guides | What you can do |
+| --- | --- |
+| 🔍 **Project diagnostics** | Inspect manifests and tools. Reproduce a bug in a disposable copy and test a focused fix.<br>[Doctor](plugins/penka/skills/penka-doctor/SKILL.md) · [AutoFix](plugins/penka/skills/penka-autofix/SKILL.md) · [Modes](plugins/penka/skills/penka-modes/SKILL.md) |
+| 🎨 **UI design and accessibility** | Compare eight design styles, export CSS variables and check mobile layouts in light, dark, RTL and LTR modes.<br>[UI Lab](plugins/penka/skills/penka-ui-lab/SKILL.md) · [Liquid Glass](plugins/penka/skills/penka-design-collection/SKILL.md) · [RTL](plugins/penka/skills/penka-persian-rtl-advanced/SKILL.md) |
+| 💻 **Web and mobile development** | Connect React or Next.js screens to an API. Review WordPress permissions or plan offline mobile states.<br>[React](plugins/penka/skills/react-expert/SKILL.md) · [WordPress](plugins/penka/skills/wordpress-pro/SKILL.md) · [Mobile](plugins/penka/skills/penka-mobile-desktop/SKILL.md) |
+| 🗄️ **Databases** | Model relationships, inspect SQLite, review PostgreSQL indexes and rehearse a restore.<br>[SQLite](plugins/penka/skills/penka-database/SKILL.md) · [PostgreSQL](plugins/penka/skills/postgres-pro/SKILL.md) · [Redis](plugins/penka/skills/penka-redis-core/SKILL.md) |
+| 🛡️ **Security** | Review access by role, session expiry, secret handling and dependencies before deployment.<br>[Access](plugins/penka/skills/penka-access-control-security/SKILL.md) · [Sessions](plugins/penka/skills/penka-session-guardian/SKILL.md) · [Review](plugins/penka/skills/penka-secure-code-review/SKILL.md) |
+| ⚡ **Data and automation** | Reconcile CSV files, check spreadsheet keys and test n8n workflows with synthetic events.<br>[Data Studio](plugins/penka/skills/penka-data-studio/SKILL.md) · [n8n](plugins/penka/skills/using-n8n-skills-official/SKILL.md) · [Automation](plugins/penka/skills/penka-automation-lab/SKILL.md) |
+| 🧪 **Testing and delivery** | Compare screenshots, run regression checks and review release evidence and rollback steps.<br>[Visual QA](plugins/penka/skills/penka-visual-qa/SKILL.md) · [Inspector](plugins/penka/skills/penka-inspector/SKILL.md) · [Benchmark](plugins/penka/skills/penka-benchmark/SKILL.md) |
+
+**[🗂️ Browse the complete directory of 270 skills](docs/SKILLS.md)**
+
+<a name="live"></a>
+
+## ⚡ Live collaboration with WebSocket and SSE
+
+Open a shared board in two browser profiles. Edit the same cell offline and online, compare both versions, then change an editor’s permissions while connected. The lab includes a durable queue, history and a separate Yjs text merge example.
+
+[Run the lab](plugins/penka/skills/penka-realtime-engineering/lab/README.md) · [Transport guide](plugins/penka/skills/penka-realtime-engineering/INTEGRATION.md) · [Test results](plugins/penka/skills/penka-realtime-engineering/VALIDATION.md)
+
+> **Local tests**<br>
+> One update reached 1,000 WebSocket connections across two processes on one machine. The 95th percentile was 256.83 ms. This single run does not predict production throughput.
+
+<a name="vitrin"></a>
+
+## 🛍️ Vitrin · Multilingual storefront
+
+Explore the catalog, compare themes and open a product page. Select a language at the top to change the screenshots. Orders and payments use simulated data.
+
+<a href="vitrin-en-light.jpg"><img src="vitrin-en-light.jpg" alt="Vitrin · Light storefront" width="100%"></a>
+
+<table><tr><td width="50%" align="center"><a href="vitrin-en-dark.jpg"><img src="vitrin-en-dark.jpg" alt="Vitrin · Dark storefront" width="100%"></a><br><sub>Dark storefront</sub></td><td width="50%" align="center"><a href="vitrin-en-product.jpg"><img src="vitrin-en-product.jpg" alt="Vitrin · Product details and specifications" width="100%"></a><br><sub>Product details and specifications</sub></td></tr></table>
+
+<a name="examples"></a>
+
+## 💬 Prompts to try
+
+Include the relevant files, project constraints and a clear way to verify the result.
 
 <details>
-<summary><b>📋 Release details & licensing</b></summary>
+<summary><b>🎨 Mobile redesign</b></summary>
 
-### 🆕 Penka 10.6.1
+> Review this product page at 360 px. Keep the brand colors, make the price and buy button easier to read, and prevent long titles from causing horizontal scrolling. Show both themes.
+
+</details>
+
+<details>
+<summary><b>🛒 Cart bug</b></summary>
+
+> A rapid double tap adds the item twice. Reproduce the issue, trace the request to the API and add tests for repeated taps and a dropped connection.
+
+</details>
+
+<details>
+<summary><b>🔎 Release review</b></summary>
+
+> Test sign-up in Persian and English using only the keyboard. For each issue, report severity, reproduction steps and a proposed fix. List any checks you could not run separately.
+
+</details>
+
+<a name="faq"></a>
+
+## 💡 FAQ
+
+<details>
+<summary><b>Does Penka include an AI model?</b></summary>
+
+Your host supplies the model, tools and permissions. Penka supplies task guides, scripts and examples. Review scripts before running them on a trusted project.
+
+</details>
+
+<details>
+<summary><b>Can I use Penka without Codex?</b></summary>
+
+Compatible hosts can load the package or individual guides. Check their installation rules. Penka currently has no public listing in the ChatGPT plugin store.
+
+</details>
+
+<details>
+<summary><b>Is it free to use?</b></summary>
+
+Penka is currently free to use. Original Penka material may not be modified or redistributed. Third-party components retain their own licenses.
+
+</details>
+
+<a name="releases"></a>
+
+## 📚 Release history
+
+<details>
+<summary><b>10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+
+### Penka 10.6.1
 
 Browser checks now use native assertions under the existing content security policy.
 
@@ -149,6 +197,11 @@ Live updates in all six starters and a reusable WebSocket and SSE feed with orde
 Deduplicated routing, optional guide budgets, approved local project notes and release checks. UI Lab now exports CSS tokens across eight styles.
 
 [Validation](plugins/penka/skills/penka-benchmark/VALIDATION-10.4.md)
+
+</details>
+
+<details>
+<summary><b>10.3.0 → 9.0.0</b></summary>
 
 ### Penka 10.3.0
 
@@ -182,9 +235,11 @@ Style collection · Ask for Clear Hybrid Liquid Glass on a tab bar or ask for de
 
 [Liquid Glass · HTML](plugins/penka/skills/penka-design-collection/assets/clear-hybrid/Liquid-Glass-Day-Night.html) · [📖](plugins/penka/skills/penka-design-collection/assets/clear-hybrid/Liquid-Glass-Day-Night.md)
 
-### 🆕 Release notes · 9.0.0
+### Release notes · 9.0.0
 
 Penka identity and icon, renamed Penka skills, 203 skills and a public typography collection with 40 Persian font files.
+
+</details>
 
 ### 📌 Important details
 
@@ -194,8 +249,12 @@ Skills provide instructions, not guaranteed results or independent access to eve
 
 Original Penka material is provided for use without permission to modify or redistribute. Third-party components retain their own licenses. For support, email [parsa.nanakar@gmail.com](mailto:parsa.nanakar@gmail.com).
 
-</details>
-
 </div>
 
-<p align="center"><a href="#top">↑ Back to top</a></p>
+---
+
+<div align="center">
+
+<a href="#top">↑ Back to top</a>　·　<a href="mailto:parsa.nanakar@gmail.com">Support</a>　·　<a href="https://github.com/SoPenka/Penka">GitHub</a>
+
+</div>

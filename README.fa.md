@@ -1,90 +1,28 @@
 <a name="top"></a>
 <div align="center">
 
-[🇬🇧 English](README.en.md) · **🇮🇷 فارسی** · [🇸🇦 العربية](README.ar.md) · [🇷🇺 Русский](README.ru.md) · [🇨🇳 中文](README.zh.md)
+[🇬🇧 English](README.en.md)　**🇮🇷 فارسی**　[🇸🇦 العربية](README.ar.md)　[🇷🇺 Русский](README.ru.md)　[🇨🇳 中文](README.zh.md)
 
-<br>
-<img src="penka-logo.png" width="116" alt="Penka">
+<img src="docs/penka.svg" width="100%" alt="Penka · Codex · UI / API / QA">
 
-<h1>Penka</h1>
-<p dir="rtl"><strong>از طراحی اولین صفحه تا تست آخرین تغییر</strong></p>
-
-<img alt="Version 10.6.1" src="https://img.shields.io/badge/version-10.6.1-7558F5?style=for-the-badge">
-<img alt="270 skills" src="https://img.shields.io/badge/skills-270-00A9A5?style=for-the-badge">
-<img alt="40 فایل فونت فارسی" src="https://img.shields.io/badge/%D9%81%D8%A7%DB%8C%D9%84%20%D9%81%D9%88%D9%86%D8%AA%20%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-40-C85584?style=for-the-badge">
+<h1 dir="rtl">پنکا برای Codex · ۲۷۰ اسکیل برنامه‌نویسی با هوش مصنوعی</h1>
+<p dir="rtl">پنکا به دستیار برنامه‌نویسی کمک می‌کند رابط کاربری طراحی کند، API را بررسی کند، باگ را بازتولید کند و برای تغییرات تست بنویسد. از یک مسئله در پروژهٔ خودت شروع کن یا نمونه‌های همکاری زنده، اتوماسیون و پایگاه داده را امتحان کن.</p>
 
 [**⬇️ دانلود نسخه ۱۰.۶.۱**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)　·　**فعلاً رایگان**
 
-[🧩 امکانات](#skills)　 [🛍️ نمونه‌کار](#vitrin)　 [💬 پرامپت‌های آماده](#examples)　 [🚀 شروع سریع](#start)
+<table><tr><td align="center" width="25%"><b><a href="docs/SKILLS.md">270</a></b><br><sub>اسکیل</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-ui-lab/SKILL.md">8</a></b><br><sub>سبک طراحی</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-blueprint/assets/starter/README.md">6</a></b><br><sub>قالب اجرایی</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-typography-engineering/SKILL.md">40</a></b><br><sub>فایل فونت فارسی</sub></td></tr></table>
+
+[نصب](#start)  ·  [امکانات](#skills)  ·  [آزمایشگاه زنده](#live)  ·  [نمونه‌کار](#vitrin)  ·  [پرامپت‌ها](#examples)  ·  [پرسش‌ها](#faq)  ·  [تاریخچهٔ نسخه‌ها](#releases)
 
 </div>
 
----
-
 <div dir="rtl">
-
-پنکا مجموعه‌ای از ۲۷۰ راهنمای تخصصی برای دستیارهای هوش مصنوعی است. هر اسکیل روی یک کار مشخص تمرکز دارد. مثلاً برای اصلاح صفحه پرداخت، می‌توانی اول مسیر خرید را بررسی کنی، بعد فرم را برای موبایل بهبود بدهی و در پایان برای خطاهای پرداخت تست بنویسی.
-
-<a name="vitrin"></a>
-
-## 🛍️ نمونه‌کار · فروشگاه ویترین
-
-<a href="vitrin-light.jpg"><img src="vitrin-light.jpg" width="100%" alt="خانه در حالت روشن"></a>
-
-<table dir="rtl">
-<tr><td width="50%" align="center"><a href="vitrin-dark.jpg"><img src="vitrin-dark.jpg" width="100%" alt="خانه در حالت تاریک"></a><br><b>خانه در حالت تاریک</b></td><td width="50%" align="center"><a href="vitrin-product.jpg"><img src="vitrin-product.jpg" width="100%" alt="جزئیات محصول"></a><br><b>جزئیات محصول</b></td></tr>
-</table>
-
-در ویترین می‌توانی چیدمان کارت‌های کالا را در دو تم مقایسه کنی و ببینی توضیحات و مشخصات فنی چطور کنار گزینه‌های خرید قرار گرفته‌اند. برای دیدن همین صفحات به زبان‌های دیگر، پرچم بالای صفحه را انتخاب کن. کالاها، سفارش‌ها و پرداخت آزمایشی‌اند.
-
-<a name="skills"></a>
-
-## 🧩 امکانات
-
-| روی چه چیزی کار می‌کنی؟ | چه کمکی از پنکا بخواهی؟ |
-| :--- | :--- |
-| 🎨 **طراحی رابط** | برای صفحه محصول، ترتیب نمایش قیمت، انتخاب رنگ و دکمه خرید را مشخص کن. حالت ناموجود و بارگذاری را هم طراحی کن. |
-| 🧩 **فرانت‌اند** | طرح را به کامپوننت‌های قابل استفاده مجدد در React تبدیل کن. فاصله‌ها و رنگ‌ها را در CSS یک‌جا تعریف کن و حرکت‌ها را با تنظیم کاهش انیمیشن هماهنگ کن. |
-| 🌐 **فارسی و چندزبانگی** | ترکیب متن فارسی، کد کالا و اعداد را بررسی کن. جهت فلش‌ها و تراز فیلدها را هنگام تغییر زبان کنترل کن. |
-| ⚙️ **بک‌اند و داده** | برای ثبت سفارش، ساختار درخواست و پاسخ API، خطاهای اعتبارسنجی و رابطه سفارش با اقلام آن را تعریف کن. |
-| 🔌 **وردپرس** | دسترسی نقش‌ها را بررسی کن و مطمئن شو تغییرات افزونه روی حساب‌های دیگر اثر ناخواسته نمی‌گذارد. |
-| 🧪 **تست و رفع باگ** | مراحل بازتولید خطا را ثبت کن، علت را در کد پیدا کن و تستی بنویس که قبل از اصلاح شکست بخورد و بعد از آن موفق شود. |
-| 📦 **انتشار** | تغییرات را خلاصه کن، وابستگی‌ها را بررسی کن و مراحل انتشار و بازگشت به نسخه قبلی را بنویس. |
-
-<a name="examples"></a>
-
-## 💬 پرامپت‌های آماده
-
-برای نتیجه دقیق‌تر، فایل مرتبط، محدودیت‌های پروژه و معیاری را که با آن تغییر را قبول می‌کنی همراه درخواست بفرست.
-
-<details open>
-<summary><b>🎨 بازطراحی موبایل</b></summary>
-
-> این صفحه محصول را در عرض ۳۶۰ پیکسل بررسی کن. با حفظ رنگ‌های برند، قیمت و دکمه خرید را خواناتر کن. کاری کن عنوان طولانی کالا باعث اسکرول افقی نشود. تغییرات را در هر دو تم نشان بده.
-
-</details>
-
-<details>
-<summary><b>🛒 رفع خطای سبد خرید</b></summary>
-
-> با دو بار لمس سریع دکمه خرید، کالا دو بار اضافه می‌شود. مشکل را بازتولید کن، مسیر درخواست را تا API دنبال کن و برای کلیک تکراری و قطع اینترنت تست بنویس.
-
-</details>
-
-<details>
-<summary><b>🔎 بررسی قبل از انتشار</b></summary>
-
-> فرم ثبت‌نام را در فارسی و انگلیسی فقط با کیبورد امتحان کن. برای هر مشکل، شدت، مراحل بازتولید و راه‌حل بده. مواردی را که نتوانستی تست کنی جدا بنویس.
-
-</details>
 
 <a name="start"></a>
 
-## 🚀 شروع سریع
+## 🚀 نصب مستقیم Penka از گیت‌هاب
 
-### نصب مستقیم از گیت‌هاب با Codex CLI
-
-به Git و نسخه‌ای از Codex CLI نیاز داری که از `codex plugin marketplace` پشتیبانی کند. این دستورها را در ترمینال اجرا کن. نیازی به استخراج ZIP نیست.
+به Git و نسخه‌ای از Codex CLI با پشتیبانی از پلاگین نیاز داری. با این دستورها نسخهٔ ۱۰.۶.۱ را در یک پروفایل خالی با Codex CLI 0.172.0-alpha.2 نصب و فعال کردیم.
 
 <div dir="ltr">
 
@@ -97,6 +35,9 @@ codex plugin list --json
 </div>
 
 در فهرست `installed` دنبال `parsa-dev-studio@penka-public` با نسخهٔ `10.6.1` و وضعیت `enabled: true` بگرد. نام نمایشی پلاگین Penka است.
+
+<details>
+<summary><b>📦 به‌روزرسانی، بررسی نصب و دانلود ZIP</b></summary>
 
 **تازه‌سازی کاتالوگ و نصب مجدد از کاتالوگ به‌روز**
 
@@ -119,14 +60,121 @@ codex plugin list --json
 3. پروژه، محدودیت‌ها و نتیجه موردنظرت را توضیح بده و در صورت امکان اسکیل مرتبط را انتخاب کن.
 4. تغییرات را بازبینی کن و تست‌های متناسب با پروژه را اجرا کن.
 
-> ℹ️ فایل ZIP را دانلود کن. روش نصب به پشتیبانی محیط هوش مصنوعی از این نوع پلاگین یا اسکیل بستگی دارد. نسخه عمومی هنوز به فروشگاه پلاگین ChatGPT ارسال یا در آن تأیید نشده است.
+<div dir="ltr">
 
----
+SHA-256 · Penka-10.6.1-Public.zip
+
+~~~text
+6e0404e760cceb8f8f2782fc9fa0e3617c53c501070d7fb860f98edbbf111418
+~~~
+
+</div>
+
+</details>
+
+بعد از نصب، پنکا را در محیط برنامه‌نویسی انتخاب کن و یک کار مشخص از آن بخواه.
+
+> موجودی این داشبورد را لحظه‌ای کن. با قطع اینترنت، تغییرات ارسال‌نشده حفظ شوند. با دو حساب یک کالا را هم‌زمان ویرایش کن و نحوهٔ حل تعارض را نشان بده.
+
+<a name="skills"></a>
+
+## 🧩 برای پروژه‌ات از کجا شروع کنی؟
+
+هر لینک یک راهنمای تخصصی یا نمونهٔ قابل اجرا را باز می‌کند. ابزار انتخاب حالت، راهنماهای مرتبط با درخواستت را پیشنهاد می‌دهد.
+
+| راهنماها | کاربرد |
+| --- | --- |
+| 🔍 **عیب‌یابی پروژه** | ساختار و ابزارهای پروژه را بررسی کن. باگ را در یک کپی مجزا بازتولید کن و اصلاحیه را با تست بسنج.<br>[Doctor](plugins/penka/skills/penka-doctor/SKILL.md) · [AutoFix](plugins/penka/skills/penka-autofix/SKILL.md) · [Modes](plugins/penka/skills/penka-modes/SKILL.md) |
+| 🎨 **طراحی و دسترس‌پذیری** | هشت سبک را مقایسه کن، متغیرهای CSS را خروجی بگیر و چیدمان موبایل را در حالت روشن، تاریک، راست‌چین و چپ‌چین بررسی کن.<br>[UI Lab](plugins/penka/skills/penka-ui-lab/SKILL.md) · [Liquid Glass](plugins/penka/skills/penka-design-collection/SKILL.md) · [RTL](plugins/penka/skills/penka-persian-rtl-advanced/SKILL.md) |
+| 💻 **توسعهٔ وب و موبایل** | صفحات React یا Next.js را به API وصل کن، دسترسی‌های وردپرس را بررسی کن و برای قطعی اینترنت در موبایل برنامه داشته باش.<br>[React](plugins/penka/skills/react-expert/SKILL.md) · [WordPress](plugins/penka/skills/wordpress-pro/SKILL.md) · [Mobile](plugins/penka/skills/penka-mobile-desktop/SKILL.md) |
+| 🗄️ **پایگاه داده** | رابطهٔ جدول‌ها را طراحی کن، سلامت SQLite و ایندکس‌های PostgreSQL را بررسی کن و بازیابی بکاپ را تمرین کن.<br>[SQLite](plugins/penka/skills/penka-database/SKILL.md) · [PostgreSQL](plugins/penka/skills/postgres-pro/SKILL.md) · [Redis](plugins/penka/skills/penka-redis-core/SKILL.md) |
+| 🛡️ **امنیت نرم‌افزار** | قبل از انتشار، دسترسی نقش‌ها، انقضای نشست، نگهداری کلیدها و وابستگی‌ها را بازبینی کن.<br>[Access](plugins/penka/skills/penka-access-control-security/SKILL.md) · [Sessions](plugins/penka/skills/penka-session-guardian/SKILL.md) · [Review](plugins/penka/skills/penka-secure-code-review/SKILL.md) |
+| ⚡ **داده و اتوماسیون** | مغایرت فایل‌های CSV را پیدا کن، شناسه‌های تکراری شیت را تشخیص بده و گردش‌کارهای n8n را با دادهٔ آزمایشی اجرا کن.<br>[Data Studio](plugins/penka/skills/penka-data-studio/SKILL.md) · [n8n](plugins/penka/skills/using-n8n-skills-official/SKILL.md) · [Automation](plugins/penka/skills/penka-automation-lab/SKILL.md) |
+| 🧪 **تست و انتشار** | تصویر قبل و بعد را مقایسه کن، بازگشت باگ‌های قبلی را بسنج و شواهد تست و مسیر بازگشت به نسخهٔ قبل را مرور کن.<br>[Visual QA](plugins/penka/skills/penka-visual-qa/SKILL.md) · [Inspector](plugins/penka/skills/penka-inspector/SKILL.md) · [Benchmark](plugins/penka/skills/penka-benchmark/SKILL.md) |
+
+**[🗂️ فهرست کامل ۲۷۰ اسکیل پنکا](docs/SKILLS.md)**
+
+<a name="live"></a>
+
+## ⚡ همکاری لحظه‌ای با WebSocket و SSE
+
+یک جدول مشترک را در دو پروفایل مرورگر باز کن. یک سلول را هم‌زمان در حالت آنلاین و آفلاین تغییر بده، هر دو مقدار را ببین و انتخاب کن کدام ذخیره شود. سپس دسترسی همکار را حین کار تغییر بده. صف پایدار، تاریخچه و نمونهٔ جداگانهٔ ادغام متن با Yjs هم در بسته هست.
+
+[اجرای نمونه](plugins/penka/skills/penka-realtime-engineering/lab/README.md) · [راهنمای اتصال](plugins/penka/skills/penka-realtime-engineering/INTEGRATION.md) · [گزارش آزمون‌ها](plugins/penka/skills/penka-realtime-engineering/VALIDATION.md)
+
+> **آزمون محلی**<br>
+> در یک آزمایش روی یک دستگاه، هر ۱۰۰۰ اتصال WebSocket در دو فرایند یک تغییر را دریافت کردند. تأخیر برای ۹۵٪ اتصال‌ها حداکثر ۲۵۶٫۸۳ میلی‌ثانیه بود. ظرفیت سرور واقعی به آزمون جداگانه نیاز دارد.
+
+<a name="vitrin"></a>
+
+## 🛍️ ویترین، نمونهٔ فروشگاه چندزبانه
+
+صفحهٔ اصلی را در دو حالت مقایسه کن و جزئیات محصول را ببین. با تغییر زبان بالای صفحه، تصاویر هم عوض می‌شوند. سفارش‌ها و پرداخت‌ها آزمایشی‌اند.
+
+<a href="vitrin-light.jpg"><img src="vitrin-light.jpg" alt="Vitrin · فروشگاه در حالت روشن" width="100%"></a>
+
+<table><tr><td width="50%" align="center"><a href="vitrin-dark.jpg"><img src="vitrin-dark.jpg" alt="Vitrin · فروشگاه در حالت تاریک" width="100%"></a><br><sub>فروشگاه در حالت تاریک</sub></td><td width="50%" align="center"><a href="vitrin-product.jpg"><img src="vitrin-product.jpg" alt="Vitrin · جزئیات و مشخصات فنی محصول" width="100%"></a><br><sub>جزئیات و مشخصات فنی محصول</sub></td></tr></table>
+
+<a name="examples"></a>
+
+## 💬 پرامپت‌های آماده برای شروع
+
+برای نتیجه دقیق‌تر، فایل مرتبط، محدودیت‌های پروژه و معیاری را که با آن تغییر را قبول می‌کنی همراه درخواست بفرست.
 
 <details>
-<summary><b>📋 اطلاعات نسخه و مجوزها</b></summary>
+<summary><b>🎨 بازطراحی موبایل</b></summary>
 
-### 🆕 Penka 10.6.1
+> این صفحه محصول را در عرض ۳۶۰ پیکسل بررسی کن. با حفظ رنگ‌های برند، قیمت و دکمه خرید را خواناتر کن. کاری کن عنوان طولانی کالا باعث اسکرول افقی نشود. تغییرات را در هر دو تم نشان بده.
+
+</details>
+
+<details>
+<summary><b>🛒 رفع خطای سبد خرید</b></summary>
+
+> با دو بار لمس سریع دکمه خرید، کالا دو بار اضافه می‌شود. مشکل را بازتولید کن، مسیر درخواست را تا API دنبال کن و برای کلیک تکراری و قطع اینترنت تست بنویس.
+
+</details>
+
+<details>
+<summary><b>🔎 بررسی قبل از انتشار</b></summary>
+
+> فرم ثبت‌نام را در فارسی و انگلیسی فقط با کیبورد امتحان کن. برای هر مشکل، شدت، مراحل بازتولید و راه‌حل بده. مواردی را که نتوانستی تست کنی جدا بنویس.
+
+</details>
+
+<a name="faq"></a>
+
+## 💡 پرسش‌ها
+
+<details>
+<summary><b>پنکا مدل هوش مصنوعی هم دارد؟</b></summary>
+
+مدل، ابزارها و سطح دسترسی را محیط میزبان فراهم می‌کند. پنکا راهنما، اسکریپت و نمونهٔ اجرایی دارد. قبل از اجرای اسکریپت‌ها روی پروژه، کدشان را بررسی کن.
+
+</details>
+
+<details>
+<summary><b>بدون Codex هم می‌شود استفاده کرد؟</b></summary>
+
+بعضی محیط‌ها از بارگذاری بسته یا راهنماهای مستقل پشتیبانی می‌کنند. روش نصب به همان محیط بستگی دارد. پنکا فعلاً در فروشگاه عمومی پلاگین‌های ChatGPT عرضه نشده است.
+
+</details>
+
+<details>
+<summary><b>استفاده از پنکا رایگان است؟</b></summary>
+
+فعلاً بله. مجوز اجزای اختصاصی پنکا فقط برای استفاده است و اجازهٔ تغییر یا بازنشر نمی‌دهد. اجزای شخص ثالث مجوزهای خودشان را دارند.
+
+</details>
+
+<a name="releases"></a>
+
+## 📚 تاریخچهٔ نسخه‌ها
+
+<details>
+<summary><b>10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+
+### Penka 10.6.1
 
 آزمون مرورگر با سیاست امنیتی فعلی صفحه سازگار شد.
 
@@ -149,6 +197,11 @@ codex plugin list --json
 انتخاب تکراری راهنماها اصلاح شد. امکان تعیین سقف حجم متن، ثبت بازخورد تأییدشده در پروژه و بررسی بستهٔ انتشار اضافه شد. آزمایشگاه طراحی برای هشت سبک خروجی CSS می‌دهد.
 
 [Validation](plugins/penka/skills/penka-benchmark/VALIDATION-10.4.md)
+
+</details>
+
+<details>
+<summary><b>10.3.0 → 9.0.0</b></summary>
 
 ### Penka 10.3.0
 
@@ -182,9 +235,11 @@ codex plugin list --json
 
 [Liquid Glass · HTML](plugins/penka/skills/penka-design-collection/assets/clear-hybrid/Liquid-Glass-Day-Night.html) · [📖](plugins/penka/skills/penka-design-collection/assets/clear-hybrid/Liquid-Glass-Day-Night.md)
 
-### 🆕 تغییرات نسخه ۹.۰.۰
+### تغییرات نسخه ۹.۰.۰
 
 هویت و لوگوی پنکا، نام‌گذاری جدید اسکیل‌ها، ۲۰۳ اسکیل و مجموعه عمومی ۴۰ فایل فونت فارسی.
+
+</details>
 
 ### 📌 نکات مهم
 
@@ -194,8 +249,12 @@ codex plugin list --json
 
 اجزای اختصاصی پنکا برای استفاده ارائه می‌شوند و اجازه تغییر یا بازنشر آن‌ها داده نشده است. اجزای شخص ثالث تابع مجوزهای خودشان هستند. پشتیبانی از طریق [parsa.nanakar@gmail.com](mailto:parsa.nanakar@gmail.com).
 
-</details>
-
 </div>
 
-<p align="center"><a href="#top">↑ بازگشت به بالا</a></p>
+---
+
+<div align="center">
+
+<a href="#top">↑ بازگشت به بالا</a>　·　<a href="mailto:parsa.nanakar@gmail.com">پشتیبانی</a>　·　<a href="https://github.com/SoPenka/Penka">GitHub</a>
+
+</div>

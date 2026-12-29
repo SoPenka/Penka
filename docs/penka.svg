@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title">
+<title id="title">Penka • Codex • Design, engineering and verification</title>
+<defs>
+<linearGradient id="base" x2="1" y2=".32"><stop stop-color="#07091e"/><stop offset=".62" stop-color="#181343"/><stop offset="1" stop-color="#07162a"/></linearGradient>
+<linearGradient id="wire"><stop stop-color="#9c7dff"/><stop offset=".5" stop-color="#6749ff"/><stop offset="1" stop-color="#4debe1"/></linearGradient>
+<linearGradient id="mark" x2="0.35" y2="1"><stop stop-color="#508aff"/><stop offset=".65" stop-color="#7640ff"/><stop offset="1" stop-color="#a051ff"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#5a39ff" stop-opacity=".44"/><stop offset="1" stop-color="#4d29dc" stop-opacity="0"/></radialGradient>
+<pattern id="dot" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#aed6ff" opacity=".19"/></pattern>
+<clipPath id="crop"><rect width="1280" height="340" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#crop)">
+<rect width="1280" height="340" fill="url(#base)"/><ellipse cx="903" cy="160" rx="475" ry="325" fill="url(#halo)"/>
+<path d="M564 0h716v340H564z" fill="url(#dot)"/>
+<path d="M460 365 C707 460.0 780 -245 995 113.0 S1220 292 1380 2" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.28"/>
+<path d="M460 367 C707 449.5 780 -238 995 116.15 S1220 285 1380 9" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.31"/>
+<path d="M460 369 C707 439.0 780 -231 995 119.3 S1220 278 1380 16" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.33"/>
+<path d="M460 371 C707 428.5 780 -224 995 122.45 S1220 271 1380 23" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.35"/>
+<path d="M460 373 C707 418.0 780 -217 995 125.6 S1220 264 1380 30" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.38"/>
+<path d="M460 375 C707 407.5 780 -210 995 128.75 S1220 257 1380 37" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.40"/>
+<path d="M460 377 C707 397.0 780 -203 995 131.9 S1220 250 1380 44" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.43"/>
+<path d="M460 379 C707 386.5 780 -196 995 135.05 S1220 243 1380 51" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.45"/>
+<path d="M460 381 C707 376.0 780 -189 995 138.2 S1220 236 1380 58" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.47"/>
+<path d="M460 383 C707 365.5 780 -182 995 141.35 S1220 229 1380 65" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.49"/>
+<path d="M460 385 C707 355.0 780 -175 995 144.5 S1220 222 1380 72" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.51"/>
+<path d="M460 387 C707 344.5 780 -168 995 147.65 S1220 215 1380 79" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.52"/>
+<path d="M460 389 C707 334.0 780 -161 995 150.8 S1220 208 1380 86" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.54"/>
+<path d="M460 391 C707 323.5 780 -154 995 153.95 S1220 201 1380 93" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.55"/>
+<path d="M460 393 C707 313.0 780 -147 995 157.1 S1220 194 1380 100" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.57"/>
+<path d="M460 395 C707 302.5 780 -140 995 160.25 S1220 187 1380 107" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.58"/>
+<path d="M460 397 C707 292.0 780 -133 995 163.4 S1220 180 1380 114" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.58"/>
+<path d="M460 399 C707 281.5 780 -126 995 166.55 S1220 173 1380 121" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.59"/>
+<path d="M460 401 C707 271.0 780 -119 995 169.7 S1220 166 1380 128" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.60"/>
+<path d="M460 403 C707 260.5 780 -112 995 172.85 S1220 159 1380 135" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.60"/>
+<path d="M460 405 C707 250.0 780 -105 995 176.0 S1220 152 1380 142" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.60"/>
+<path d="M460 407 C707 239.5 780 -98 995 179.15 S1220 145 1380 149" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.60"/>
+<path d="M460 409 C707 229.0 780 -91 995 182.3 S1220 138 1380 156" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.60"/>
+<path d="M460 411 C707 218.5 780 -84 995 185.45 S1220 131 1380 163" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.59"/>
+<path d="M460 413 C707 208.0 780 -77 995 188.60000000000002 S1220 124 1380 170" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.58"/>
+<path d="M460 415 C707 197.5 780 -70 995 191.75 S1220 117 1380 177" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.58"/>
+<path d="M460 417 C707 187.0 780 -63 995 194.9 S1220 110 1380 184" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.57"/>
+<path d="M460 419 C707 176.5 780 -56 995 198.05 S1220 103 1380 191" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.55"/>
+<path d="M460 421 C707 166.0 780 -49 995 201.2 S1220 96 1380 198" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.54"/>
+<path d="M460 423 C707 155.5 780 -42 995 204.35000000000002 S1220 89 1380 205" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.52"/>
+<path d="M460 425 C707 145.0 780 -35 995 207.5 S1220 82 1380 212" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.51"/>
+<path d="M460 427 C707 134.5 780 -28 995 210.65 S1220 75 1380 219" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.49"/>
+<path d="M460 429 C707 124.0 780 -21 995 213.8 S1220 68 1380 226" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.47"/>
+<path d="M460 431 C707 113.5 780 -14 995 216.95 S1220 61 1380 233" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.45"/>
+<path d="M460 433 C707 103.0 780 -7 995 220.10000000000002 S1220 54 1380 240" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.43"/>
+<path d="M460 435 C707 92.5 780 0 995 223.25 S1220 47 1380 247" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.40"/>
+<path d="M460 437 C707 82.0 780 7 995 226.4 S1220 40 1380 254" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.38"/>
+<path d="M460 439 C707 71.5 780 14 995 229.55 S1220 33 1380 261" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.35"/>
+<path d="M460 441 C707 61.0 780 21 995 232.7 S1220 26 1380 268" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.33"/>
+<path d="M460 443 C707 50.5 780 28 995 235.85000000000002 S1220 19 1380 275" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.31"/>
+<path d="M460 445 C707 40.0 780 35 995 239.0 S1220 12 1380 282" fill="none" stroke="url(#wire)" stroke-width="1.5" opacity="0.28"/>
+
+<g transform="translate(68 85) scale(1.47)">
+<path d="M0 94 27 0h48C123 0 108 72 61 72H27L16 100Z M42 48h23C80 48 88 23 72 23H50Z" fill="url(#mark)" fill-rule="evenodd"/>
+<path d="M0 94 20 83 16 100Z" fill="#58f6e8"/><path d="M27 0h47Q104 0 103 34L82 44Q88 23 72 23H50L15 43Z" fill="#6472ff" opacity=".82"/>
+</g>
+<g fill="white" font-family="DejaVu Sans,Arial,sans-serif">
+<text x="238" y="215" font-size="118" font-weight="700" letter-spacing="-8">Penka</text>
+<text x="248" y="96" fill="#9decf4" font-family="monospace" font-size="20" letter-spacing="5">CODEX PLUGIN</text>
+<text x="73" y="290" font-family="monospace" fill="#c6c5ed" font-size="19" letter-spacing="3">DESIGN  /  BUILD  /  VERIFY</text>
+<g stroke="#b8b2ff" stroke-width="1.8" fill="none"><path d="M729 165 H842 Q866 165 866 141V115 Q866 92 890 92 H953 M842 165 Q866 165 866 190V221 Q866 244 890 244H953 M953 92H1035 Q1056 92 1056 115V143 Q1056 165 1079 165H1155 M953 244H1035 Q1056 244 1056 221V190 Q1056 165 1079 165"/></g>
+<g transform="translate(729 165)"><rect x="-42" y="-42" width="84" height="84" rx="23" fill="#0c1230" stroke="#a996ff" stroke-width="2"/><path d="M-16 -16H-2V-2H-16ZM3 -16H16V-2H3ZM-16 3H-2V16H-16ZM3 3H16V16H3Z" stroke="#a996ff" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/></g><g transform="translate(953 92)"><rect x="-42" y="-42" width="84" height="84" rx="23" fill="#0c1230" stroke="#c9b3ff" stroke-width="2"/><path d="M-10 -10L-21 0 -10 10M10 -10L21 0 10 10M4 -16L-4 16" stroke="#c9b3ff" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/></g><g transform="translate(953 244)"><rect x="-42" y="-42" width="84" height="84" rx="23" fill="#0c1230" stroke="#82eaff" stroke-width="2"/><path d="M-16 -10C-16 -20 16 -20 16 -10S-16 0 -16 -10V10C-16 20 16 20 16 10V-10M-16 0C-16 10 16 10 16 0" stroke="#82eaff" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/></g><g transform="translate(1155 165)"><rect x="-42" y="-42" width="84" height="84" rx="23" fill="#0c1230" stroke="#68ffdb" stroke-width="2"/><path d="M-16 0L-5 11 17 -12" stroke="#68ffdb" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/></g></g></g></svg>

@@ -1,90 +1,28 @@
 <a name="top"></a>
 <div align="center">
 
-[🇬🇧 English](README.en.md) · [🇮🇷 فارسی](README.fa.md) · **🇸🇦 العربية** · [🇷🇺 Русский](README.ru.md) · [🇨🇳 中文](README.zh.md)
+[🇬🇧 English](README.en.md)　[🇮🇷 فارسی](README.fa.md)　**🇸🇦 العربية**　[🇷🇺 Русский](README.ru.md)　[🇨🇳 中文](README.zh.md)
 
-<br>
-<img src="penka-logo.png" width="116" alt="Penka">
+<img src="docs/penka.svg" width="100%" alt="Penka · Codex · UI / API / QA">
 
-<h1>Penka</h1>
-<p dir="rtl"><strong>من تصميم الشاشة الأولى إلى اختبار آخر تعديل</strong></p>
-
-<img alt="Version 10.6.1" src="https://img.shields.io/badge/version-10.6.1-7558F5?style=for-the-badge">
-<img alt="270 skills" src="https://img.shields.io/badge/skills-270-00A9A5?style=for-the-badge">
-<img alt="40 ملف خط فارسي" src="https://img.shields.io/badge/%D9%85%D9%84%D9%81%20%D8%AE%D8%B7%20%D9%81%D8%A7%D8%B1%D8%B3%D9%8A-40-C85584?style=for-the-badge">
+<h1 dir="rtl">Penka لمستخدمي Codex · ٢٧٠ مهارة للبرمجة بالذكاء الاصطناعي</h1>
+<p dir="rtl">يساعد Penka مساعد البرمجة على تصميم الواجهات ومراجعة واجهات API وإعادة إنتاج الأخطاء واختبار التعديلات. ابدأ بمهمة في مشروعك أو جرّب أمثلة التعاون الفوري والأتمتة وقواعد البيانات محليًا.</p>
 
 [**⬇️ تنزيل الإصدار 10.6.1**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)　·　**مجاني حاليًا**
 
-[🧩 الإمكانات](#skills)　 [🛍️ معرض الأعمال](#vitrin)　 [💬 طلبات جاهزة](#examples)　 [🚀 البدء السريع](#start)
+<table><tr><td align="center" width="25%"><b><a href="docs/SKILLS.md">270</a></b><br><sub>مهارة</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-ui-lab/SKILL.md">8</a></b><br><sub>أنماط تصميم</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-blueprint/assets/starter/README.md">6</a></b><br><sub>تطبيقات تجريبية</sub></td><td align="center" width="25%"><b><a href="plugins/penka/skills/penka-typography-engineering/SKILL.md">40</a></b><br><sub>ملف خط فارسي</sub></td></tr></table>
+
+[التثبيت](#start)  ·  [المهارات](#skills)  ·  [المختبر المباشر](#live)  ·  [معرض الأعمال](#vitrin)  ·  [أمثلة للطلبات](#examples)  ·  [أسئلة شائعة](#faq)  ·  [سجل الإصدارات](#releases)
 
 </div>
 
----
-
 <div dir="rtl">
-
-تضم Penka مجموعة من ٢٧٠ أدلة متخصصة لمساعدات الذكاء الاصطناعي. تركّز كل مهارة على مهمة محددة. عند تحسين صفحة الدفع مثلاً، يمكنك مراجعة مسار الشراء، ثم تبسيط النموذج على الهاتف وكتابة اختبارات لحالات فشل الدفع.
-
-<a name="vitrin"></a>
-
-## 🛍️ معرض الأعمال · متجر Vitrin
-
-<a href="vitrin-ar-light.jpg"><img src="vitrin-ar-light.jpg" width="100%" alt="الرئيسية بالوضع الفاتح"></a>
-
-<table dir="rtl">
-<tr><td width="50%" align="center"><a href="vitrin-ar-dark.jpg"><img src="vitrin-ar-dark.jpg" width="100%" alt="الرئيسية بالوضع الداكن"></a><br><b>الرئيسية بالوضع الداكن</b></td><td width="50%" align="center"><a href="vitrin-ar-product.jpg"><img src="vitrin-ar-product.jpg" width="100%" alt="تفاصيل المنتج"></a><br><b>تفاصيل المنتج</b></td></tr>
-</table>
-
-قارن بطاقات المنتجات في الوضعين، ثم افتح صورة التفاصيل لترى كيف يظهر الوصف والمواصفات بجانب خيارات الشراء. اختر علمًا في الأعلى لمشاهدة الشاشات نفسها بلغة أخرى. المنتجات والطلبات وعمليات الدفع تجريبية.
-
-<a name="skills"></a>
-
-## 🧩 الإمكانات
-
-| مجال العمل | ما الذي يمكنك طلبه من Penka؟ |
-| :--- | :--- |
-| 🎨 **تصميم الواجهات** | حدّد موضع السعر وخيارات اللون وزر الشراء في صفحة المنتج، وصمّم حالتي التحميل ونفاد المخزون. |
-| 🧩 **تطوير الواجهات** | حوّل التصميم إلى مكونات React قابلة لإعادة الاستخدام، ووحّد الألوان والمسافات في CSS وراعِ تفضيلات تقليل الحركة. |
-| 🌐 **تعدد اللغات** | راجع عرض النص العربي مع الأرقام ورموز المنتجات، وتحقق من اتجاه الأسهم ومحاذاة الحقول عند تبديل اللغة. |
-| ⚙️ **الخادم والبيانات** | ضع أمثلة لطلبات إنشاء الطلبات وردود واجهة API، ووثّق أخطاء التحقق والعلاقة بين الطلب وبنوده. |
-| 🔌 **ووردبريس** | راجع صلاحيات الأدوار وتحقق من أثر تعديل الإضافة على حسابات المستخدمين الآخرين. |
-| 🧪 **الاختبار وتصحيح الأخطاء** | أعد إنتاج المشكلة وتتبّع سببها في الشيفرة واكتب اختبارًا يفشل قبل الإصلاح وينجح بعده. |
-| 📦 **إعداد الإصدار** | لخّص التغييرات وراجع التبعيات ووثّق خطوات النشر والعودة إلى الإصدار السابق. |
-
-<a name="examples"></a>
-
-## 💬 طلبات جاهزة
-
-أرفق الملفات المعنية وقيود المشروع وحدد كيف ستتحقق من النتيجة.
-
-<details open>
-<summary><b>🎨 تحسين العرض على الهاتف</b></summary>
-
-> راجع صفحة المنتج بعرض ٣٦٠ بكسل. حافظ على ألوان العلامة التجارية وحسّن وضوح السعر وزر الشراء. امنع التمرير الأفقي عند عرض اسم طويل واعرض النتيجة في الوضعين.
-
-</details>
-
-<details>
-<summary><b>🛒 مشكلة في السلة</b></summary>
-
-> عند النقر مرتين بسرعة يُضاف المنتج مرتين. أعد إنتاج المشكلة وتتبّع الطلب حتى واجهة API وأضف اختبارات للنقر المتكرر وانقطاع الاتصال.
-
-</details>
-
-<details>
-<summary><b>🔎 مراجعة قبل النشر</b></summary>
-
-> اختبر التسجيل بالعربية والإنجليزية باستخدام لوحة المفاتيح فقط. اذكر خطورة كل مشكلة وخطوات تكرارها والحل المقترح. افصل الاختبارات التي تعذّر تنفيذها.
-
-</details>
 
 <a name="start"></a>
 
-## 🚀 البدء السريع
+## 🚀 تثبيت Penka من GitHub
 
-### التثبيت من GitHub باستخدام Codex CLI
-
-تحتاج إلى Git وإصدار من Codex CLI يدعم `codex plugin marketplace`. نفّذ الأوامر في الطرفية دون فك ضغط ملف ZIP.
+تحتاج إلى Git وإصدار يدعم الإضافات من Codex CLI. استخدمنا هذه الأوامر لتثبيت الإصدار 10.6.1 وتفعيله في ملف تعريف جديد باستخدام Codex CLI 0.172.0-alpha.2.
 
 <div dir="ltr">
 
@@ -97,6 +35,9 @@ codex plugin list --json
 </div>
 
 تحقّق من ظهور `parsa-dev-studio@penka-public` ضمن `installed` بالإصدار `10.6.1` والحالة `enabled: true`. اسم العرض هو Penka.
+
+<details>
+<summary><b>📦 التحديث والتحقق وتنزيل ملف ZIP</b></summary>
 
 **تحديث الفهرس وإعادة التثبيت منه**
 
@@ -119,14 +60,121 @@ codex plugin list --json
 3. اشرح المشروع والقيود والنتيجة المطلوبة وحدد المهارات المناسبة عند توفر الخيار.
 4. راجع التغييرات وشغّل اختبارات المشروع قبل النشر.
 
-> ℹ️ نزّل ملف ZIP. يعتمد التثبيت على دعم بيئة الذكاء الاصطناعي لحزم الإضافات أو المهارات. لم يُقدّم الإصدار العام لمتجر ChatGPT أو يُعتمد فيه بعد.
+<div dir="ltr">
 
----
+SHA-256 · Penka-10.6.1-Public.zip
+
+~~~text
+6e0404e760cceb8f8f2782fc9fa0e3617c53c501070d7fb860f98edbbf111418
+~~~
+
+</div>
+
+</details>
+
+بعد التثبيت اختر Penka في بيئة العمل واطلب منه تنفيذ مهمة محددة.
+
+> حدّث المخزون في لوحة التحكم فورًا واحفظ التغييرات غير المرسلة عند انقطاع الشبكة. اختبر تعديل المنتج نفسه بحسابين واعرض طريقة حل التعارض.
+
+<a name="skills"></a>
+
+## 🧩 اختر المهارة المناسبة لمشروعك
+
+يفتح كل رابط دليلاً أو مثالاً قابلاً للتشغيل. تقترح أداة اختيار الوضع مجموعة محدودة من الأدلة المرتبطة بطلبك.
+
+| الأدلة | الاستخدام |
+| --- | --- |
+| 🔍 **تشخيص المشروع** | افحص بنية المشروع وأدواته، ثم أعد إنتاج المشكلة في نسخة معزولة واختبر الإصلاح.<br>[Doctor](plugins/penka/skills/penka-doctor/SKILL.md) · [AutoFix](plugins/penka/skills/penka-autofix/SKILL.md) · [Modes](plugins/penka/skills/penka-modes/SKILL.md) |
+| 🎨 **تصميم الواجهات وإمكانية الوصول** | قارن ثمانية أنماط وصدّر متغيرات CSS واختبر تخطيط الهاتف في الوضعين الفاتح والداكن وباتجاهي الكتابة.<br>[UI Lab](plugins/penka/skills/penka-ui-lab/SKILL.md) · [Liquid Glass](plugins/penka/skills/penka-design-collection/SKILL.md) · [RTL](plugins/penka/skills/penka-persian-rtl-advanced/SKILL.md) |
+| 💻 **تطوير الويب والهاتف** | اربط صفحات React أو Next.js بواجهة API وراجع صلاحيات WordPress وخطط للعمل دون اتصال.<br>[React](plugins/penka/skills/react-expert/SKILL.md) · [WordPress](plugins/penka/skills/wordpress-pro/SKILL.md) · [Mobile](plugins/penka/skills/penka-mobile-desktop/SKILL.md) |
+| 🗄️ **قواعد البيانات** | صمّم العلاقات بين الجداول وافحص SQLite وراجع فهارس PostgreSQL واختبر استعادة النسخ الاحتياطية.<br>[SQLite](plugins/penka/skills/penka-database/SKILL.md) · [PostgreSQL](plugins/penka/skills/postgres-pro/SKILL.md) · [Redis](plugins/penka/skills/penka-redis-core/SKILL.md) |
+| 🛡️ **أمن البرمجيات** | راجع صلاحيات الأدوار وانتهاء الجلسات وحفظ المفاتيح واعتماديات المشروع قبل النشر.<br>[Access](plugins/penka/skills/penka-access-control-security/SKILL.md) · [Sessions](plugins/penka/skills/penka-session-guardian/SKILL.md) · [Review](plugins/penka/skills/penka-secure-code-review/SKILL.md) |
+| ⚡ **البيانات والأتمتة** | قارن ملفات CSV واكتشف المعرّفات المكررة في الجداول واختبر مسارات n8n ببيانات تجريبية.<br>[Data Studio](plugins/penka/skills/penka-data-studio/SKILL.md) · [n8n](plugins/penka/skills/using-n8n-skills-official/SKILL.md) · [Automation](plugins/penka/skills/penka-automation-lab/SKILL.md) |
+| 🧪 **الاختبارات والإصدارات** | قارن لقطات الشاشة واختبر عودة الأخطاء السابقة وراجع نتائج الاختبار وخطة الرجوع إلى الإصدار السابق.<br>[Visual QA](plugins/penka/skills/penka-visual-qa/SKILL.md) · [Inspector](plugins/penka/skills/penka-inspector/SKILL.md) · [Benchmark](plugins/penka/skills/penka-benchmark/SKILL.md) |
+
+**[🗂️ تصفح دليل المهارات الكامل](docs/SKILLS.md)**
+
+<a name="live"></a>
+
+## ⚡ التعاون الفوري باستخدام WebSocket وSSE
+
+افتح جدولاً مشتركًا في ملفين للمتصفح. عدّل الخلية نفسها مع الاتصال وبدونه، ثم اختر القيمة التي تريد حفظها. غيّر صلاحيات زميلك أثناء العمل. يشمل المختبر طابورًا دائمًا وسجل التعديلات ومثالاً منفصلاً لدمج النصوص عبر Yjs.
+
+[تشغيل المثال](plugins/penka/skills/penka-realtime-engineering/lab/README.md) · [دليل الاتصال](plugins/penka/skills/penka-realtime-engineering/INTEGRATION.md) · [نتائج الاختبارات](plugins/penka/skills/penka-realtime-engineering/VALIDATION.md)
+
+> **اختبار محلي**<br>
+> تلقّت 1000 وصلة WebSocket تحديثًا واحدًا عبر عمليتين على جهاز واحد. وصل التحديث إلى 95٪ منها خلال 256.83 مللي ثانية. تتطلب بيئة الإنتاج اختبارًا مستقلاً.
+
+<a name="vitrin"></a>
+
+## 🛍️ Vitrin · متجر متعدد اللغات
+
+قارن الصفحة الرئيسية في الوضعين وافتح تفاصيل المنتج. اختر لغة من أعلى الصفحة لتغيير الصور. الطلبات والمدفوعات تجريبية.
+
+<a href="vitrin-ar-light.jpg"><img src="vitrin-ar-light.jpg" alt="Vitrin · المتجر في الوضع الفاتح" width="100%"></a>
+
+<table><tr><td width="50%" align="center"><a href="vitrin-ar-dark.jpg"><img src="vitrin-ar-dark.jpg" alt="Vitrin · المتجر في الوضع الداكن" width="100%"></a><br><sub>المتجر في الوضع الداكن</sub></td><td width="50%" align="center"><a href="vitrin-ar-product.jpg"><img src="vitrin-ar-product.jpg" alt="Vitrin · تفاصيل المنتج ومواصفاته" width="100%"></a><br><sub>تفاصيل المنتج ومواصفاته</sub></td></tr></table>
+
+<a name="examples"></a>
+
+## 💬 طلبات جاهزة للتجربة
+
+أرفق الملفات المعنية وقيود المشروع وحدد كيف ستتحقق من النتيجة.
 
 <details>
-<summary><b>📋 تفاصيل الإصدار والتراخيص</b></summary>
+<summary><b>🎨 تحسين العرض على الهاتف</b></summary>
 
-### 🆕 Penka 10.6.1
+> راجع صفحة المنتج بعرض ٣٦٠ بكسل. حافظ على ألوان العلامة التجارية وحسّن وضوح السعر وزر الشراء. امنع التمرير الأفقي عند عرض اسم طويل واعرض النتيجة في الوضعين.
+
+</details>
+
+<details>
+<summary><b>🛒 مشكلة في السلة</b></summary>
+
+> عند النقر مرتين بسرعة يُضاف المنتج مرتين. أعد إنتاج المشكلة وتتبّع الطلب حتى واجهة API وأضف اختبارات للنقر المتكرر وانقطاع الاتصال.
+
+</details>
+
+<details>
+<summary><b>🔎 مراجعة قبل النشر</b></summary>
+
+> اختبر التسجيل بالعربية والإنجليزية باستخدام لوحة المفاتيح فقط. اذكر خطورة كل مشكلة وخطوات تكرارها والحل المقترح. افصل الاختبارات التي تعذّر تنفيذها.
+
+</details>
+
+<a name="faq"></a>
+
+## 💡 أسئلة شائعة
+
+<details>
+<summary><b>هل يشمل Penka نموذج ذكاء اصطناعي؟</b></summary>
+
+توفر بيئة التشغيل النموذج والأدوات والصلاحيات. يوفر Penka أدلة وبرامج نصية وأمثلة. راجع الكود قبل تشغيله.
+
+</details>
+
+<details>
+<summary><b>هل يعمل دون Codex؟</b></summary>
+
+تدعم بعض البيئات تحميل الحزمة أو الأدلة بشكل منفصل. اتبع تعليمات بيئتك. لم يُنشر Penka في متجر إضافات ChatGPT العام حتى الآن.
+
+</details>
+
+<details>
+<summary><b>هل الاستخدام مجاني؟</b></summary>
+
+الاستخدام مجاني حاليًا. لا يسمح ترخيص مكونات Penka الأصلية بتعديلها أو إعادة توزيعها. تحتفظ مكونات الجهات الخارجية بتراخيصها الخاصة.
+
+</details>
+
+<a name="releases"></a>
+
+## 📚 سجل الإصدارات
+
+<details>
+<summary><b>10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+
+### Penka 10.6.1
 
 تحديث اختبار المتصفح ليتوافق مع سياسة أمان المحتوى.
 
@@ -149,6 +197,11 @@ codex plugin list --json
 توجيه بلا تكرار مع حد اختياري لحجم الأدلة وملاحظات محلية معتمدة وفحوص الإصدار. يصدّر مختبر الواجهات متغيرات CSS لثمانية أنماط.
 
 [Validation](plugins/penka/skills/penka-benchmark/VALIDATION-10.4.md)
+
+</details>
+
+<details>
+<summary><b>10.3.0 → 9.0.0</b></summary>
 
 ### Penka 10.3.0
 
@@ -182,9 +235,11 @@ codex plugin list --json
 
 [Liquid Glass · HTML](plugins/penka/skills/penka-design-collection/assets/clear-hybrid/Liquid-Glass-Day-Night.html) · [📖](plugins/penka/skills/penka-design-collection/assets/clear-hybrid/Liquid-Glass-Day-Night.md)
 
-### 🆕 ملاحظات الإصدار 9.0.0
+### ملاحظات الإصدار 9.0.0
 
 هوية وشعار Penka وأسماء المهارات الجديدة و٢٠٣ مهارات ومجموعة عامة تضم ٤٠ ملف خط فارسي.
+
+</details>
 
 ### 📌 ملاحظات مهمة
 
@@ -194,8 +249,12 @@ codex plugin list --json
 
 تُتاح المواد الأصلية للاستخدام دون إذن بالتعديل أو إعادة التوزيع. تخضع مكونات الجهات الأخرى لتراخيصها الخاصة. الدعم عبر [parsa.nanakar@gmail.com](mailto:parsa.nanakar@gmail.com).
 
-</details>
-
 </div>
 
-<p align="center"><a href="#top">↑ العودة إلى الأعلى</a></p>
+---
+
+<div align="center">
+
+<a href="#top">↑ العودة للأعلى</a>　·　<a href="mailto:parsa.nanakar@gmail.com">الدعم</a>　·　<a href="https://github.com/SoPenka/Penka">GitHub</a>
+
+</div>
