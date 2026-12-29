@@ -1,7 +1,7 @@
 import os,secrets,asyncio,socket,tempfile
 from pathlib import Path
 from aiohttp import web
-from playwright.async_api import async_playwright
+from playwright.async_api import async_playwright,expect
 from board import Board
 
 async def main():
@@ -26,7 +26,7 @@ async def main():
                     await p.goto(board.origin)
                     await p.fill('#code',keys[name])
                     await p.click('#login button')
-                    await p.wait_for_function("statusText=>document.querySelector('#status').textContent.includes(statusText)",arg='SSE' if sse else 'WebSocket')
+                    await expect(p.locator('#status')).to_contain_text('SSE' if sse else 'WebSocket')
                     return p
                 a=await login('owner')
                 b=await login('editor',True)
@@ -37,7 +37,7 @@ async def main():
                     await page.fill('#A1',value)
                     await page.press('#A1','Enter')
                 async def read(page,value):
-                    await page.wait_for_function("v=>document.querySelector('#A1').value===v",arg=value)
+                    await expect(page.locator('#A1')).to_have_value(value)
                 await edit(a,'first')
                 await read(b,'first')
                 await read(tab,'first')
@@ -55,10 +55,11 @@ async def main():
                 await read(a,'mine')
                 await a.select_option('#role','read')
                 await a.click('#change')
-                await b.wait_for_function("document.querySelector('#A1').readOnly && !document.querySelector('label[data-pending]')")
+                await expect(b.locator('#A1')).not_to_be_editable()
+                await expect(b.locator('label[data-pending]')).to_have_count(0)
                 await a.select_option('#role','write')
                 await a.click('#change')
-                await b.wait_for_function("!document.querySelector('#A1').readOnly")
+                await expect(b.locator('#A1')).to_be_editable()
                 await a.select_option('#role','off')
                 await a.click('#change')
                 await b.wait_for_selector('#login',timeout=12000)
