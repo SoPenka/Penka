@@ -15,3 +15,5 @@ Pass --project DIR to consider project manifests. guide_bytes counts selected gu
 Auto mode is the default. Explicit mode overrides keyword selection. Replan when new evidence changes scope.
 
 Use --bytes N for a soft UTF-8 guide budget. Keep the primary and risk checks visible. Review deferred items separately. Never silently omit a required check to fit the budget.
+
+For mixed design and alignment work use a focused layout pass before visual comparison. Always review deferred risks. The byte limit is advisory and includes the engineering guide. Explicit requests and required checks may exceed it.

@@ -24,3 +24,5 @@ For relevant tool discovery, execution, authorized setup and alternatives, follo
 For workflow automation, n8n, Make, Zapier or Node-RED choose [workflow automation](../penka-workflow-automation/SKILL.md) and relevant platform-specific skills. Verify actual tools and capabilities before use.
 
 Use the adjacent mode planner for optional byte limits. Treat repeated matches as one skill. Preserve deferred risks even if a specialist fills the first slot.
+
+Prioritize explicit skill IDs. For alignment, breakpoint and reflow work start with penka-responsive-inspector. Open penka-visual-qa when measuring rendered results. Keep permission and data risks in scope even when a byte budget defers checks.

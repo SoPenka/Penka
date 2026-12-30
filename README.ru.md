@@ -12,9 +12,9 @@
 <h1 dir="ltr">Penka для Codex · 270 навыков для ИИ-ассистентов</h1>
 <p dir="ltr">Penka помогает ИИ-ассистенту проектировать интерфейсы, проверять API, воспроизводить ошибки и тестировать исправления. Начните с задачи в своём репозитории или запустите локальные примеры совместной работы, автоматизации и работы с базами данных.</p>
 
-<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip"><img width="48%" src="docs/prism/ru4.svg" alt="⬇️ Скачать версию 10.6.1"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/ru5.svg" alt="270 · Penka"></a>
+<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip"><img width="48%" src="docs/prism/ru4.svg" alt="⬇️ Скачать версию 10.7.0"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/ru5.svg" alt="270 · Penka"></a>
 
-[**⬇️ Скачать версию 10.6.1**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)　·　**Пока бесплатно**
+[**⬇️ Скачать версию 10.7.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)　·　**Пока бесплатно**
 
 [Установка](#start)  ·  [Навыки](#skills)  ·  [Лаборатория](#live)  ·  [Галерея](#vitrin)  ·  [Запросы](#examples)  ·  [Вопросы](#faq)  ·  [История версий](#releases)
 
@@ -28,7 +28,7 @@
 
 ## 🚀 Установка Penka из GitHub
 
-Понадобятся Git и версия Codex CLI с поддержкой плагинов. Этими командами мы установили и включили версию 10.6.1 в чистом профиле Codex CLI 0.172.0-alpha.2.
+Понадобятся Git и версия Codex CLI с поддержкой плагинов. Этими командами мы установили и включили версию 10.7.0 в чистом профиле Codex CLI 0.172.0-alpha.2.
 
 <div dir="ltr">
 
@@ -40,7 +40,7 @@ codex plugin list --json
 
 </div>
 
-В разделе `installed` найдите `parsa-dev-studio@penka-public` с версией `10.6.1` и флагом `enabled: true`. В интерфейсе плагин называется Penka.
+В разделе `installed` найдите `parsa-dev-studio@penka-public` с версией `10.7.0` и флагом `enabled: true`. В интерфейсе плагин называется Penka.
 
 <details>
 <summary><b>📦 Обновление, проверка и загрузка ZIP</b></summary>
@@ -59,7 +59,7 @@ codex plugin list --json
 
 ### ZIP для ручной установки в других совместимых средах
 
-[**⬇️ Скачать версию 10.6.1**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)
+[**⬇️ Скачать версию 10.7.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)
 
 1. Скачайте и распакуйте архив.
 2. Используйте совместимую среду с поддержкой навыков и следуйте её инструкциям.
@@ -68,10 +68,10 @@ codex plugin list --json
 
 <div dir="ltr">
 
-SHA-256 · Penka-10.6.1-Public.zip
+SHA-256 · Penka-10.7.0-Public.zip
 
 ~~~text
-6e0404e760cceb8f8f2782fc9fa0e3617c53c501070d7fb860f98edbbf111418
+37bed9c9340c60bdc0ae0c7bfe13e805a72d4132a1a99e758ed3f5b59cfae4d3
 ~~~
 
 </div>
@@ -218,7 +218,11 @@ SHA-256 · Penka-10.6.1-Public.zip
 ## <img src="docs/prism/i6.svg" width="32" alt=""> История версий
 
 <details>
-<summary><b>10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+<summary><b>10.7.0 · 10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+
+### Penka 10.7.0
+
+Проверка выравнивания, интервалов и обрезки на разных экранах. Прямой выбор навыков по имени и приоритет адаптивной вёрстки. В браузере проверено 36 локальных сценариев для обоих направлений письма.
 
 ### Penka 10.6.1
 

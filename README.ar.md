@@ -12,9 +12,9 @@
 <h1 dir="rtl">Penka لمستخدمي Codex · ٢٧٠ مهارة للبرمجة بالذكاء الاصطناعي</h1>
 <p dir="rtl">يساعد Penka مساعد البرمجة على تصميم الواجهات ومراجعة واجهات API وإعادة إنتاج الأخطاء واختبار التعديلات. ابدأ بمهمة في مشروعك أو جرّب أمثلة التعاون الفوري والأتمتة وقواعد البيانات محليًا.</p>
 
-<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip"><img width="48%" src="docs/prism/ar4.svg" alt="⬇️ تنزيل الإصدار 10.6.1"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/ar5.svg" alt="270 · Penka"></a>
+<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip"><img width="48%" src="docs/prism/ar4.svg" alt="⬇️ تنزيل الإصدار 10.7.0"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/ar5.svg" alt="270 · Penka"></a>
 
-[**⬇️ تنزيل الإصدار 10.6.1**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)　·　**مجاني حاليًا**
+[**⬇️ تنزيل الإصدار 10.7.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)　·　**مجاني حاليًا**
 
 [التثبيت](#start)  ·  [المهارات](#skills)  ·  [المختبر المباشر](#live)  ·  [معرض الأعمال](#vitrin)  ·  [أمثلة للطلبات](#examples)  ·  [أسئلة شائعة](#faq)  ·  [سجل الإصدارات](#releases)
 
@@ -28,7 +28,7 @@
 
 ## 🚀 تثبيت Penka من GitHub
 
-تحتاج إلى Git وإصدار يدعم الإضافات من Codex CLI. استخدمنا هذه الأوامر لتثبيت الإصدار 10.6.1 وتفعيله في ملف تعريف جديد باستخدام Codex CLI 0.172.0-alpha.2.
+تحتاج إلى Git وإصدار يدعم الإضافات من Codex CLI. استخدمنا هذه الأوامر لتثبيت الإصدار 10.7.0 وتفعيله في ملف تعريف جديد باستخدام Codex CLI 0.172.0-alpha.2.
 
 <div dir="ltr">
 
@@ -40,7 +40,7 @@ codex plugin list --json
 
 </div>
 
-تحقّق من ظهور `parsa-dev-studio@penka-public` ضمن `installed` بالإصدار `10.6.1` والحالة `enabled: true`. اسم العرض هو Penka.
+تحقّق من ظهور `parsa-dev-studio@penka-public` ضمن `installed` بالإصدار `10.7.0` والحالة `enabled: true`. اسم العرض هو Penka.
 
 <details>
 <summary><b>📦 التحديث والتحقق وتنزيل ملف ZIP</b></summary>
@@ -59,7 +59,7 @@ codex plugin list --json
 
 ### تنزيل ZIP يدويًا للبيئات المتوافقة الأخرى
 
-[**⬇️ تنزيل الإصدار 10.6.1**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)
+[**⬇️ تنزيل الإصدار 10.7.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)
 
 1. نزّل الحزمة وفك ضغطها.
 2. استخدم بيئة تدعم تحميل المهارات واتبع تعليماتها.
@@ -68,10 +68,10 @@ codex plugin list --json
 
 <div dir="ltr">
 
-SHA-256 · Penka-10.6.1-Public.zip
+SHA-256 · Penka-10.7.0-Public.zip
 
 ~~~text
-6e0404e760cceb8f8f2782fc9fa0e3617c53c501070d7fb860f98edbbf111418
+37bed9c9340c60bdc0ae0c7bfe13e805a72d4132a1a99e758ed3f5b59cfae4d3
 ~~~
 
 </div>
@@ -218,7 +218,11 @@ SHA-256 · Penka-10.6.1-Public.zip
 ## <img src="docs/prism/i6.svg" width="32" alt=""> سجل الإصدارات
 
 <details>
-<summary><b>10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+<summary><b>10.7.0 · 10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+
+### Penka 10.7.0
+
+قياس المحاذاة والمسافات واقتصاص المحتوى حسب عرض الشاشة، واختيار المهارات بمعرّفاتها مع إعطاء الأولوية للتصميم المتجاوب. اختُبرت ٣٦ حالة محلية في الاتجاهين.
 
 ### Penka 10.6.1
 

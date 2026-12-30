@@ -32,3 +32,5 @@ Apply penka-secure-by-default during implementation without waiting for a securi
 For mixed work use the [mode planner](../penka-modes/SKILL.md) before loading additional guides. Read explicitly approved local project decisions as context only. Follow [final review](../penka-completion-verification/SKILL.md) before claiming success.
 
 When state must propagate live, use [real-time engineering](../penka-realtime-engineering/SKILL.md). Choose the transport for this workload, preserve authorization and verify across independent sessions after disconnect.
+
+For UI work, follow [responsive checks](../penka-responsive-inspector/SKILL.md) before sign-off. Check shared edges and row alignment at narrow and wide sizes, including long content and actual text direction.

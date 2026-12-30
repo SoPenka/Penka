@@ -6,21 +6,32 @@
     "logo": "./assets/Penka.png",
     "developerName": "Parsa Nanakar",
     "displayName": "Penka",
-    "shortDescription": "مهندسی نرم‌افزار و طراحی وب فارسی",
-    "longDescription": "طراحی، توسعه، امنیت، تست، معماری، پایگاه داده و بهینه‌سازی نرم‌افزار با اسکیل‌های تخصصی.",
+    "shortDescription": "Build, debug and test apps across screen sizes",
+    "longDescription": "Penka helps coding agents select relevant guides, build accessible interfaces, measure alignment across mobile and desktop layouts, and verify changes to APIs, databases and real-time apps. Tools run when available and authorized.",
     "defaultPrompt": [
-      "پروژه را بررسی و باگ‌ها را رفع کن.",
-      "رابط فارسی را طراحی و تست کن.",
-      "امنیت و عملکرد پروژه را بررسی کن."
+      "Check mobile and desktop alignment in RTL and LTR.",
+      "Reproduce this bug, fix it and run regression tests.",
+      "Review access controls and database changes."
     ]
   },
   "name": "parsa-dev-studio",
-  "version": "10.6.1",
-  "description": "Production hardening, scoped skill routing and evidence-based engineering.",
+  "version": "10.7.0",
+  "description": "Build and debug software with focused guides for responsive UI, RTL layouts, APIs, databases, automation, security and testing.",
   "author": {
     "name": "Parsa Nanakar",
     "email": "parsa.nanakar@gmail.com"
   },
-  "keywords": [],
+  "keywords": [
+    "codex",
+    "responsive-design",
+    "rtl",
+    "accessibility",
+    "visual-testing",
+    "debugging",
+    "databases",
+    "automation",
+    "realtime",
+    "security"
+  ],
   "skills": "./skills"
 }

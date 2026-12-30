@@ -19,3 +19,5 @@ Use distinct fresh directories. Run node scripts/capture.cjs config.json BEFORE 
 For comparisons add maxChangedRatio between 0 and 1. Review diff PNG highlights and report.json. Strict mode blocks overflow or candidate overlaps. Confirm intentional changes manually.
 
 Set locale, theme (dark or light), click (an ordered array of reviewed, non-mutating selectors) and ready (a visible selector) per page. Use unique names for states. Review same-origin link candidates in the private report and add authorized routes explicitly. No automatic navigation to unknown paths.
+
+For measurable edge, center, size, gap and clipping assertions see [geometry rules](../penka-responsive-inspector/SKILL.md). Review geometryChecks per viewport. Zero active rules means alignment was not tested.

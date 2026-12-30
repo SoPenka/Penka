@@ -12,9 +12,9 @@
 <h1 dir="ltr">Penka for Codex · 270 AI coding skills</h1>
 <p dir="ltr">Penka helps coding agents design interfaces, review APIs, debug software and test changes. Start with a task in your own repository or explore the local demos for real-time collaboration, automation and database work.</p>
 
-<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip"><img width="48%" src="docs/prism/en4.svg" alt="⬇️ Download version 10.6.1"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/en5.svg" alt="270 · Penka"></a>
+<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip"><img width="48%" src="docs/prism/en4.svg" alt="⬇️ Download version 10.7.0"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/en5.svg" alt="270 · Penka"></a>
 
-[**⬇️ Download version 10.6.1**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)　·　**Free for now**
+[**⬇️ Download version 10.7.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)　·　**Free for now**
 
 [Install](#start)  ·  [Explore skills](#skills)  ·  [Live lab](#live)  ·  [Showcase](#vitrin)  ·  [Prompts](#examples)  ·  [FAQ](#faq)  ·  [Release history](#releases)
 
@@ -28,7 +28,7 @@
 
 ## 🚀 Install Penka from GitHub
 
-Use Git and a Codex CLI that supports plugins. These commands installed and enabled version 10.6.1 in a clean profile with Codex CLI 0.172.0-alpha.2.
+Use Git and a Codex CLI that supports plugins. These commands installed and enabled version 10.7.0 in a clean profile with Codex CLI 0.172.0-alpha.2.
 
 <div dir="ltr">
 
@@ -40,7 +40,7 @@ codex plugin list --json
 
 </div>
 
-Check `installed` for `parsa-dev-studio@penka-public`, version `10.6.1` and `enabled: true`. Penka is the display name.
+Check `installed` for `parsa-dev-studio@penka-public`, version `10.7.0` and `enabled: true`. Penka is the display name.
 
 <details>
 <summary><b>📦 Update, verify or download the ZIP</b></summary>
@@ -59,7 +59,7 @@ codex plugin list --json
 
 ### Manual ZIP download · other compatible hosts
 
-[**⬇️ Download version 10.6.1**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)
+[**⬇️ Download version 10.7.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)
 
 1. Download and extract the package.
 2. Use a compatible host that supports loading plugin skills and follow its instructions.
@@ -68,10 +68,10 @@ codex plugin list --json
 
 <div dir="ltr">
 
-SHA-256 · Penka-10.6.1-Public.zip
+SHA-256 · Penka-10.7.0-Public.zip
 
 ~~~text
-6e0404e760cceb8f8f2782fc9fa0e3617c53c501070d7fb860f98edbbf111418
+37bed9c9340c60bdc0ae0c7bfe13e805a72d4132a1a99e758ed3f5b59cfae4d3
 ~~~
 
 </div>
@@ -218,7 +218,11 @@ Penka is currently free to use. Original Penka material may not be modified or r
 ## <img src="docs/prism/i6.svg" width="32" alt=""> Release history
 
 <details>
-<summary><b>10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+<summary><b>10.7.0 · 10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+
+### Penka 10.7.0
+
+Measure alignment, spacing and clipping at selected screen widths. Route explicit skill IDs directly and prioritize responsive layout checks. Tested on 36 local browser fixtures in both directions.
 
 ### Penka 10.6.1
 

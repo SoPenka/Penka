@@ -66,7 +66,7 @@ RULES = [
  ("web-artifacts-builder",86,r"مینی ?اپ|mini app|web artifact"),
  ("ui-ux-pro-max",85,r"پالت رنگ|color palette|font pairing|ترکیب فونت"),
  ("ui-animation",83,r"انیمیشن|transition|animation|موشن"),
- ("penka-responsive-inspector",84,r"تراز بندی|هم پوشانی|ریسپانسیو|واکنش گرا|responsive|بیرون می زنه"),
+ ("penka-responsive-inspector",109,r"تراز ?بندی|هم ?تراز|خط تراز|تراز (?:کارت|دکمه|جدول|ستون|متن)|هم ?پوشانی|ریسپانسیو|واکنش ?گرا|بیرون می ?زنه|اسکرول افقی|فاصله بین کارت|\b(?:responsive|misaligned|misalignment|alignment|overlapping|horizontal overflow|mobile layout|breakpoints?)\b|محاذاة|متجاوب|выравнив|адаптивн|响应式|对齐"),
  ("penka-visual-regression",85,r"visual regression|مقایسه اسکرین|مقایسه تصویر"),
 
  ("wordpress-pro", 86, 'wordpress|وردپرس|woocommerce|ووکامرس'),
@@ -199,16 +199,29 @@ def inspect_project(folder):
 
 def explain(task, limit=3, project=None, *, priority=None, budget=None):
     if not 1 <= limit <= 5: raise ValueError("limit must be 1..5")
+    raw = task.casefold()
     task = normalize(task)
     matches = [(s,p,re.search(rx,task)) for s,p,rx in RULES]
     ranked=[(s,p,m.group()) for s,p,m in matches if m]
+    # Exact skill identifiers take precedence over broad keyword matches.
+    root=Path(__file__).resolve().parents[2]
+    named=set()
+    for name in re.findall(r'(?<![\w-])[a-z][a-z0-9]*(?:-[a-z0-9]+)+(?![\w-])',raw):
+        if name!="penka-engineering" and len(name)<=64 and (root/name/"SKILL.md").is_file():
+            named.add(name)
+            ranked.append((name,220,name))
+    if raw.strip().startswith("skill "):
+        name=raw.strip()[6:].strip()
+        if re.fullmatch(r"[a-z0-9-]{1,64}",name) and name!="penka-engineering" and (root/name/"SKILL.md").is_file():
+            named.add(name)
+            ranked.append((name,220,name))
     profile=inspect_project(project) if project is not None else None
     explicit={s for s,_,_ in ranked}
     if profile:
         for name,proof in profile["evidence"].items():
             if name not in explicit:ranked.append((name,58 if name=="playwright-expert" else 60,proof[0]))
     ranked.sort(key=lambda x:-x[1])
-    if priority:
+    if priority and not any(score>=200 for _,score,_ in ranked):
         ranked.insert(0,next((item for item in ranked if item[0]==priority),(priority,120,'mode')))
     unique={}
     for item in ranked:unique.setdefault(item[0],item)
@@ -216,7 +229,7 @@ def explain(task, limit=3, project=None, *, priority=None, budget=None):
     matched={s for s,_,_ in ranked}; covered={}
     for s,_,_ in ranked:
         for generic in COVERS.get(s,()):
-            if generic in matched and generic not in RISK and (s in explicit or generic not in explicit):
+            if generic not in named and generic in matched and generic not in RISK and (s in explicit or generic not in explicit):
                 covered.setdefault(generic,s)
     # Do not let a suppressed specialist suppress a useful unrelated skill.
     covered={k:v for k,v in covered.items() if v not in covered}
@@ -234,7 +247,7 @@ def explain(task, limit=3, project=None, *, priority=None, budget=None):
             continue
         if budget is not None:
             size=(root/name/"SKILL.md").stat().st_size
-            if selected and used+size>budget and name not in RISK:
+            if selected and used+size>budget and name not in RISK and name not in named:
                 deferred.append(name)
                 continue
             used+=size

@@ -18,12 +18,14 @@ def plan(task, mode, router_path, project=None, budget=None):
         mode=next((m for m,pattern in [
           ('security',r'security|\bauth(?:orization|entication)?\b|permission|امنیت|کنترل دسترسی|ورود|رمزنگاری'),
           ('deep','migrat|architect|refactor|database|دیتابیس|معماری|مهاجرت'),
-          ('design','design|layout|css|طراحی|ظاهر|ریسپانسیو|دارک مود|responsive|dark mode'),
+          ('design','design|layout|css|تراز|هم.پوشانی|واکنش.گرا|align|محاذاة|متجاوب|выравнив|адаптивн|响应式|对齐|طراحی|ظاهر|ریسپانسیو|دارک مود|responsive|dark mode'),
           ('quick','typo|quick|غلط املایی|سریع')] if re.search(pattern,task,re.I)),'balanced')
     spec = importlib.util.spec_from_file_location("penka_router", router_path)
     router = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(router)
     priority={"design":"penka-design-critique","security":"penka-security"}.get(mode)
+    if mode=="design" and "penka-responsive-inspector" in router.route(task):
+        priority="penka-responsive-inspector"
     routing=router.explain(task,project=project,limit=PROFILES[mode]["limit"],priority=priority,budget=budget)
     root = router_path.parents[2]
     routing["guide_bytes"] = sum((root/s/"SKILL.md").stat().st_size for s in routing["selected"] if (root/s/"SKILL.md").exists())

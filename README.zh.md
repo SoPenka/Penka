@@ -12,9 +12,9 @@
 <h1 dir="ltr">Penka for Codex · 270 项 AI 编程技能</h1>
 <p dir="ltr">Penka 帮助编程助手设计界面、审查 API、复现错误并验证修复。你可以从自己仓库中的一个任务开始，也可以在本地体验实时协作、自动化与数据库示例。</p>
 
-<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip"><img width="48%" src="docs/prism/zh4.svg" alt="⬇️ 下载 10.6.1 版本"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/zh5.svg" alt="270 · Penka"></a>
+<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip"><img width="48%" src="docs/prism/zh4.svg" alt="⬇️ 下载 10.7.0 版本"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/zh5.svg" alt="270 · Penka"></a>
 
-[**⬇️ 下载 10.6.1 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)　·　**目前免费**
+[**⬇️ 下载 10.7.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)　·　**目前免费**
 
 [安装](#start)  ·  [技能](#skills)  ·  [协作实验室](#live)  ·  [案例](#vitrin)  ·  [提示词](#examples)  ·  [常见问题](#faq)  ·  [版本记录](#releases)
 
@@ -28,7 +28,7 @@
 
 ## 🚀 从 GitHub 安装 Penka
 
-请安装 Git 和支持插件的 Codex CLI。我们已在全新的 Codex CLI 0.172.0-alpha.2 配置中使用以下命令安装并启用 10.6.1 版。
+请安装 Git 和支持插件的 Codex CLI。我们已在全新的 Codex CLI 0.172.0-alpha.2 配置中使用以下命令安装并启用 10.7.0 版。
 
 <div dir="ltr">
 
@@ -40,7 +40,7 @@ codex plugin list --json
 
 </div>
 
-在 `installed` 列表中确认 `parsa-dev-studio@penka-public` 的版本为 `10.6.1`，且状态为 `enabled: true`。插件显示名称为 Penka。
+在 `installed` 列表中确认 `parsa-dev-studio@penka-public` 的版本为 `10.7.0`，且状态为 `enabled: true`。插件显示名称为 Penka。
 
 <details>
 <summary><b>📦 更新、验证与下载 ZIP</b></summary>
@@ -59,7 +59,7 @@ codex plugin list --json
 
 ### 其他兼容环境可手动下载 ZIP
 
-[**⬇️ 下载 10.6.1 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.6.1-Public.zip)
+[**⬇️ 下载 10.7.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)
 
 1. 下载并解压压缩包。
 2. 使用支持加载技能的兼容环境并遵循其说明。
@@ -68,10 +68,10 @@ codex plugin list --json
 
 <div dir="ltr">
 
-SHA-256 · Penka-10.6.1-Public.zip
+SHA-256 · Penka-10.7.0-Public.zip
 
 ~~~text
-6e0404e760cceb8f8f2782fc9fa0e3617c53c501070d7fb860f98edbbf111418
+37bed9c9340c60bdc0ae0c7bfe13e805a72d4132a1a99e758ed3f5b59cfae4d3
 ~~~
 
 </div>
@@ -218,7 +218,11 @@ SHA-256 · Penka-10.6.1-Public.zip
 ## <img src="docs/prism/i6.svg" width="32" alt=""> 版本记录
 
 <details>
-<summary><b>10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+<summary><b>10.7.0 · 10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+
+### Penka 10.7.0
+
+按屏幕宽度检测对齐、间距与内容裁切，支持按标识直接选择技能，并优先检查响应式布局。已在本地浏览器中验证两个书写方向的 36 个场景。
 
 ### Penka 10.6.1
 

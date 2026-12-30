@@ -43,6 +43,9 @@ async function run() {
         entry.links = await page.evaluate(()=>Array.from(new Set(Array.from(document.links)
           .filter(a=>a.origin===location.origin && !a.search && !a.hash).map(a=>a.pathname))).slice(0,100));
         await page.evaluate(() => document.fonts.ready);
+        const checks = [...(config.geometry || []), ...(item.geometry || [])];
+        entry.geometry = await page.evaluate(require('./geometry.cjs'), checks);
+        entry.geometryChecks = checks.filter(c=>viewport.width >= (c.minWidth??0) && viewport.width <= (c.maxWidth??100000)).length;
         const metrics = await page.evaluate(() => ({
           documentWidth: document.documentElement.scrollWidth,
           viewportWidth: document.documentElement.clientWidth,
@@ -109,6 +112,7 @@ async function run() {
       } catch (error) { entry.status = 'failed'; entry.error = error.message; }
       finally { await context.close(); }
       entry.alerts = [];
+      if (entry.geometry?.length) entry.alerts.push('geometry');
       if (entry.metrics?.documentWidth > entry.metrics?.viewportWidth + 1) entry.alerts.push('overflow');
       if (entry.overlapCandidates?.length) entry.alerts.push('overlap');
       if (entry.changedRatio > config.maxChangedRatio) entry.alerts.push('pixels');
