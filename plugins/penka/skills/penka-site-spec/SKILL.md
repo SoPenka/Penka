@@ -1,0 +1,15 @@
+---
+name: penka-site-spec
+description: "Plan a site map and screen responsibilities. نقشه سایت"
+---
+# Plan a site map and screen responsibilities
+
+Collect audience and top tasks. Map one page per destination, starting with index. Extend SITE.md with state ownership, required data, error recovery and acceptance criteria. Eliminate dead ends and mark any unavailable backend explicitly.
+
+Use the original project framework and trusted inputs. Follow [local input and output rules](../penka-local-design/scripts/README.md). From this guide directory, with a reviewed project brief and an unused output path:
+
+```sh
+python3 ../penka-local-design/scripts/studio.py site-md brief.json out-site-md
+```
+
+If Python is absent, apply the steps manually using existing tools. Keep files local. Do not send project data to another service. Report generated files separately from runtime checks and list skipped checks.

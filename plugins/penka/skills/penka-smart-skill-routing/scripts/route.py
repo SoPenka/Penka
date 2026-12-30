@@ -2,6 +2,22 @@
 import argparse, json, re, unicodedata
 from pathlib import Path
 RULES = [
+ ('penka-code-to-design',108,'code to design|تبدیل کد به طرح'),
+ ('penka-local-design',108,'generate design|تولید طرح محلی|طراحی چند نسخه'),
+ ('penka-theme-manager',108,'manage design system|مدیریت تم سایت'),
+ ('penka-source-tokens',108,'extract design md|استخراج توکن طراحی|استخراج زبان طراحی'),
+ ('penka-static-snapshot',108,'extract static html|html snapshot|خروجی مستقل صفحه|اسنپ شات سایت'),
+ ('penka-design-handoff',108,'local bundle|design handoff|بسته تحویل طراحی|upload to stitch'),
+ ('penka-react-export',108,'react components|تبدیل طرح به ری ?اکت'),
+ ('penka-native-export',108,'react native|ری ?اکت نیتیو|خروجی اپ موبایل'),
+ ('penka-local-tour',108,'remotion|walkthrough video|ویدیوی معرفی سایت|ویدیو معرفی محصول'),
+ ('penka-ui-adapter',108,'shadcn ui export|تبدیل به شادسی ان'),
+ ('penka-vite-dashboard',108,'react vite dashboard|vite dashboard|داشبورد وایت'),
+ ('penka-design-contract',108,'design contract|سند طراحی|design\\.md'),
+ ('penka-prompt-studio',108,'enhance prompt|بهبود پرامپت طراحی|تقویت پرامپت طراحی'),
+ ('penka-site-spec',108,'site\\.md|نقشه سایت|معماری صفحات'),
+ ('penka-page-loop',108,'stitch loop|site loop|چند ?صفحه ?ای'),
+ ('penka-taste-design',108,'taste design|طراحی (?:غیر ?کلیشه ?ای|خاص)|ظاهر تکراری'),
  ("penka-realtime-engineering",98,r"ویرایش هم ?زمان|کار تیمی زنده|همکاری زنده|حل تداخل|تعارض ویرایش|همگام سازی آفلاین|صف آفلاین|همگام سازی تب|اشتراک صفحه|حضور آنلاین|همگام سازی پس زمینه|اعلان پوش|\b(?:crdt|yjs|offline sync|background sync|live collaboration|event sourcing|optimistic ui|push notifications?|screen sharing|multi tab sync|presence system)\b|بدون رفرش|بدون ریفرش|آپدیت زنده|بروزرسانی زنده|داشبورد زنده|موجودی زنده|همزمان سازی زنده|پخش زنده|streaming updates|live inventory|live progress|server push|event stream|ریل ?تایم|بلادرنگ|لحظه ?ای|زنده (?:چت|داشبورد)|چت زنده|اعلان زنده|همگام سازی زنده|تماس تصویری|وب ?سوکت|\breal ?time\b|\b(?:sse|webrtc|mqtt|webtransport|eventsource|signalr|jetstream)\b|websocket|socket\.io|server sent events|redis streams|live (?:chat|dashboard|updates)|زمان حقیقی|实时|реальном времени|الوقت الحقیقی"),
  ("penka-project-memory",101,r"project memory|حافظه پروژه|بازخورد تایید شده"),
  ("penka-load-stress-testing",100,r"load test|stress test|تست فشار|تست بار"),

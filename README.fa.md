@@ -5,16 +5,16 @@
 
 <img src="docs/prism/hero.svg" width="100%" alt="Penka · Codex · UI / API / QA">
 
-<a href="docs/SKILLS.md"><img width="48%" src="docs/prism/fa0.svg" alt="270 اسکیل"></a> <a href="plugins/penka/skills/penka-ui-lab/SKILL.md"><img width="48%" src="docs/prism/fa1.svg" alt="8 سبک طراحی"></a>
+<a href="docs/SKILLS.md"><img width="48%" src="docs/prism/fa0.svg" alt="286 اسکیل"></a> <a href="plugins/penka/skills/penka-ui-lab/SKILL.md"><img width="48%" src="docs/prism/fa1.svg" alt="8 سبک طراحی"></a>
 
 <a href="plugins/penka/skills/penka-blueprint/assets/starter/README.md"><img width="48%" src="docs/prism/fa2.svg" alt="6 قالب اجرایی"></a> <a href="plugins/penka/skills/penka-typography-engineering/SKILL.md"><img width="48%" src="docs/prism/fa3.svg" alt="40 فایل فونت فارسی"></a>
 
-<h1 dir="rtl">پنکا برای Codex · ۲۷۰ اسکیل برنامه‌نویسی با هوش مصنوعی</h1>
+<h1 dir="rtl">پنکا برای Codex · ۲۸۶ اسکیل برنامه‌نویسی با هوش مصنوعی</h1>
 <p dir="rtl">پنکا به دستیار برنامه‌نویسی کمک می‌کند رابط کاربری طراحی کند، API را بررسی کند، باگ را بازتولید کند و برای تغییرات تست بنویسد. از یک مسئله در پروژهٔ خودت شروع کن یا نمونه‌های همکاری زنده، اتوماسیون و پایگاه داده را امتحان کن.</p>
 
-<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip"><img width="48%" src="docs/prism/fa4.svg" alt="⬇️ دانلود نسخه ۱۰.۷.۰"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/fa5.svg" alt="270 · Penka"></a>
+<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.8.0-Public.zip"><img width="48%" src="docs/prism/fa4.svg" alt="⬇️ دانلود نسخه ۱۰.۸.۰"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/fa5.svg" alt="286 · Penka"></a>
 
-[**⬇️ دانلود نسخه ۱۰.۷.۰**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)　·　**فعلاً رایگان**
+[**⬇️ دانلود نسخه ۱۰.۸.۰**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.8.0-Public.zip)　·　**فعلاً رایگان**
 
 [نصب](#start)  ·  [امکانات](#skills)  ·  [آزمایشگاه زنده](#live)  ·  [نمونه‌کار](#vitrin)  ·  [پرامپت‌ها](#examples)  ·  [پرسش‌ها](#faq)  ·  [تاریخچهٔ نسخه‌ها](#releases)
 
@@ -28,7 +28,7 @@
 
 ## 🚀 نصب مستقیم Penka از گیت‌هاب
 
-به Git و نسخه‌ای از Codex CLI با پشتیبانی از پلاگین نیاز داری. با این دستورها نسخهٔ ۱۰.۷.۰ را در یک پروفایل خالی با Codex CLI 0.172.0-alpha.2 نصب و فعال کردیم.
+به Git و نسخه‌ای از Codex CLI با پشتیبانی از پلاگین نیاز داری. با این دستورها نسخهٔ ۱۰.۸.۰ را در یک پروفایل خالی با Codex CLI 0.172.0-alpha.2 نصب و فعال کردیم.
 
 <div dir="ltr">
 
@@ -40,7 +40,7 @@ codex plugin list --json
 
 </div>
 
-در فهرست `installed` دنبال `parsa-dev-studio@penka-public` با نسخهٔ `10.7.0` و وضعیت `enabled: true` بگرد. نام نمایشی پلاگین Penka است.
+در فهرست `installed` دنبال `parsa-dev-studio@penka-public` با نسخهٔ `10.8.0` و وضعیت `enabled: true` بگرد. نام نمایشی پلاگین Penka است.
 
 <details>
 <summary><b>📦 به‌روزرسانی، بررسی نصب و دانلود ZIP</b></summary>
@@ -59,7 +59,7 @@ codex plugin list --json
 
 ### دانلود دستی ZIP برای سایر محیط‌های سازگار
 
-[**⬇️ دانلود نسخه ۱۰.۷.۰**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)
+[**⬇️ دانلود نسخه ۱۰.۸.۰**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.8.0-Public.zip)
 
 1. بسته را دانلود و استخراج کن.
 2. از محیط سازگار با بارگذاری اسکیل‌ها استفاده کن و دستور همان محیط را دنبال کن.
@@ -68,10 +68,10 @@ codex plugin list --json
 
 <div dir="ltr">
 
-SHA-256 · Penka-10.7.0-Public.zip
+SHA-256 · Penka-10.8.0-Public.zip
 
 ~~~text
-37bed9c9340c60bdc0ae0c7bfe13e805a72d4132a1a99e758ed3f5b59cfae4d3
+6f784b4e6d0174e0b6df0ffc289f57a53140104a58f9335f0b644e148fb23e19
 ~~~
 
 </div>
@@ -132,7 +132,11 @@ SHA-256 · Penka-10.7.0-Public.zip
 
 [Visual QA](plugins/penka/skills/penka-visual-qa/SKILL.md) · [Inspector](plugins/penka/skills/penka-inspector/SKILL.md) · [Benchmark](plugins/penka/skills/penka-benchmark/SKILL.md)
 
-**[🗂️ فهرست کامل ۲۷۰ اسکیل پنکا](docs/SKILLS.md)**
+**[🗂️ فهرست کامل ۲۸۶ اسکیل پنکا](docs/SKILLS.md)**
+
+### 🎨 [طراحی محلی](plugins/penka/skills/penka-local-design/scripts/README.md)
+
+۱۶ ابزار و راهنمای طراحی محلی برای تدوین درخواست، استخراج رنگ و فاصله، نمونهٔ چندصفحه‌ای، خروجی کامپوننت، ثبت HTML و ویدیوی بی‌صدا. با پایتون ۳٫۱۰ به بالا، بدون نصب بستهٔ جانبی یا حساب سرویس. اجرای خروجی فریم‌ورک به ابزار همان محیط نیاز دارد.
 
 <a name="live"></a>
 
@@ -218,7 +222,11 @@ SHA-256 · Penka-10.7.0-Public.zip
 ## <img src="docs/prism/i6.svg" width="32" alt=""> تاریخچهٔ نسخه‌ها
 
 <details>
-<summary><b>10.7.0 · 10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+<summary><b>10.8.0 · 10.7.0 · 10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+
+### Penka 10.8.0
+
+۱۶ ابزار و راهنمای طراحی محلی برای تدوین درخواست، استخراج رنگ و فاصله، نمونهٔ چندصفحه‌ای، خروجی کامپوننت، ثبت HTML و ویدیوی بی‌صدا. با پایتون ۳٫۱۰ به بالا، بدون نصب بستهٔ جانبی یا حساب سرویس. اجرای خروجی فریم‌ورک به ابزار همان محیط نیاز دارد.
 
 ### Penka 10.7.0
 

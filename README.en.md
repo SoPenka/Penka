@@ -5,16 +5,16 @@
 
 <img src="docs/prism/hero.svg" width="100%" alt="Penka · Codex · UI / API / QA">
 
-<a href="docs/SKILLS.md"><img width="48%" src="docs/prism/en0.svg" alt="270 skills"></a> <a href="plugins/penka/skills/penka-ui-lab/SKILL.md"><img width="48%" src="docs/prism/en1.svg" alt="8 UI styles"></a>
+<a href="docs/SKILLS.md"><img width="48%" src="docs/prism/en0.svg" alt="286 skills"></a> <a href="plugins/penka/skills/penka-ui-lab/SKILL.md"><img width="48%" src="docs/prism/en1.svg" alt="8 UI styles"></a>
 
 <a href="plugins/penka/skills/penka-blueprint/assets/starter/README.md"><img width="48%" src="docs/prism/en2.svg" alt="6 starter apps"></a> <a href="plugins/penka/skills/penka-typography-engineering/SKILL.md"><img width="48%" src="docs/prism/en3.svg" alt="40 Persian font files"></a>
 
-<h1 dir="ltr">Penka for Codex · 270 AI coding skills</h1>
+<h1 dir="ltr">Penka for Codex · 286 AI coding skills</h1>
 <p dir="ltr">Penka helps coding agents design interfaces, review APIs, debug software and test changes. Start with a task in your own repository or explore the local demos for real-time collaboration, automation and database work.</p>
 
-<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip"><img width="48%" src="docs/prism/en4.svg" alt="⬇️ Download version 10.7.0"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/en5.svg" alt="270 · Penka"></a>
+<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.8.0-Public.zip"><img width="48%" src="docs/prism/en4.svg" alt="⬇️ Download version 10.8.0"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/en5.svg" alt="286 · Penka"></a>
 
-[**⬇️ Download version 10.7.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)　·　**Free for now**
+[**⬇️ Download version 10.8.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.8.0-Public.zip)　·　**Free for now**
 
 [Install](#start)  ·  [Explore skills](#skills)  ·  [Live lab](#live)  ·  [Showcase](#vitrin)  ·  [Prompts](#examples)  ·  [FAQ](#faq)  ·  [Release history](#releases)
 
@@ -28,7 +28,7 @@
 
 ## 🚀 Install Penka from GitHub
 
-Use Git and a Codex CLI that supports plugins. These commands installed and enabled version 10.7.0 in a clean profile with Codex CLI 0.172.0-alpha.2.
+Use Git and a Codex CLI that supports plugins. These commands installed and enabled version 10.8.0 in a clean profile with Codex CLI 0.172.0-alpha.2.
 
 <div dir="ltr">
 
@@ -40,7 +40,7 @@ codex plugin list --json
 
 </div>
 
-Check `installed` for `parsa-dev-studio@penka-public`, version `10.7.0` and `enabled: true`. Penka is the display name.
+Check `installed` for `parsa-dev-studio@penka-public`, version `10.8.0` and `enabled: true`. Penka is the display name.
 
 <details>
 <summary><b>📦 Update, verify or download the ZIP</b></summary>
@@ -59,7 +59,7 @@ codex plugin list --json
 
 ### Manual ZIP download · other compatible hosts
 
-[**⬇️ Download version 10.7.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)
+[**⬇️ Download version 10.8.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.8.0-Public.zip)
 
 1. Download and extract the package.
 2. Use a compatible host that supports loading plugin skills and follow its instructions.
@@ -68,10 +68,10 @@ codex plugin list --json
 
 <div dir="ltr">
 
-SHA-256 · Penka-10.7.0-Public.zip
+SHA-256 · Penka-10.8.0-Public.zip
 
 ~~~text
-37bed9c9340c60bdc0ae0c7bfe13e805a72d4132a1a99e758ed3f5b59cfae4d3
+6f784b4e6d0174e0b6df0ffc289f57a53140104a58f9335f0b644e148fb23e19
 ~~~
 
 </div>
@@ -132,7 +132,11 @@ Compare screenshots, run regression checks and review release evidence and rollb
 
 [Visual QA](plugins/penka/skills/penka-visual-qa/SKILL.md) · [Inspector](plugins/penka/skills/penka-inspector/SKILL.md) · [Benchmark](plugins/penka/skills/penka-benchmark/SKILL.md)
 
-**[🗂️ Browse the complete directory of 270 skills](docs/SKILLS.md)**
+**[🗂️ Browse the complete directory of 286 skills](docs/SKILLS.md)**
+
+### 🎨 [Local design](plugins/penka/skills/penka-local-design/scripts/README.md)
+
+16 local design workflows for briefs, design tokens, linked prototypes, component starters, static snapshots and silent walkthroughs. Python 3.10+ with no additional packages or service account. Framework builds require the matching toolchain.
 
 <a name="live"></a>
 
@@ -218,7 +222,11 @@ Penka is currently free to use. Original Penka material may not be modified or r
 ## <img src="docs/prism/i6.svg" width="32" alt=""> Release history
 
 <details>
-<summary><b>10.7.0 · 10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+<summary><b>10.8.0 · 10.7.0 · 10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+
+### Penka 10.8.0
+
+16 local design workflows for briefs, design tokens, linked prototypes, component starters, static snapshots and silent walkthroughs. Python 3.10+ with no additional packages or service account. Framework builds require the matching toolchain.
 
 ### Penka 10.7.0
 

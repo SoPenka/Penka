@@ -5,16 +5,16 @@
 
 <img src="docs/prism/hero.svg" width="100%" alt="Penka · Codex · UI / API / QA">
 
-<a href="docs/SKILLS.md"><img width="48%" src="docs/prism/ar0.svg" alt="270 مهارة"></a> <a href="plugins/penka/skills/penka-ui-lab/SKILL.md"><img width="48%" src="docs/prism/ar1.svg" alt="8 أنماط تصميم"></a>
+<a href="docs/SKILLS.md"><img width="48%" src="docs/prism/ar0.svg" alt="286 مهارة"></a> <a href="plugins/penka/skills/penka-ui-lab/SKILL.md"><img width="48%" src="docs/prism/ar1.svg" alt="8 أنماط تصميم"></a>
 
 <a href="plugins/penka/skills/penka-blueprint/assets/starter/README.md"><img width="48%" src="docs/prism/ar2.svg" alt="6 تطبيقات تجريبية"></a> <a href="plugins/penka/skills/penka-typography-engineering/SKILL.md"><img width="48%" src="docs/prism/ar3.svg" alt="40 ملف خط فارسي"></a>
 
-<h1 dir="rtl">Penka لمستخدمي Codex · ٢٧٠ مهارة للبرمجة بالذكاء الاصطناعي</h1>
+<h1 dir="rtl">Penka لمستخدمي Codex · ٢٨٦ مهارة للبرمجة بالذكاء الاصطناعي</h1>
 <p dir="rtl">يساعد Penka مساعد البرمجة على تصميم الواجهات ومراجعة واجهات API وإعادة إنتاج الأخطاء واختبار التعديلات. ابدأ بمهمة في مشروعك أو جرّب أمثلة التعاون الفوري والأتمتة وقواعد البيانات محليًا.</p>
 
-<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip"><img width="48%" src="docs/prism/ar4.svg" alt="⬇️ تنزيل الإصدار 10.7.0"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/ar5.svg" alt="270 · Penka"></a>
+<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.8.0-Public.zip"><img width="48%" src="docs/prism/ar4.svg" alt="⬇️ تنزيل الإصدار 10.8.0"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/ar5.svg" alt="286 · Penka"></a>
 
-[**⬇️ تنزيل الإصدار 10.7.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)　·　**مجاني حاليًا**
+[**⬇️ تنزيل الإصدار 10.8.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.8.0-Public.zip)　·　**مجاني حاليًا**
 
 [التثبيت](#start)  ·  [المهارات](#skills)  ·  [المختبر المباشر](#live)  ·  [معرض الأعمال](#vitrin)  ·  [أمثلة للطلبات](#examples)  ·  [أسئلة شائعة](#faq)  ·  [سجل الإصدارات](#releases)
 
@@ -28,7 +28,7 @@
 
 ## 🚀 تثبيت Penka من GitHub
 
-تحتاج إلى Git وإصدار يدعم الإضافات من Codex CLI. استخدمنا هذه الأوامر لتثبيت الإصدار 10.7.0 وتفعيله في ملف تعريف جديد باستخدام Codex CLI 0.172.0-alpha.2.
+تحتاج إلى Git وإصدار يدعم الإضافات من Codex CLI. استخدمنا هذه الأوامر لتثبيت الإصدار 10.8.0 وتفعيله في ملف تعريف جديد باستخدام Codex CLI 0.172.0-alpha.2.
 
 <div dir="ltr">
 
@@ -40,7 +40,7 @@ codex plugin list --json
 
 </div>
 
-تحقّق من ظهور `parsa-dev-studio@penka-public` ضمن `installed` بالإصدار `10.7.0` والحالة `enabled: true`. اسم العرض هو Penka.
+تحقّق من ظهور `parsa-dev-studio@penka-public` ضمن `installed` بالإصدار `10.8.0` والحالة `enabled: true`. اسم العرض هو Penka.
 
 <details>
 <summary><b>📦 التحديث والتحقق وتنزيل ملف ZIP</b></summary>
@@ -59,7 +59,7 @@ codex plugin list --json
 
 ### تنزيل ZIP يدويًا للبيئات المتوافقة الأخرى
 
-[**⬇️ تنزيل الإصدار 10.7.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)
+[**⬇️ تنزيل الإصدار 10.8.0**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.8.0-Public.zip)
 
 1. نزّل الحزمة وفك ضغطها.
 2. استخدم بيئة تدعم تحميل المهارات واتبع تعليماتها.
@@ -68,10 +68,10 @@ codex plugin list --json
 
 <div dir="ltr">
 
-SHA-256 · Penka-10.7.0-Public.zip
+SHA-256 · Penka-10.8.0-Public.zip
 
 ~~~text
-37bed9c9340c60bdc0ae0c7bfe13e805a72d4132a1a99e758ed3f5b59cfae4d3
+6f784b4e6d0174e0b6df0ffc289f57a53140104a58f9335f0b644e148fb23e19
 ~~~
 
 </div>
@@ -133,6 +133,10 @@ SHA-256 · Penka-10.7.0-Public.zip
 [Visual QA](plugins/penka/skills/penka-visual-qa/SKILL.md) · [Inspector](plugins/penka/skills/penka-inspector/SKILL.md) · [Benchmark](plugins/penka/skills/penka-benchmark/SKILL.md)
 
 **[🗂️ تصفح دليل المهارات الكامل](docs/SKILLS.md)**
+
+### 🎨 [التصميم المحلي](plugins/penka/skills/penka-local-design/scripts/README.md)
+
+١٦ مسارًا محليًا لمواصفات التصميم والنماذج المترابطة والمكونات ولقطات HTML والفيديو الصامت. تتطلب Python 3.10 أو أحدث دون حزم إضافية أو حساب خارجي. بناء المكونات يحتاج إلى إطار العمل المناسب.
 
 <a name="live"></a>
 
@@ -218,7 +222,11 @@ SHA-256 · Penka-10.7.0-Public.zip
 ## <img src="docs/prism/i6.svg" width="32" alt=""> سجل الإصدارات
 
 <details>
-<summary><b>10.7.0 · 10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+<summary><b>10.8.0 · 10.7.0 · 10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+
+### Penka 10.8.0
+
+١٦ مسارًا محليًا لمواصفات التصميم والنماذج المترابطة والمكونات ولقطات HTML والفيديو الصامت. تتطلب Python 3.10 أو أحدث دون حزم إضافية أو حساب خارجي. بناء المكونات يحتاج إلى إطار العمل المناسب.
 
 ### Penka 10.7.0
 

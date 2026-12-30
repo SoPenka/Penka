@@ -7,16 +7,16 @@
     "developerName": "Parsa Nanakar",
     "displayName": "Penka",
     "shortDescription": "Build, debug and test apps across screen sizes",
-    "longDescription": "Penka helps coding agents select relevant guides, build accessible interfaces, measure alignment across mobile and desktop layouts, and verify changes to APIs, databases and real-time apps. Tools run when available and authorized.",
+    "longDescription": "Design offline prototypes, extract style tokens, generate component starters and check responsive alignment. Penka also guides debugging, automation, security, database and real-time work.",
     "defaultPrompt": [
-      "Check mobile and desktop alignment in RTL and LTR.",
+      "Build three local layout options for my site and compare them.",
       "Reproduce this bug, fix it and run regression tests.",
       "Review access controls and database changes."
     ]
   },
   "name": "parsa-dev-studio",
-  "version": "10.7.0",
-  "description": "Build and debug software with focused guides for responsive UI, RTL layouts, APIs, databases, automation, security and testing.",
+  "version": "10.8.0",
+  "description": "Local design and engineering tools for responsive sites, component exports, visual QA, automation and software delivery.",
   "author": {
     "name": "Parsa Nanakar",
     "email": "parsa.nanakar@gmail.com"
@@ -31,7 +31,10 @@
     "databases",
     "automation",
     "realtime",
-    "security"
+    "security",
+    "offline-design",
+    "design-systems",
+    "prototyping"
   ],
   "skills": "./skills"
 }

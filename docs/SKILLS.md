@@ -1,6 +1,6 @@
 <img src="prism/hero.svg" width="100%" alt="Penka">
 
-# Penka · 270 skills
+# Penka · 286 skills
 
 [🇬🇧 English](../README.en.md)　[🇮🇷 فارسی](../README.fa.md)　[🇸🇦 العربية](../README.ar.md)　[🇷🇺 Русский](../README.ru.md)　[🇨🇳 中文](../README.zh.md)
 
@@ -70,9 +70,28 @@
 
 <img src="prism/s8.svg" width="100%" alt="">
 
-## 🎨 UI design and accessibility · 53
+## 🎨 UI design and accessibility · 69
 
 طراحی و دسترس‌پذیری · تصميم الواجهات وإمكانية الوصول · Дизайн и доступность · 界面设计与无障碍
+
+[Local design toolkit · راهنمای طراحی محلی](../plugins/penka/skills/penka-local-design/scripts/README.md)
+
+- [penka-code-to-design](../plugins/penka/skills/penka-code-to-design/SKILL.md) · Convert rendered markup to a local design board
+- [penka-local-design](../plugins/penka/skills/penka-local-design/SKILL.md) · Design distinct screens from a local brief
+- [penka-theme-manager](../plugins/penka/skills/penka-theme-manager/SKILL.md) · Apply synchronized semantic themes across local pages
+- [penka-source-tokens](../plugins/penka/skills/penka-source-tokens/SKILL.md) · Inventory design tokens from frontend source
+- [penka-static-snapshot](../plugins/penka/skills/penka-static-snapshot/SKILL.md) · Create a static offline HTML snapshot
+- [penka-design-handoff](../plugins/penka/skills/penka-design-handoff/SKILL.md) · Package an offline design handoff with integrity inventory
+- [penka-react-export](../plugins/penka/skills/penka-react-export/SKILL.md) · Export React components from a screen model
+- [penka-native-export](../plugins/penka/skills/penka-native-export/SKILL.md) · Generate a React Native screen and StyleSheet
+- [penka-local-tour](../plugins/penka/skills/penka-local-tour/SKILL.md) · Record a silent walkthrough from ordered JPEG screens
+- [penka-ui-adapter](../plugins/penka/skills/penka-ui-adapter/SKILL.md) · Map an offline prototype to existing shadcn buttons
+- [penka-vite-dashboard](../plugins/penka/skills/penka-vite-dashboard/SKILL.md) · Generate a local React Vite dashboard scaffold
+- [penka-design-contract](../plugins/penka/skills/penka-design-contract/SKILL.md) · Write a portable DESIGN.md theme contract
+- [penka-prompt-studio](../plugins/penka/skills/penka-prompt-studio/SKILL.md) · Expand a short UI request into a design brief
+- [penka-site-spec](../plugins/penka/skills/penka-site-spec/SKILL.md) · Plan a site map and screen responsibilities
+- [penka-page-loop](../plugins/penka/skills/penka-page-loop/SKILL.md) · Build linked local pages with consistent navigation
+- [penka-taste-design](../plugins/penka/skills/penka-taste-design/SKILL.md) · Review visual hierarchy and avoid generic UI
 
 - [animation-performance](../plugins/penka/skills/animation-performance/SKILL.md)
 - [api-designer](../plugins/penka/skills/api-designer/SKILL.md)

@@ -5,16 +5,16 @@
 
 <img src="docs/prism/hero.svg" width="100%" alt="Penka · Codex · UI / API / QA">
 
-<a href="docs/SKILLS.md"><img width="48%" src="docs/prism/zh0.svg" alt="270 项技能"></a> <a href="plugins/penka/skills/penka-ui-lab/SKILL.md"><img width="48%" src="docs/prism/zh1.svg" alt="8 种界面风格"></a>
+<a href="docs/SKILLS.md"><img width="48%" src="docs/prism/zh0.svg" alt="286 项技能"></a> <a href="plugins/penka/skills/penka-ui-lab/SKILL.md"><img width="48%" src="docs/prism/zh1.svg" alt="8 种界面风格"></a>
 
 <a href="plugins/penka/skills/penka-blueprint/assets/starter/README.md"><img width="48%" src="docs/prism/zh2.svg" alt="6 个示例应用"></a> <a href="plugins/penka/skills/penka-typography-engineering/SKILL.md"><img width="48%" src="docs/prism/zh3.svg" alt="40 个波斯语字体文件"></a>
 
-<h1 dir="ltr">Penka for Codex · 270 项 AI 编程技能</h1>
+<h1 dir="ltr">Penka for Codex · 286 项 AI 编程技能</h1>
 <p dir="ltr">Penka 帮助编程助手设计界面、审查 API、复现错误并验证修复。你可以从自己仓库中的一个任务开始，也可以在本地体验实时协作、自动化与数据库示例。</p>
 
-<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip"><img width="48%" src="docs/prism/zh4.svg" alt="⬇️ 下载 10.7.0 版本"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/zh5.svg" alt="270 · Penka"></a>
+<a href="https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.8.0-Public.zip"><img width="48%" src="docs/prism/zh4.svg" alt="⬇️ 下载 10.8.0 版本"></a> <a href="docs/SKILLS.md"><img width="48%" src="docs/prism/zh5.svg" alt="286 · Penka"></a>
 
-[**⬇️ 下载 10.7.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)　·　**目前免费**
+[**⬇️ 下载 10.8.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.8.0-Public.zip)　·　**目前免费**
 
 [安装](#start)  ·  [技能](#skills)  ·  [协作实验室](#live)  ·  [案例](#vitrin)  ·  [提示词](#examples)  ·  [常见问题](#faq)  ·  [版本记录](#releases)
 
@@ -28,7 +28,7 @@
 
 ## 🚀 从 GitHub 安装 Penka
 
-请安装 Git 和支持插件的 Codex CLI。我们已在全新的 Codex CLI 0.172.0-alpha.2 配置中使用以下命令安装并启用 10.7.0 版。
+请安装 Git 和支持插件的 Codex CLI。我们已在全新的 Codex CLI 0.172.0-alpha.2 配置中使用以下命令安装并启用 10.8.0 版。
 
 <div dir="ltr">
 
@@ -40,7 +40,7 @@ codex plugin list --json
 
 </div>
 
-在 `installed` 列表中确认 `parsa-dev-studio@penka-public` 的版本为 `10.7.0`，且状态为 `enabled: true`。插件显示名称为 Penka。
+在 `installed` 列表中确认 `parsa-dev-studio@penka-public` 的版本为 `10.8.0`，且状态为 `enabled: true`。插件显示名称为 Penka。
 
 <details>
 <summary><b>📦 更新、验证与下载 ZIP</b></summary>
@@ -59,7 +59,7 @@ codex plugin list --json
 
 ### 其他兼容环境可手动下载 ZIP
 
-[**⬇️ 下载 10.7.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.7.0-Public.zip)
+[**⬇️ 下载 10.8.0 版本**](https://github.com/SoPenka/Penka/raw/refs/heads/main/Penka-10.8.0-Public.zip)
 
 1. 下载并解压压缩包。
 2. 使用支持加载技能的兼容环境并遵循其说明。
@@ -68,10 +68,10 @@ codex plugin list --json
 
 <div dir="ltr">
 
-SHA-256 · Penka-10.7.0-Public.zip
+SHA-256 · Penka-10.8.0-Public.zip
 
 ~~~text
-37bed9c9340c60bdc0ae0c7bfe13e805a72d4132a1a99e758ed3f5b59cfae4d3
+6f784b4e6d0174e0b6df0ffc289f57a53140104a58f9335f0b644e148fb23e19
 ~~~
 
 </div>
@@ -132,7 +132,11 @@ SHA-256 · Penka-10.7.0-Public.zip
 
 [Visual QA](plugins/penka/skills/penka-visual-qa/SKILL.md) · [Inspector](plugins/penka/skills/penka-inspector/SKILL.md) · [Benchmark](plugins/penka/skills/penka-benchmark/SKILL.md)
 
-**[🗂️ 浏览全部 270 项技能](docs/SKILLS.md)**
+**[🗂️ 浏览全部 286 项技能](docs/SKILLS.md)**
+
+### 🎨 [本地设计](plugins/penka/skills/penka-local-design/scripts/README.md)
+
+新增 16 个本地设计流程，涵盖需求整理、设计变量、多页原型、组件模板、静态快照和无声视频。使用 Python 3.10 以上版本，无需额外包或外部账号。编译组件仍需对应的开发环境。
 
 <a name="live"></a>
 
@@ -218,7 +222,11 @@ SHA-256 · Penka-10.7.0-Public.zip
 ## <img src="docs/prism/i6.svg" width="32" alt=""> 版本记录
 
 <details>
-<summary><b>10.7.0 · 10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+<summary><b>10.8.0 · 10.7.0 · 10.6.1 · 10.6.0 · 10.5.0 · 10.4.0</b></summary>
+
+### Penka 10.8.0
+
+新增 16 个本地设计流程，涵盖需求整理、设计变量、多页原型、组件模板、静态快照和无声视频。使用 Python 3.10 以上版本，无需额外包或外部账号。编译组件仍需对应的开发环境。
 
 ### Penka 10.7.0
 

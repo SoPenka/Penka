@@ -1,0 +1,12 @@
+{
+  "title":"خانهٔ طراحی",
+  "language":"fa",
+  "audience":"تیم محصول",
+  "brief":"مرور نمونه‌های طراحی و نتایج ارزیابی، با دادهٔ آزمایشی",
+  "pages":[
+    {"slug":"index","title":"نمای کلی","body":"پروژه‌های این هفته را مرور کنید.","cards":{"در دست طراحی":6,"آمادهٔ بررسی":4,"تحویل شده":9}},
+    {"slug":"review","title":"صف بررسی","body":"اولویت امروز با نماهای موبایل است.","cards":{"موبایل":3,"دسکتاپ":1}}
+  ],
+  "tokens":{"accent":"#2154ab","gap":"18px","radius":"24px"},
+  "sources":["example.html"], "html":"example.html","assets":["example.html"]
+}

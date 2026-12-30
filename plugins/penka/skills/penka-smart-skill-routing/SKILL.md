@@ -26,3 +26,5 @@ For workflow automation, n8n, Make, Zapier or Node-RED choose [workflow automati
 Use the adjacent mode planner for optional byte limits. Treat repeated matches as one skill. Preserve deferred risks even if a specialist fills the first slot.
 
 Prioritize explicit skill IDs. For alignment, breakpoint and reflow work start with penka-responsive-inspector. Open penka-visual-qa when measuring rendered results. Keep permission and data risks in scope even when a byte budget defers checks.
+
+For local UI workflows see [offline design](../penka-local-design/SKILL.md). Choose just the requested operation. Prefer local HTML when a target framework is unavailable. Never upload assets to a design service implicitly.
